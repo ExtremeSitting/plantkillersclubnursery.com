@@ -2,8 +2,8 @@
 .envrc
 s3cfg
 
-# Generated site; rebuild with: python3 lubbock-seed-site/seed-site/build.py
-lubbock-seed-site/seed-site/public/
+# Generated site; rebuild with: python3 plant-site/seed-site/build.py
+plant-site/seed-site/public/
 
 # Third-party saved pages and PDFs used for fact-checking (not ours to redistribute)
 saved sources/

@@ -14,7 +14,7 @@ Source for the Plant Killers Club Nursery website: a small nursery home page wit
 ├── README.md               this file
 ├── .envrc.example          template for .envrc (credentials; .envrc is git-ignored)
 ├── s3cfg.example           template for s3cfg (s3cmd config; s3cfg is git-ignored)
-└── lubbock-seed-site/seed-site/
+└── plant-site/seed-site/
     ├── README.md           full build, deploy, DNS and HTTPS instructions
     ├── build.py            Markdown → public/ (static HTML, no JavaScript)
     ├── deploy.sh           build, then sync public/ to the bucket
@@ -37,7 +37,7 @@ direnv allow                 # or: source .envrc
 
 ## Everyday commands
 
-Run these from `lubbock-seed-site/seed-site/` with `.envrc` loaded:
+Run these from `plant-site/seed-site/` with `.envrc` loaded:
 
 | Task | Command |
 | --- | --- |
@@ -53,4 +53,4 @@ A systemd user timer (`pkcn-cert-reminder.timer`) runs `tools/cert-reminder.sh` 
 
 Every factual claim on the site carries a footnote to a reputable source (university extension services, Kew, SANBI, RHS, the City of Lubbock water reports, CDC/WHO/HRSA for health). Keep it that way: when you add or change a claim, add or update its footnote in the same `.md` file.
 
-See [lubbock-seed-site/seed-site/README.md](lubbock-seed-site/seed-site/README.md) for the full instructions.
+See [plant-site/seed-site/README.md](plant-site/seed-site/README.md) for the full instructions.
