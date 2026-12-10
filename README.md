@@ -1,0 +1,56 @@
+# plantkillersclubnursery.com
+
+Source for the Plant Killers Club Nursery website: a small nursery home page with **Stephanie's Christmas Seed Adventure** under it. The adventure is a cited growing guide for seven species started from seed in Lubbock, Texas.
+
+- Live site: https://www.plantkillersclubnursery.com/
+- Hosting: a static website bucket on Linode Object Storage (`www.plantkillersclubnursery.com`, region `us-ord-1`)
+- DNS: Namecheap. `www` is a CNAME to the bucket's website endpoint, and the bare domain redirects to `www` (over HTTP only).
+- HTTPS: a Let's Encrypt certificate on `www`, uploaded to the bucket through the Linode API
+
+## Layout
+
+```
+.
+├── README.md               this file
+├── .envrc.example          template for .envrc (credentials; .envrc is git-ignored)
+├── s3cfg.example           template for s3cfg (s3cmd config; s3cfg is git-ignored)
+└── lubbock-seed-site/seed-site/
+    ├── README.md           full build, deploy, DNS and HTTPS instructions
+    ├── build.py            Markdown → public/ (static HTML, no JavaScript)
+    ├── deploy.sh           build, then sync public/ to the bucket
+    ├── home/               nursery home page source
+    ├── content/            seed adventure page sources (one .md per page)
+    ├── static/             style.css, 404.html, images
+    └── tools/              growth-chart generator, certificate scripts, renewal reminder
+```
+
+Not tracked (see `.gitignore`): `.envrc`, `s3cfg`, the generated `public/` folder, `saved sources/` (third-party pages and PDFs kept locally for fact-checking), and the original `.zip` upload.
+
+## First-time setup
+
+```bash
+python3 -m pip install --user markdown s3cmd certbot   # tools go to ~/.local/bin
+cp .envrc.example .envrc     # then fill in the Linode token and Object Storage keys
+cp s3cfg.example s3cfg       # no secrets in it; keys come from the environment
+direnv allow                 # or: source .envrc
+```
+
+## Everyday commands
+
+Run these from `lubbock-seed-site/seed-site/` with `.envrc` loaded:
+
+| Task | Command |
+| --- | --- |
+| Build | `python3 build.py` |
+| Preview | `python3 -m http.server -d public 8000`, then open http://localhost:8000/index.html |
+| Redraw growth charts | `python3 tools/make_growth_charts.py` |
+| Deploy | `./deploy.sh` |
+| Renew HTTPS certificate | `./tools/https-cert.sh` (add `--force` to renew early) |
+
+A systemd user timer (`pkcn-cert-reminder.timer`) runs `tools/cert-reminder.sh` daily and shows a desktop notification when the live certificate has 30 days or fewer left. It only reminds you; it does not renew.
+
+## Content rules
+
+Every factual claim on the site carries a footnote to a reputable source (university extension services, Kew, SANBI, RHS, the City of Lubbock water reports, CDC/WHO/HRSA for health). Keep it that way: when you add or change a claim, add or update its footnote in the same `.md` file.
+
+See [lubbock-seed-site/seed-site/README.md](lubbock-seed-site/seed-site/README.md) for the full instructions.

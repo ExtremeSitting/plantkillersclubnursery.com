@@ -1,0 +1,236 @@
+:root {
+  --bg: #fbfaf6;
+  --ink: #23261f;
+  --muted: #5d6356;
+  --rule: #e3e0d4;
+  --accent: #3f6b2a;
+  --accent-soft: #eef3e7;
+  --clay: #b5532c;
+  --max: 46rem;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.6 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+}
+
+a { color: var(--accent); }
+a:hover { color: var(--clay); }
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(251, 250, 246, 0.95);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--rule);
+  padding: 0.6rem 1rem;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.brand {
+  display: block;
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: none;
+  margin-bottom: 0.35rem;
+}
+
+.site-header nav {
+  display: flex;
+  gap: 0.35rem;
+  overflow-x: auto;
+  white-space: nowrap;
+  scrollbar-width: none;
+}
+.site-header nav::-webkit-scrollbar { display: none; }
+
+.site-header nav a {
+  font-size: 0.85rem;
+  text-decoration: none;
+  color: var(--muted);
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid var(--rule);
+  background: #fff;
+}
+.navs { display: grid; gap: 0.3rem; min-width: 0; }
+.site-header nav.nav-resources a {
+  font-size: 0.78rem;
+  background: transparent;
+  border-style: dashed;
+}
+.site-header nav a[aria-current="page"] {
+  color: #fff;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+main {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+
+h1, h2, h3 {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.25;
+}
+h1 { font-size: 1.9rem; margin: 0.5rem 0 1rem; }
+h2 {
+  font-size: 1.3rem;
+  margin: 2.4rem 0 0.8rem;
+  padding-top: 0.6rem;
+  border-top: 1px solid var(--rule);
+  color: var(--accent);
+}
+
+/* Lead paragraph under the title */
+h1 + p { font-size: 1.08rem; color: #34382f; }
+
+.table-wrap {
+  overflow-x: auto;
+  margin: 1rem 0;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  background: #fff;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 0.9rem;
+}
+th, td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.55rem 0.75rem;
+  border-bottom: 1px solid var(--rule);
+}
+th { background: var(--accent-soft); font-weight: 600; }
+tr:last-child td { border-bottom: none; }
+
+figure { margin: 1.2rem 0; }
+figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  background: #fff;
+}
+
+ol li, ul li { margin: 0.3rem 0; }
+
+h3 { font-size: 1.05rem; margin: 1.6rem 0 0.5rem; }
+
+/* Safety callouts are written as Markdown blockquotes. */
+blockquote {
+  margin: 1.2rem 0;
+  padding: 0.8rem 1rem;
+  border-left: 4px solid var(--clay);
+  border-radius: 0 8px 8px 0;
+  background: #fbefe9;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 0.95rem;
+}
+blockquote p { margin: 0.3rem 0; }
+
+.site-footer {
+  border-top: 1px solid var(--rule);
+  padding: 1.2rem 1rem 2rem;
+  max-width: var(--max);
+  margin: 0 auto;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.pager { display: flex; justify-content: space-between; gap: 1rem; font-size: 0.95rem; }
+
+@media (min-width: 900px) {
+  .site-header { display: flex; align-items: center; gap: 1.5rem; padding: 0.7rem 1.5rem; }
+  .brand { margin: 0; flex-shrink: 0; }
+}
+
+@media print {
+  .site-header, .pager, .site-footer { display: none; }
+  main { max-width: none; padding: 0; }
+  .table-wrap { overflow: visible; border-color: #999; }
+  th, td { border: 1px solid #999; }
+  /* Blank diary rows need height to write in. */
+  td:empty { height: 2.2em; }
+  h2 { break-after: avoid; }
+  table { break-inside: auto; }
+  tr { break-inside: avoid; }
+  body { background: #fff; font-size: 12pt; }
+  a { color: inherit; }
+}
+
+/* Blank rows in the printable growth diary. */
+td:empty { height: 2rem; }
+
+/* Numbered source notes */
+sup a { text-decoration: none; font-size: 0.75em; padding: 0 0.1em; }
+.footnote { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 0.85rem; }
+.footnote hr { display: none; }
+.footnote li { margin: 0.4rem 0; }
+
+/* ---- Nursery site: breadcrumb, home page feature card, error page ---- */
+.brand-wrap { flex-shrink: 0; }
+.crumb {
+  display: block;
+  white-space: nowrap;
+  font-size: 0.78rem;
+  color: var(--muted);
+  text-decoration: none;
+  margin-bottom: 0.15rem;
+}
+.crumb:hover { color: var(--accent); text-decoration: underline; }
+
+.feature {
+  background: var(--accent-soft);
+  border: 1px solid #d5e2c6;
+  border-left: 5px solid var(--accent);
+  border-radius: 10px;
+  padding: 1.1rem 1.3rem 1.2rem;
+  margin: 1.6rem 0 2rem;
+}
+.feature h2 { margin-top: 0.2rem; border-top: 0; padding-top: 0; }
+.feature-kicker {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.button {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 0.6rem 1.1rem;
+  border-radius: 999px;
+}
+.button:hover, .button:focus { background: #2f5420; color: #fff; }
+
+.error-figure img { width: 100%; height: auto; border-radius: 8px; }
+.error-figure figcaption {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-top: 0.4rem;
+}
+
+@media print {
+  .crumb, .button { display: none; }
+}

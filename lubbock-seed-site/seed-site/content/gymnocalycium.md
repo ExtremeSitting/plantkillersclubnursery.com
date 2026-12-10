@@ -1,0 +1,136 @@
+---
+title: Gymnocalycium friedrichii LB 2178 'Agua Dulce'
+description: How to grow the Paraguayan chin cactus Gymnocalycium friedrichii LB 2178 from seed in Lubbock, Texas, with cited sources.
+---
+# Gymnocalycium friedrichii LB 2178 'Agua Dulce'
+
+This small chin cactus comes from Paraguay's Chaco.[^llifle] It is the most numerous seed in the collection (20 seeds). Llifle describes it as relatively fast-growing and quick to flower, and its seed germinates in 7–14 days at 70–81°F (21–27°C).[^llifle] It prefers filtered sun or afternoon shade to full sun.[^llifle]
+
+> **Safety: spines.** None of the cited sources list Gymnocalycium as toxic. The spines can still lodge in skin, so handle plants with folded newspaper, foam or kitchen tongs when repotting.
+
+## At a glance
+
+| Item | Detail |
+| --- | --- |
+| Family | Cactaceae[^llifle] |
+| Name status | "friedrichii" is an invalid name for the pink-flowered form of *G. stenopleurum*[^llifle] |
+| Native range | South to northwestern Paraguay (Chaco, Boquerón department), among shrubs in high savanna[^llifle] |
+| Germination | 7–14 days at 70–81°F (21–27°C) under a cover[^llifle] |
+| Light | Filtered sunlight or afternoon shade;[^llifle] bright, indirect light indoors[^ncsu] |
+| Water | Water well in summer, but it's prone to rot; let the mix dry completely between waterings[^llifle][^ncsu] |
+| Cold | Not frost tolerant; bring indoors before temperatures drop below 50°F[^ncsu] |
+| Offsets | Seldom produced; grown from seed[^llifle] |
+
+## History and names
+
+Werdermann introduced the name *Gymnocalycium mihanovichii* var. *friedrichii* in 1936. Pazout suggested *G. friedrichii* in 1964, but that name was never officially accepted.[^llifle] Llifle groups three closely related plants, 'mihanovichii', 'friedrichii' and 'stenopleurum', and notes that many intermediate forms exist.[^llifle]
+
+The red, orange and yellow "moon cacti" sold grafted onto other cacti are color mutants in this group. They have no chlorophyll, so they can survive only when grafted onto a green cactus.[^llifle] Your seeds are the normal green form.
+
+LB 2178 is a field number, the collector's record of the wild population the seed came from. Llifle's photos of this population are from southwest of Agua Dulce, Alto Paraguay.[^llifle]
+
+## Where it grows wild
+
+It grows from south to northwestern Paraguay, in the Chaco of Boquerón department, among shrubs in high savanna.[^llifle] Kew lists the wider *G. mihanovichii* group as native from Paraguay to the Chaco and Formosa provinces of Argentina.[^kew]
+
+## Growth chart
+
+![Gymnocalycium friedrichii growth chart: seeds sprout in 7 to 14 days at 70 to 81 degrees F; adult plants are 10 to 12 cm tall or more and 6 to 12 cm across, with 8 to 14 prominent ribs; 3 to 6 spines per areole, 0.7 to 4 cm long; pale to purplish pink flowers 6 to 7 cm long; fruit up to 4 cm long and 1 cm across](images/gymnocalycium-growth.svg)
+
+The drawings are artistic, not botanical illustrations. Each panel has its own scale bar, so compare sizes within a panel, not across panels.
+
+Sizes and timings: all from Llifle's *G. friedrichii* entry.[^llifle]
+
+## Germination step by step
+
+1. **Mix.** Use a sterile pot and a sterile mix.[^umn] Choose a low-pH mix and avoid anything rich in limestone.[^llifle]
+2. **Sow.** Spread the seed evenly over the surface and cover it only very lightly with coarse sand.[^uaz]
+3. **Cover.** Cover the pot with glass or a clear dome.[^llifle]
+4. **Warmth.** Keep the mix at 70–81°F (21–27°C). Seeds sprout in 7–14 days.[^llifle]
+5. **Vent gradually.** Once the seedlings are well rooted, after about 1–2 weeks, remove the cover gradually and keep the pot ventilated.[^llifle]
+6. **No full sun** for young plants.[^llifle] A grow light on for 14–16 hours a day suits seedlings.[^isu]
+
+## Growth stages
+
+The plant tends to bronze in strong light, which encourages flowering.[^llifle]
+
+## Growing it in Lubbock
+
+- **Light:** It tolerates very bright light but prefers filtered sun or afternoon shade. Indoors it needs bright light with some direct sun.[^llifle] Strong midday summer sun can scorch it.[^llifle]
+- **Summer water:** Water moderately to heavily in summer, but don't overwater, because it's prone to rot.[^llifle] Let the mix dry out completely between waterings.[^ncsu]
+- **Winter:** Keep it dry.[^llifle] Water even less during its winter rest.[^ncsu]
+- **Cold:** It's not frost tolerant. Bring it indoors before temperatures drop below 50°F.[^ncsu] Lubbock's average first fall frost is around November 5.[^frost]
+- **Water quality:** It prefers a low-pH mix and stops growing in limestone-rich soil.[^llifle] Lubbock's tap water is hard, averaging 169 ppm in 2025,[^lubbockwater] and hard water is alkaline.[^rhsdrac] Rainwater or distilled water is the safer choice. If you switch to RO-DI or distilled water, feed calcium and magnesium; see [Supplies: water](supplies.html#water-tap-rainwater-and-ro-di).
+
+## Seasonal care summary
+
+| When | Where | Water | Feed |
+| --- | --- | --- | --- |
+| Spring to summer | Filtered sun or afternoon shade[^llifle] | Generously, but let it dry completely between waterings[^llifle][^ncsu] | High-potassium fertilizer in summer[^llifle] |
+| Before temperatures drop below 50°F | Indoors[^ncsu] | Reduce[^ncsu] | Stop |
+| Winter | Indoors, bright[^llifle] | Dry[^llifle] | None |
+
+## Soil, pots and repotting
+
+- **Mix:** A well-drained cactus mix,[^ncsu] with low pH and no limestone.[^llifle]
+- **Repotting:** Every other year.[^llifle]
+
+## Feeding
+
+Use a high-potassium fertilizer in summer.[^llifle] University of Minnesota Extension advises feeding cacti only once or twice a year, with a houseplant fertilizer higher in phosphorus than nitrogen, diluted to half strength.[^umn]
+
+## Indoor winter setup
+
+- **Mature plants:** Keep them bright and dry.[^llifle][^ncsu]
+- **Seedlings:** Keep them under a grow light, 14–16 hours a day.[^isu]
+- **Cold:** Keep them above 50°F indoors.[^ncsu]
+
+## Tips and tricks
+
+- **Avoid hot midday sun when moving outside.** Minnesota Extension advises keeping cacti out of hot sun from 11 a.m. to 3 p.m. when they first go outdoors.[^umn]
+- **Bronzing is OK.** A plant that bronzes in strong light is more likely to flower.[^llifle]
+
+## Propagation and shaping
+
+- **Seed** is the main method, because this plant seldom produces offsets.[^llifle]
+- **Grafting** is another way to propagate the group.[^ncsu]
+- **Keep the locality pure.** To keep the LB 2178 line true, cross it only with other LB 2178 plants.
+
+## Warnings and problems
+
+- **Rot:** It's prone to rot, so don't overwater.[^llifle]
+- **Sun scorch** from midday summer sun.[^llifle]
+- **Damping-off** in seedlings. Sterile pots and mix help prevent it.[^umn]
+- **Pests:** See [Pests and diseases](pests.html).
+
+## Troubleshooting
+
+| Symptom | Likely cause | Fix |
+| --- | --- | --- |
+| Seedlings collapse | Damping-off[^umndamp] | Use a sterile pot and mix next time[^umn] |
+| Soft base | Rot from overwatering[^llifle] | Let it dry completely between waterings[^ncsu] |
+| Tan or scorched patch | Midday summer sun[^llifle] | Filtered light[^llifle] |
+| Bronze or purple color | Strong light; normal[^llifle] | No fix needed |
+| Growth stops | Limestone-rich mix[^llifle] | Repot into a low-pH mix[^llifle] |
+
+## Photo references
+
+- [LLIFLE: Gymnocalycium friedrichii](https://www.llifle.net/Encyclopedia/CACTI/Family/Cactaceae/11932/Gymnocalycium_friedrichii)
+- [LLIFLE plant album: Gymnocalycium friedrichii](https://llifle.com/plant_album/11932/)
+
+## Sources
+
+Each numbered note links to the source for that statement.
+
+///SOURCES///
+
+[^llifle]: [LLIFLE Encyclopedia of Living Forms: Gymnocalycium friedrichii](https://www.llifle.net/Encyclopedia/CACTI/Family/Cactaceae/11932/Gymnocalycium_friedrichii).
+[^ncsu]: North Carolina State Extension. [Plant Toolbox: Gymnocalycium mihanovichii](https://plants.ces.ncsu.edu/plants/gymnocalycium-mihanovichii/common-name/moon-cactus/).
+[^kew]: Royal Botanic Gardens, Kew. [Plants of the World Online: Gymnocalycium mihanovichii](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:115434-2).
+[^umn]: University of Minnesota Extension. [Cacti and succulents](https://extension.umn.edu/gardening-minnesota/cacti-and-succulents).
+[^umndamp]: University of Minnesota Extension. [Damping off](https://extension.umn.edu/garden/yard-garden/diseases/damping-off/).
+[^uaz]: University of Arizona Cooperative Extension. [guide to propagating cacti (AZ1483)](https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1483.pdf).
+[^isu]: Iowa State University Extension. [How do I set up supplemental lights for my seedlings?](https://yardandgarden.extension.iastate.edu/faq/how-do-i-set-supplemental-lights-my-seedlings)
+[^frost]: The Old Farmer's Almanac, using NOAA 1991–2020 climate normals. [Lubbock frost dates](https://www.almanac.com/gardening/frostdates/TX/Lubbock).
+[^lubbockwater]: City of Lubbock. [Annual Water Quality Report](https://www.mylubbock.us/waterqualityreport), 2024 and 2025 editions. 2025 averages (ranges): hardness 169 ppm (81–244; 192 ppm in 2024), total alkalinity 197 ppm (183–206), sodium 158 ppm (36–260), chloride 179 ppm (19–315), calcium 30 ppm (18–42), magnesium 23 ppm (9–24), conductance 1,145 µmho/cm (557–1,692), and fluoride, which is added, 0.74 ppm (0.64–0.85).
+[^rhsdrac]: Royal Horticultural Society. [How to grow dracaena](https://www.rhs.org.uk/plants/dracaena/how-to-grow-dracaena), which explains why hard tap water is alkaline.

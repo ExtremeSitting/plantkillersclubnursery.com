@@ -1,0 +1,37 @@
+[default]
+# s3cmd config for Linode (Akamai) Object Storage, Chicago cluster us-ord-1.
+#
+# No secrets in this file. With access_key/secret_key blank, s3cmd reads
+# AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY from the environment
+# (set in .envrc). s3cmd finds this file through S3CMD_CONFIG.
+
+access_key =
+secret_key =
+access_token =
+
+# Endpoints
+host_base = us-ord-1.linodeobjects.com
+host_bucket = %(bucket)s.us-ord-1.linodeobjects.com
+website_endpoint = http://%(bucket)s.website-us-ord-1.linodeobjects.com/
+
+# Linode's own s3cmd guide keeps the default region. "US" also stops s3cmd
+# from sending a location constraint when it creates a bucket.
+bucket_location = US
+
+use_https = True
+signature_v2 = False
+check_ssl_certificate = True
+check_ssl_hostname = True
+
+# Uploads: guess types from the file extension (.html, .css), not libmagic.
+guess_mime_type = True
+use_mime_magic = False
+default_mime_type = binary/octet-stream
+encoding = UTF-8
+
+# No client-side encryption.
+encrypt = False
+gpg_command = /usr/bin/gpg
+
+proxy_host =
+proxy_port = 0

@@ -1,0 +1,136 @@
+---
+title: Stephanie's Christmas Seed Adventure
+description: Growing guides for desert rose, baobab, dragon tree, coffee, elephant's foot, Stephania and chin cactus from seed in Lubbock, Texas, with cited sources.
+---
+# Stephanie's Christmas Seed Adventure: Grower's Guide
+
+## Collection overview
+
+This collection covers 8 seed packets of 7 species. None of these plants can stay outdoors through a Lubbock winter. This page covers what the seeds have in common. Each plant has its own page covering its history, where it grows wild, how to germinate it, how to care for it through the year, and warnings. Every statement on these pages links to its source.
+
+| Plant | Common name | Seeds ordered | Guide |
+| --- | --- | --- | --- |
+| *Stephania erecta* | Stephania, potato plant | 5 × 1 pack = 5 | [Stephania erecta](stephania.html) |
+| *Adenium arabicum* 'Black God' | Desert rose | 5 × 1 = 5 | [Adenium arabicum](adenium.html) |
+| *Adenium arabicum*, black-skin form | Desert rose | 5 × 2 = 10 | [Adenium arabicum](adenium.html) |
+| *Dioscorea elephantipes* | Elephant's foot, tortoise plant | 5 × 2 = 10 | [Dioscorea elephantipes](dioscorea.html) |
+| *Gymnocalycium friedrichii* LB 2178 | Agua Dulce chin cactus | 10 × 2 = 20 | [Gymnocalycium friedrichii](gymnocalycium.html) |
+| *Coffea arabica* | Arabica coffee | 15 × 2 = 30 | [Coffea arabica](coffee.html) |
+| *Adansonia digitata* | African baobab | 5 × 2 = 10 | [Adansonia digitata](baobab.html) |
+| *Dracaena draco* | Dragon tree | 10 × 2 = 20 | [Dracaena draco](dragon-tree.html) |
+
+**How to use these guides.** Read this page first, then each plant's page before you sow it. Don't sow every seed at once. Holding some back gives you a second chance if the first sowing fails. Temperatures are in °F.
+
+More help: [Pests and diseases](pests.html) · [Supplies](supplies.html) · [FAQ](faq.html) · [Glossary](glossary.html) · [Printable growth diary](diary.html)
+
+## Lubbock growing conditions
+
+| Factor | Lubbock | What it means for these seeds |
+| --- | --- | --- |
+| Hardiness zone | 7b: average coldest winter night 5 to 10°F[^agrilife] | To be hardy in Lubbock, a plant must survive sustained temperatures of 0°F.[^txmg] None of these can, so grow them all in pots and bring them indoors. |
+| Frost dates | Average last spring frost about Apr 2; first fall frost about Nov 5[^frost] | Each plant page gives its own temperature for moving outdoors and back in. |
+| Rainfall | 18.33 in a year (1991–2020 average)[^nws] | Dry air. Coffee and Stephania need extra care indoors (see their pages). |
+| Spring storms | Severe weather typically builds in spring. The airport has recorded gusts over 60 mph, and severe hail has hit the city.[^nwswind][^nwshail] | Use heavy pots and move plants under cover when storms are forecast. |
+| Tap water | Hard: averaged 169 ppm in 2025 and 192 ppm in 2024; high in alkalinity, sodium and chloride; fluoride is added[^lubbockwater] ([compare with RO-DI](supplies.html#water-tap-rainwater-and-ro-di)) | Hard tap water is alkaline.[^rhsdrac] Gymnocalycium dislikes lime,[^llifle] and dracaena leaf tips brown from fluoride in tap water.[^rhsdrac] |
+
+## Shared seed-starting setup
+
+**Equipment**
+
+- **Heat mat:** Bottom heat speeds germination.[^uh] Each plant page gives its own target temperature, and they differ. Dragon tree wants about 68°F,[^rhs-draco] while baobab wants about 85°F.[^botstud]
+- **Grow light:** Run it 14–16 hours a day on a timer. Hang LED fixtures about 8–12 in above the plants, or most fluorescent fixtures 4–6 in above.[^isu]
+- **Clean pots and sterile mix:** Use new potting mix, and don't reuse old mix.[^umndamp] Clean used pots and trays by soaking them for 30 minutes in 1 part household bleach to 9 parts water.[^umndamp][^wiscdamp]
+- **Deep pots for taprooted seedlings:** Coffee seedlings left in shallow containers develop bent taproots.[^uh]
+
+**Mixes used in this collection**
+
+| Plant | Mix the cited source recommends |
+| --- | --- |
+| Adenium | Mostly mineral, such as coarse pumice with coir, sand, gravel or perlite. Not mainly bagged potting soil.[^uaz] |
+| Gymnocalycium | Well-drained cactus mix[^ncsu-gymno] with low pH and no limestone[^llifle] |
+| Dioscorea | Gritty, very well-draining compost with a layer of grit on top[^rhs-dio] |
+| Baobab | Well-drained, neutral to slightly acid, sandy compost[^rhs-baobab] |
+| Dragon tree | Peat-free, loam-based potting compost[^rhs-draco] |
+| Stephania | Cactus and succulent mix with grit or sand[^ukh] |
+| Coffee | Sterile perlite with peat or vermiculite for seed;[^uh] loam-based compost with extra organic matter for plants[^rhs-coffee] |
+
+**Preventing damping-off.** Damping-off kills seedlings at the soil line. Its most common causes are *Rhizoctonia* and *Fusarium* fungi and the water mold *Pythium*. All of them thrive in cool, wet conditions.[^umndamp] Use pasteurized or new mix,[^wiscdamp][^umndamp] and clean pots.[^umndamp] To pasteurize mix at home, heat it until it holds 180°F for 30 minutes.[^psu]
+
+## Quick reference
+
+| Plant | Before sowing | Germination | Time to sprout | Cold limit | Toxic? |
+| --- | --- | --- | --- | --- | --- |
+| Adenium | Sow fresh seed on the surface[^llifle-ad] | Warm; grows actively above 80°F[^uaz] | Days[^uaz] | Damage below 50°F[^uaz] | Yes: dogs, cats, horses[^aspca-ad] |
+| Baobab | Scarify, then soak overnight[^waf] | One study used 86°F[^botstud] | 30–50 days[^waf] | No frost[^rhs-baobab] | Fruit pulp is eaten[^nparks] |
+| Gymnocalycium | Sow on the surface; cover very lightly with sand[^uazcactus] | 70–81°F[^llifle] | 7–14 days[^llifle] | Indoors below 50°F[^ncsu-gymno] | Not listed as toxic; spines |
+| Coffee | Parchment seed, sown within about 3 months[^fao] | Bottom heat helps[^uh] | Shoots in 30–50 days[^fao] | Leaf drop below 55°F[^ncsu-coffee] | Caffeine; dogs and cats[^vca] |
+| Stephania | Soak for 24 hours[^ukh] | Above 64°F[^ukh] | Up to 5 months[^ukh] | Never below 59°F[^ukh] | Poisonous[^ukh] |
+| Dioscorea | Sow in spring[^rhs-dio] | 66–75°F[^rhs-dio] | — | About 41–50°F (RHS H1C)[^rhs-dio] | Toxic if eaten; skin irritant[^rhs-dio] |
+| Dragon tree | Remove pulp; soak for 24 hours; sow in the dark[^frontiers][^reforesta] | 64–70°F[^rhs-draco] | — | About 41–50°F (RHS H1C)[^rhs-draco] | Yes: dogs and cats[^aspca-drac] |
+
+## When to sow
+
+- **Coffee: now.** Its seed loses viability within about three months.[^fao]
+- **Dragon tree and Dioscorea: spring,** at the temperatures in the table.[^rhs-draco][^rhs-dio]
+- **Adenium: when it's warm.** Extension advises sowing in conditions like its peak growing season.[^uaz] With a heat mat and grow light, late winter indoors works.
+- **Baobab, Gymnocalycium and Stephania:** whenever you can hold the temperatures in the table.[^botstud][^llifle][^ukh]
+
+## Safety warnings
+
+Several of these plants are poisonous to people or pets. Grow them out of reach of children, dogs and cats.
+
+- **Adenium:** Its sap contains cardiac glycosides. The ASPCA lists it as toxic to dogs, cats and horses.[^aspca-ad] Wash off any sap and keep it away from your eyes.[^uaz]
+- **Dragon tree:** Toxic to dogs and cats because of saponins.[^aspca-drac]
+- **Coffee:** Caffeine is dangerous to dogs and cats.[^vca]
+- **Stephania:** Classified as poisonous.[^ukh]
+- **Dioscorea:** Toxic if eaten, a skin irritant, and toxic to dogs.[^rhs-dio]
+- **Baobab seed treatment:** Studies have used concentrated sulfuric acid to break the seed coat.[^jas] That is dangerous at home. Nick the seed instead.[^waf]
+
+**If someone swallows part of a plant,** call Poison Help at 1-800-222-1222. It's free, confidential, and available 24 hours a day, 7 days a week, with interpreters in 161 languages. A poison expert will tell you what to do and can stay on the line while you get other help.[^poison] **If a pet eats part of a plant,** call the ASPCA Animal Poison Control Center at (888) 426-4435, available 24/7. A consultation fee may apply.[^apcc]
+
+## About the pictures
+
+The drawn growth-stage strips and sowing chart from earlier versions of this site have been removed. Some of their timings and temperatures didn't match the sources cited here. Each plant page's "Photo references" section links to photos from the cited sources. Taking your own photo of each pot every 2 weeks, in the [growth diary](diary.html), is the best record of how your seedlings develop.
+
+## Sources
+
+Each numbered note links to the source for that statement. Plant-specific sources are also listed at the end of each plant page.
+
+///SOURCES///
+
+[^agrilife]: Texas A&M AgriLife Extension (2024). [USDA Winter Plant Hardiness Zone Map memo](https://leon.agrilife.org/files/2024/09/2024-09Sept16-USDA-Winter-Plant-Hardiness-Zone-Map.pdf). Lubbock: zone 7b, 5–10°F.
+[^txmg]: Lubbock Master Gardener Association, Texas Master Gardeners. [Climate information](https://txmg.org/lubbock/resources/climate-information/).
+[^frost]: The Old Farmer's Almanac, using NOAA 1991–2020 climate normals. [Lubbock frost dates](https://www.almanac.com/gardening/frostdates/TX/Lubbock).
+[^nws]: National Weather Service Lubbock. [Lubbock 1991–2020 climate normals](https://www.weather.gov/lub/climate-klbb-norm-yearly).
+[^nwswind]: National Weather Service Lubbock. [April 2025 storm data](https://www.weather.gov/media/lub/stormdata/2025/sd-202504.pdf) (62 mph gust at the airport) and [April 2025 severe-weather season summary](https://www.weather.gov/lub/events-2025-20250422-storms).
+[^nwshail]: National Weather Service Lubbock. [April 2023 storm data](https://weather.gov/media/lub/stormdata/2023/sd-202304.pdf) (severe hail across western and southern Lubbock).
+[^lubbockwater]: City of Lubbock. [Annual Water Quality Report](https://www.mylubbock.us/waterqualityreport), 2024 and 2025 editions. 2025 averages (ranges): hardness 169 ppm (81–244; 192 ppm in 2024), total alkalinity 197 ppm (183–206), sodium 158 ppm (36–260), chloride 179 ppm (19–315), calcium 30 ppm (18–42), magnesium 23 ppm (9–24), conductance 1,145 µmho/cm (557–1,692), and fluoride, which is added, 0.74 ppm (0.64–0.85).
+[^rhsdrac]: Royal Horticultural Society. [How to grow dracaena](https://www.rhs.org.uk/plants/dracaena/how-to-grow-dracaena).
+[^llifle]: [LLIFLE: Gymnocalycium friedrichii](https://www.llifle.net/Encyclopedia/CACTI/Family/Cactaceae/11932/Gymnocalycium_friedrichii).
+[^llifle-ad]: [LLIFLE: Adenium arabicum](https://llifle.com/Encyclopedia/PLANT/Family/Apocynaceae/111/Adenium_arabicum).
+[^uh]: Kawabata, A., Miyahira, M. and Nakamoto, S. (2022). [Germinating Coffea liberica Rootstock Seedlings (FN-65)](https://www.ctahr.hawaii.edu/oc/freepubs/pdf/FN-65.pdf). University of Hawaii CTAHR.
+[^isu]: Iowa State University Extension. [How do I set up supplemental lights for my seedlings?](https://yardandgarden.extension.iastate.edu/faq/how-do-i-set-supplemental-lights-my-seedlings)
+[^umndamp]: University of Minnesota Extension. [Damping off](https://extension.umn.edu/garden/yard-garden/diseases/damping-off/).
+[^wiscdamp]: University of Wisconsin–Madison Extension. [Dampening damping-off: tips on seed starting to avoid disease](https://hort.extension.wisc.edu/dampening-damping-off-tips-on-seed-starting-to-avoid-disease/).
+[^psu]: Penn State Extension. [How to pasteurize medium and sterilize containers and tools](https://extension.psu.edu/how-to-pasteurize-medium-and-sterilize-containers-and-tools).
+[^uaz]: Chamberland, M. (2021). [Growing Adeniums in Southern Arizona (AZ1953)](https://extension.arizona.edu/sites/default/files/2024-08/az1953-2021.pdf). University of Arizona Cooperative Extension.
+[^uazcactus]: University of Arizona Cooperative Extension. [guide to propagating cacti (AZ1483)](https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1483.pdf).
+[^ncsu-gymno]: North Carolina State Extension. [Plant Toolbox: Gymnocalycium mihanovichii](https://plants.ces.ncsu.edu/plants/gymnocalycium-mihanovichii/common-name/moon-cactus/).
+[^ncsu-coffee]: North Carolina State Extension. [Plant Toolbox: Coffea arabica](https://plants.ces.ncsu.edu/plants/coffea-arabica/).
+[^rhs-dio]: Royal Horticultural Society. [Dioscorea elephantipes](https://www.rhs.org.uk/Plants/5913/Dioscorea-elephantipes/Details).
+[^rhs-baobab]: Royal Horticultural Society. [Adansonia digitata](https://www.rhs.org.uk/plants/424/adansonia-digitata/details).
+[^rhs-draco]: Royal Horticultural Society. [Dracaena draco](https://www.rhs.org.uk/plants/6092/dracaena-draco/details).
+[^rhs-coffee]: Royal Horticultural Society. [Coffea arabica](https://www.rhs.org.uk/Plants/4159/wd/Details).
+[^ukh]: UK Houseplants. [Stephania pierrei (Stephania erecta) care guide](https://www.ukhouseplants.com/plants/stephania-erecta). A specialist houseplant site, not an academic source.
+[^waf]: World Agroforestry (ICRAF). [Suitable Tree database: Adansonia digitata](https://apps.worldagroforestry.org/suitable-tree/node/28292).
+[^botstud]: *Botanical Studies* (2020). [study comparing hot-water and acid pre-treatments of baobab seed](https://as-botanicalstudies.springeropen.com/articles/10.1186/s40529-020-00296-0).
+[^jas]: *Journal of Agricultural Science* (1991). [Studies on germination of Adansonia digitata seeds](https://doi.org/10.1017/S0021859600078990).
+[^nparks]: National Parks Board Singapore. [Flora & Fauna Web: Adansonia digitata](https://www.nparks.gov.sg/FloraFaunaWeb/Flora/2/6/2696).
+[^fao]: Food and Agriculture Organization of the United Nations. [Arabica coffee manual for Lao PDR: seed and nursery](https://www.fao.org/4/ae939e/ae939e04.htm).
+[^vca]: VCA Animal Hospitals. [Caffeine toxicity in pets](https://www.vcahospitals.com/know-your-pet/caffeine-toxicity-in-pets).
+[^frontiers]: *Frontiers in Ecology and Evolution* (2019). [study of seed dispersal in the dragon tree](https://www.frontiersin.org/articles/10.3389/fevo.2019.00039/full).
+[^reforesta]: Kheloufi, A. et al. (2020). [study of pre-soaking, substrate and light effects on Dracaena draco germination](https://journal.reforestationchallenges.org/index.php/REFOR/article/view/124). *Reforesta* 9.
+[^aspca-ad]: ASPCA Animal Poison Control Center. [Desert Rose](https://www.aspca.org/Pet-care/poison-control/Plants/desert-rose).
+[^aspca-drac]: ASPCA Animal Poison Control Center. [Dracaena](https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/dracaena).
+[^poison]: U.S. Health Resources and Services Administration. [Calling Poison Help](https://poisonhelp.hrsa.gov/faq/calling-poison-help).
+[^apcc]: ASPCA. [Animal Poison Control](https://www.aspca.org/pet-care/animal-poison-control).
