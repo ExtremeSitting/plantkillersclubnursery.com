@@ -1,0 +1,74 @@
+name: Check
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    working-directory: plant-site/seed-site
+
+jobs:
+  build:
+    name: Build and verify site
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: plant-site/seed-site/requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Build site
+        run: python3 build.py
+
+      - name: Growth charts are up to date
+        run: |
+          python3 tools/make_growth_charts.py
+          if ! git diff --exit-code -- static/images; then
+            echo "::error::Growth-chart SVGs are out of date. Run 'python3 tools/make_growth_charts.py' and commit the result."
+            exit 1
+          fi
+
+      - name: Internal links resolve
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --offline --no-progress --root-dir "${{ github.workspace }}/plant-site/seed-site/public" plant-site/seed-site/public
+          fail: true
+
+      # Source sites (Kew, RHS, extension services) sometimes block bots or
+      # time out, so dead external links are reported but don't fail the run.
+      - name: External links (report only)
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --no-progress --max-retries 2 --timeout 30 --accept 200..=299,403,429 plant-site/seed-site/public
+          fail: false
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: plant-site/seed-site/public
+          retention-days: 7
+
+  shellcheck:
+    name: Lint shell scripts
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: shellcheck
+        run: shellcheck deploy.sh tools/*.sh

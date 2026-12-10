@@ -2,12 +2,13 @@
 # Deploy the Plant Killers Club Nursery site (home page plus /seed-adventure/)
 # to Linode (Akamai) Object Storage.
 #
-# Before the first run:
-#   1. Install s3cmd and run "s3cmd --configure" with your Object Storage
-#      access key, secret key and the cluster host (see README.md).
-#   2. Set BUCKET and REGION below (or export them before running).
+# Needs s3cmd, with S3CMD_CONFIG pointing at the repo's s3cfg and the
+# Object Storage keys in AWS_ACCESS_KEY_ID / AWS_SECRET_ACCESS_KEY
+# (both set by .envrc locally, and by GitHub Actions in CI).
 #
 # Usage:  ./deploy.sh
+#         SKIP_BUCKET_SETUP=1 ./deploy.sh   # upload only; don't create the
+#                                           # bucket or change website settings
 set -euo pipefail
 
 # The bucket name MUST equal the full hostname visitors will type.
@@ -28,11 +29,13 @@ cd "$(dirname "$0")"
 echo "==> Building site"
 python3 build.py
 
-echo "==> Creating bucket s3://${BUCKET} (skipped if it exists)"
-$S3 mb "s3://${BUCKET}" 2>/dev/null || true
+if [ "${SKIP_BUCKET_SETUP:-0}" != 1 ]; then
+  echo "==> Creating bucket s3://${BUCKET} (skipped if it exists)"
+  $S3 mb "s3://${BUCKET}" 2>/dev/null || true
 
-echo "==> Turning on static website hosting"
-$S3 ws-create --ws-index=index.html --ws-error=404.html "s3://${BUCKET}"
+  echo "==> Turning on static website hosting"
+  $S3 ws-create --ws-index=index.html --ws-error=404.html "s3://${BUCKET}"
+fi
 
 echo "==> Uploading files (public-read)"
 $S3 sync --acl-public --delete-removed --no-mime-magic --guess-mime-type \

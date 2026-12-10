@@ -23,7 +23,7 @@ To add a new section to the nursery later, give it its own folder under `public/
 ## 1. Build and preview locally
 
 ```bash
-pip install markdown          # once
+pip install -r requirements.txt   # once
 python3 build.py
 python3 -m http.server -d public 8000
 ```
