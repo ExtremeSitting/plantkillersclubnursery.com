@@ -138,7 +138,7 @@ Each numbered note links to the source for that statement.
 [^rhs]: Royal Horticultural Society. [Coffea arabica](https://www.rhs.org.uk/Plants/4159/wd/Details).
 [^rhsdrac]: Royal Horticultural Society. [How to grow dracaena](https://www.rhs.org.uk/plants/dracaena/how-to-grow-dracaena), which explains why hard tap water is alkaline.
 [^fao]: Food and Agriculture Organization of the United Nations. [Arabica coffee manual for Lao PDR: seed and nursery](https://www.fao.org/4/ae939e/ae939e04.htm).
-[^uh]: Kawabata, A., Miyahira, M. and Nakamoto, S. (2022). [Germinating Coffea liberica Rootstock Seedlings (FN-65)](https://www.ctahr.hawaii.edu/oc/freepubs/pdf/FN-65.pdf). University of Hawaii CTAHR. Written for a related species; used here only for general seed-starting practice.
+[^uh]: Kawabata, A., Miyahira, M. and Nakamoto, S. (2022). [Germinating Coffea liberica Rootstock Seedlings (FN-65)](https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/FN-65.pdf). University of Hawaii CTAHR. Written for a related species; used here only for general seed-starting practice.
 [^usda]: USDA-ARS National Plant Germplasm System (2020). [Coffee Crop Vulnerability Statement](https://www.ars-grin.gov/npgs/cgc_reports/2020%20-%20Coffee%20Vulnerability%20Statement.pdf), on arabica's self-fertilization.
 [^nca]: National Coffee Association USA. [The History of Coffee](https://www.ncausa.org/i4a/pages/index.cfm?pageID=68).
 [^vca]: VCA Animal Hospitals. [Caffeine toxicity in pets](https://www.vcahospitals.com/know-your-pet/caffeine-toxicity-in-pets).

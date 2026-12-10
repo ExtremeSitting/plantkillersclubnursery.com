@@ -140,5 +140,5 @@ Each numbered note links to the source for that statement.
 [^cpb]: *Chemical and Pharmaceutical Bulletin* (1990), vol. 38 no. 3, p. 669: [study of the cardiac glycosides of Adenium obesum](https://www.jstage.jst.go.jp/article/cpb1958/38/3/38_3_669/_article), reporting 30 cardiac glycosides.
 [^poison]: U.S. Health Resources and Services Administration. [Calling Poison Help](https://poisonhelp.hrsa.gov/faq/calling-poison-help).
 [^apcc]: ASPCA. [Animal Poison Control](https://www.aspca.org/pet-care/animal-poison-control). A consultation fee may apply.
-[^agrilife]: Texas A&M AgriLife Extension (2024). [USDA Winter Plant Hardiness Zone Map memo](https://leon.agrilife.org/files/2024/09/2024-09Sept16-USDA-Winter-Plant-Hardiness-Zone-Map.pdf). Lubbock: zone 7b, 5–10°F.
+[^agrilife]: USDA Agricultural Research Service (2023). [Plant Hardiness Zone Map](https://planthardiness.ars.usda.gov/); enter ZIP code 79401 for Lubbock. Also summarised for Texas in Texas A&M AgriLife Extension (2024), [USDA Winter Plant Hardiness Zone Map memo](https://leon.agrilife.org/files/2024/09/2024-09Sept16-USDA-Winter-Plant-Hardiness-Zone-Map.pdf). Lubbock: zone 7b, 5–10°F.
 [^isu]: Iowa State University Extension. [How do I set up supplemental lights for my seedlings?](https://yardandgarden.extension.iastate.edu/faq/how-do-i-set-supplemental-lights-my-seedlings)

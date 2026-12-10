@@ -101,7 +101,7 @@ Each numbered note links to the source for that statement.
 
 ///SOURCES///
 
-[^uh]: Kawabata, A., Miyahira, M. and Nakamoto, S. (2022). [Germinating Coffea liberica Rootstock Seedlings (FN-65)](https://www.ctahr.hawaii.edu/oc/freepubs/pdf/FN-65.pdf). University of Hawaii CTAHR.
+[^uh]: Kawabata, A., Miyahira, M. and Nakamoto, S. (2022). [Germinating Coffea liberica Rootstock Seedlings (FN-65)](https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/FN-65.pdf). University of Hawaii CTAHR.
 [^rhs-draco]: Royal Horticultural Society. [Dracaena draco](https://www.rhs.org.uk/plants/6092/dracaena-draco/details).
 [^botstud]: *Botanical Studies* (2020). [study comparing hot-water and acid pre-treatments of baobab seed](https://as-botanicalstudies.springeropen.com/articles/10.1186/s40529-020-00296-0).
 [^isu]: Iowa State University Extension. [How do I set up supplemental lights for my seedlings?](https://yardandgarden.extension.iastate.edu/faq/how-do-i-set-supplemental-lights-my-seedlings)

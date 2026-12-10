@@ -129,7 +129,7 @@ Each numbered note links to the source for that statement.
 [^kew]: Royal Botanic Gardens, Kew. [Plants of the World Online: Gymnocalycium mihanovichii](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:115434-2).
 [^umn]: University of Minnesota Extension. [Cacti and succulents](https://extension.umn.edu/gardening-minnesota/cacti-and-succulents).
 [^umndamp]: University of Minnesota Extension. [Damping off](https://extension.umn.edu/garden/yard-garden/diseases/damping-off/).
-[^uaz]: University of Arizona Cooperative Extension. [guide to propagating cacti (AZ1483)](https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1483.pdf).
+[^uaz]: Kelly, J. (2009). [How to Propagate Agaves and Cacti from Cuttings and Seed (AZ1483)](https://www.extension.arizona.edu/publication/how-propagate-agaves-and-cacti-cuttings-and-seed). University of Arizona Cooperative Extension.
 [^isu]: Iowa State University Extension. [How do I set up supplemental lights for my seedlings?](https://yardandgarden.extension.iastate.edu/faq/how-do-i-set-supplemental-lights-my-seedlings)
 [^frost]: The Old Farmer's Almanac, using NOAA 1991–2020 climate normals. [Lubbock frost dates](https://www.almanac.com/gardening/frostdates/TX/Lubbock).
 [^lubbockwater]: City of Lubbock. [Annual Water Quality Report](https://www.mylubbock.us/waterqualityreport), 2024 and 2025 editions. 2025 averages (ranges): hardness 169 ppm (81–244; 192 ppm in 2024), total alkalinity 197 ppm (183–206), sodium 158 ppm (36–260), chloride 179 ppm (19–315), calcium 30 ppm (18–42), magnesium 23 ppm (9–24), conductance 1,145 µmho/cm (557–1,692), and fluoride, which is added, 0.74 ppm (0.64–0.85).

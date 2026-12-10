@@ -98,7 +98,7 @@ Each numbered note links to the source for that statement. Plant-specific source
 
 ///SOURCES///
 
-[^agrilife]: Texas A&M AgriLife Extension (2024). [USDA Winter Plant Hardiness Zone Map memo](https://leon.agrilife.org/files/2024/09/2024-09Sept16-USDA-Winter-Plant-Hardiness-Zone-Map.pdf). Lubbock: zone 7b, 5–10°F.
+[^agrilife]: USDA Agricultural Research Service (2023). [Plant Hardiness Zone Map](https://planthardiness.ars.usda.gov/); enter ZIP code 79401 for Lubbock. Also summarised for Texas in Texas A&M AgriLife Extension (2024), [USDA Winter Plant Hardiness Zone Map memo](https://leon.agrilife.org/files/2024/09/2024-09Sept16-USDA-Winter-Plant-Hardiness-Zone-Map.pdf). Lubbock: zone 7b, 5–10°F.
 [^txmg]: Lubbock Master Gardener Association, Texas Master Gardeners. [Climate information](https://txmg.org/lubbock/resources/climate-information/).
 [^frost]: The Old Farmer's Almanac, using NOAA 1991–2020 climate normals. [Lubbock frost dates](https://www.almanac.com/gardening/frostdates/TX/Lubbock).
 [^nws]: National Weather Service Lubbock. [Lubbock 1991–2020 climate normals](https://www.weather.gov/lub/climate-klbb-norm-yearly).
@@ -108,13 +108,13 @@ Each numbered note links to the source for that statement. Plant-specific source
 [^rhsdrac]: Royal Horticultural Society. [How to grow dracaena](https://www.rhs.org.uk/plants/dracaena/how-to-grow-dracaena).
 [^llifle]: [LLIFLE: Gymnocalycium friedrichii](https://www.llifle.net/Encyclopedia/CACTI/Family/Cactaceae/11932/Gymnocalycium_friedrichii).
 [^llifle-ad]: [LLIFLE: Adenium arabicum](https://llifle.com/Encyclopedia/PLANT/Family/Apocynaceae/111/Adenium_arabicum).
-[^uh]: Kawabata, A., Miyahira, M. and Nakamoto, S. (2022). [Germinating Coffea liberica Rootstock Seedlings (FN-65)](https://www.ctahr.hawaii.edu/oc/freepubs/pdf/FN-65.pdf). University of Hawaii CTAHR.
+[^uh]: Kawabata, A., Miyahira, M. and Nakamoto, S. (2022). [Germinating Coffea liberica Rootstock Seedlings (FN-65)](https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/FN-65.pdf). University of Hawaii CTAHR.
 [^isu]: Iowa State University Extension. [How do I set up supplemental lights for my seedlings?](https://yardandgarden.extension.iastate.edu/faq/how-do-i-set-supplemental-lights-my-seedlings)
 [^umndamp]: University of Minnesota Extension. [Damping off](https://extension.umn.edu/garden/yard-garden/diseases/damping-off/).
 [^wiscdamp]: University of Wisconsin–Madison Extension. [Dampening damping-off: tips on seed starting to avoid disease](https://hort.extension.wisc.edu/dampening-damping-off-tips-on-seed-starting-to-avoid-disease/).
 [^psu]: Penn State Extension. [How to pasteurize medium and sterilize containers and tools](https://extension.psu.edu/how-to-pasteurize-medium-and-sterilize-containers-and-tools).
 [^uaz]: Chamberland, M. (2021). [Growing Adeniums in Southern Arizona (AZ1953)](https://extension.arizona.edu/sites/default/files/2024-08/az1953-2021.pdf). University of Arizona Cooperative Extension.
-[^uazcactus]: University of Arizona Cooperative Extension. [guide to propagating cacti (AZ1483)](https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1483.pdf).
+[^uazcactus]: Kelly, J. (2009). [How to Propagate Agaves and Cacti from Cuttings and Seed (AZ1483)](https://www.extension.arizona.edu/publication/how-propagate-agaves-and-cacti-cuttings-and-seed). University of Arizona Cooperative Extension.
 [^ncsu-gymno]: North Carolina State Extension. [Plant Toolbox: Gymnocalycium mihanovichii](https://plants.ces.ncsu.edu/plants/gymnocalycium-mihanovichii/common-name/moon-cactus/).
 [^ncsu-coffee]: North Carolina State Extension. [Plant Toolbox: Coffea arabica](https://plants.ces.ncsu.edu/plants/coffea-arabica/).
 [^rhs-dio]: Royal Horticultural Society. [Dioscorea elephantipes](https://www.rhs.org.uk/Plants/5913/Dioscorea-elephantipes/Details).
@@ -129,7 +129,7 @@ Each numbered note links to the source for that statement. Plant-specific source
 [^fao]: Food and Agriculture Organization of the United Nations. [Arabica coffee manual for Lao PDR: seed and nursery](https://www.fao.org/4/ae939e/ae939e04.htm).
 [^vca]: VCA Animal Hospitals. [Caffeine toxicity in pets](https://www.vcahospitals.com/know-your-pet/caffeine-toxicity-in-pets).
 [^frontiers]: *Frontiers in Ecology and Evolution* (2019). [study of seed dispersal in the dragon tree](https://www.frontiersin.org/articles/10.3389/fevo.2019.00039/full).
-[^reforesta]: Kheloufi, A. et al. (2020). [study of pre-soaking, substrate and light effects on Dracaena draco germination](https://journal.reforestationchallenges.org/index.php/REFOR/article/view/124). *Reforesta* 9.
+[^reforesta]: Kheloufi, A. et al. (2019). [Effect of pre-soaking, substrate and light availability on seed germination and seedling establishment of Dracaena draco](https://doi.org/10.21750/REFOR.9.03.77). *Reforesta* 9: 20–29.
 [^aspca-ad]: ASPCA Animal Poison Control Center. [Desert Rose](https://www.aspca.org/Pet-care/poison-control/Plants/desert-rose).
 [^aspca-drac]: ASPCA Animal Poison Control Center. [Dracaena](https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/dracaena).
 [^poison]: U.S. Health Resources and Services Administration. [Calling Poison Help](https://poisonhelp.hrsa.gov/faq/calling-poison-help).

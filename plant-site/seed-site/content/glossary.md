@@ -325,7 +325,7 @@ Each numbered note links to the source for that statement.
 [^wcr]: World Coffee Research (2020). [Study: All Arabica derived from a single ancestral plant](https://worldcoffeeresearch.org/news/2020/study-all-arabica-derived-from-a-single-ancestral-plant).
 [^usda]: USDA-ARS National Plant Germplasm System (2020). [Coffee Crop Vulnerability Statement](https://www.ars-grin.gov/npgs/cgc_reports/2020%20-%20Coffee%20Vulnerability%20Statement.pdf).
 [^atk]: America's Test Kitchen. [Roasting coffee in a popcorn popper](https://www.americastestkitchen.com/how_tos/6598-roasting-coffee-in-a-popcorn-popper).
-[^uh]: Kawabata, A., Miyahira, M. and Nakamoto, S. (2022). [Germinating Coffea liberica Rootstock Seedlings (FN-65)](https://www.ctahr.hawaii.edu/oc/freepubs/pdf/FN-65.pdf). University of Hawaii CTAHR.
+[^uh]: Kawabata, A., Miyahira, M. and Nakamoto, S. (2022). [Germinating Coffea liberica Rootstock Seedlings (FN-65)](https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/FN-65.pdf). University of Hawaii CTAHR.
 [^ncsu-gymno]: North Carolina State Extension. [Plant Toolbox: Gymnocalycium mihanovichii](https://plants.ces.ncsu.edu/plants/gymnocalycium-mihanovichii/common-name/moon-cactus/).
 [^llifle]: [LLIFLE Encyclopedia of Living Forms: Gymnocalycium friedrichii](https://www.llifle.net/Encyclopedia/CACTI/Family/Cactaceae/11932/Gymnocalycium_friedrichii).
 [^osu]: Oregon State University. [Landscape Plants: Adansonia digitata](https://landscapeplants.oregonstate.edu/plants/adansonia-digitata).
@@ -333,7 +333,7 @@ Each numbered note links to the source for that statement.
 [^sanbi]: South African National Biodiversity Institute. [PlantZAfrica: Dioscorea elephantipes](https://pza.sanbi.org/node/10058).
 [^kew]: Royal Botanic Gardens, Kew. [Plants of the World Online: Dioscorea elephantipes](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:317936-1/general-information).
 [^prosea]: Plant Resources of South-East Asia (PROSEA). [Stephania](https://prosea.prota4u.org/view.aspx?id=449).
-[^agrilife]: Texas A&M AgriLife Extension (2024). [USDA Winter Plant Hardiness Zone Map memo](https://leon.agrilife.org/files/2024/09/2024-09Sept16-USDA-Winter-Plant-Hardiness-Zone-Map.pdf).
+[^agrilife]: USDA Agricultural Research Service (2023). [Plant Hardiness Zone Map](https://planthardiness.ars.usda.gov/); enter ZIP code 79401 for Lubbock. Also summarised for Texas in Texas A&M AgriLife Extension (2024), [USDA Winter Plant Hardiness Zone Map memo](https://leon.agrilife.org/files/2024/09/2024-09Sept16-USDA-Winter-Plant-Hardiness-Zone-Map.pdf).
 [^frost]: The Old Farmer's Almanac, using NOAA 1991–2020 climate normals. [Lubbock frost dates](https://www.almanac.com/gardening/frostdates/TX/Lubbock).
 [^psu]: Penn State Extension. [How to pasteurize medium and sterilize containers and tools](https://extension.psu.edu/how-to-pasteurize-medium-and-sterilize-containers-and-tools).
 [^rhsdrac]: Royal Horticultural Society. [How to grow dracaena](https://www.rhs.org.uk/plants/dracaena/how-to-grow-dracaena).

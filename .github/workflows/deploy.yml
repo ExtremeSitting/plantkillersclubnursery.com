@@ -1,12 +1,8 @@
 name: Deploy
 
+# Manual only: run from the Actions tab ("Deploy" -> "Run workflow"),
+# or with: gh workflow run deploy.yml --ref main
 on:
-  push:
-    branches: [main]
-    paths:
-      - "plant-site/seed-site/**"
-      - "s3cfg.example"
-      - ".github/workflows/deploy.yml"
   workflow_dispatch:
 
 permissions:

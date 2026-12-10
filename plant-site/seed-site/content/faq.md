@@ -68,7 +68,7 @@ Each numbered note links to the source for that statement.
 [^ukh]: UK Houseplants. [Stephania pierrei care guide](https://www.ukhouseplants.com/plants/stephania-erecta). A specialist houseplant site.
 [^rhs-draco]: Royal Horticultural Society. [Dracaena draco](https://www.rhs.org.uk/plants/6092/dracaena-draco/details).
 [^txmg]: Lubbock Master Gardener Association. [Climate information](https://txmg.org/lubbock/resources/climate-information/).
-[^agrilife]: Texas A&M AgriLife Extension (2024). [USDA Winter Plant Hardiness Zone Map memo](https://leon.agrilife.org/files/2024/09/2024-09Sept16-USDA-Winter-Plant-Hardiness-Zone-Map.pdf).
+[^agrilife]: USDA Agricultural Research Service (2023). [Plant Hardiness Zone Map](https://planthardiness.ars.usda.gov/); enter ZIP code 79401 for Lubbock. Also summarised for Texas in Texas A&M AgriLife Extension (2024), [USDA Winter Plant Hardiness Zone Map memo](https://leon.agrilife.org/files/2024/09/2024-09Sept16-USDA-Winter-Plant-Hardiness-Zone-Map.pdf).
 [^rhs-baobab]: Royal Horticultural Society. [Adansonia digitata](https://www.rhs.org.uk/plants/424/adansonia-digitata/details).
 [^lubbockwater]: City of Lubbock. [Annual Water Quality Report](https://www.mylubbock.us/waterqualityreport), 2024 and 2025 editions. 2025 averages (ranges): hardness 169 ppm (81–244; 192 ppm in 2024), total alkalinity 197 ppm (183–206), sodium 158 ppm (36–260), chloride 179 ppm (19–315), calcium 30 ppm (18–42), magnesium 23 ppm (9–24), conductance 1,145 µmho/cm (557–1,692), and fluoride, which is added, 0.74 ppm (0.64–0.85).
 [^rhsdrac]: Royal Horticultural Society. [How to grow dracaena](https://www.rhs.org.uk/plants/dracaena/how-to-grow-dracaena).

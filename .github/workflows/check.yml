@@ -55,7 +55,7 @@ jobs:
       - name: External links (report only)
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --no-progress --max-retries 2 --timeout 30 --accept 200..=299,403,429 plant-site/seed-site/public
+          args: --no-progress --max-retries 2 --timeout 30 --accept 200..=299,403,429 --root-dir "${{ github.workspace }}/plant-site/seed-site/public" plant-site/seed-site/public
           fail: false
 
       - uses: actions/upload-artifact@v7

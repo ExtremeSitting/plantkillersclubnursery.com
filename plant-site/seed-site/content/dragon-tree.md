@@ -126,7 +126,7 @@ Each numbered note links to the source for that statement.
 [^aspca]: ASPCA Animal Poison Control Center. [Dracaena](https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/dracaena).
 [^apcc]: ASPCA. [Animal Poison Control](https://www.aspca.org/pet-care/animal-poison-control). A consultation fee may apply.
 [^frontiers]: *Frontiers in Ecology and Evolution* (2019). [study of seed dispersal in the dragon tree, Dracaena draco](https://www.frontiersin.org/articles/10.3389/fevo.2019.00039/full).
-[^reforesta]: Kheloufi, A. et al. (2020). [study of pre-soaking, substrate and light effects on Dracaena draco germination](https://journal.reforestationchallenges.org/index.php/REFOR/article/view/124). *Reforesta* 9.
+[^reforesta]: Kheloufi, A. et al. (2019). [Effect of pre-soaking, substrate and light availability on seed germination and seedling establishment of Dracaena draco](https://doi.org/10.21750/REFOR.9.03.77). *Reforesta* 9: 20–29.
 [^forests]: Bauerová, P. et al. (2020). [Germination of Dracaena cinnabari seeds under controlled temperature conditions](https://www.mdpi.com/1999-4907/11/5/521). *Forests* 11(5): 521. Its review section cites *D. draco* results.
 [^mu]: University of Missouri Integrated Pest Management (2021). [Dracaenas](https://ipm.missouri.edu/MEG/2021/1/dracaenas-DT).
 [^lubbockwater]: City of Lubbock. [Annual Water Quality Report](https://www.mylubbock.us/waterqualityreport), 2024 and 2025 editions. 2025 averages (ranges): hardness 169 ppm (81–244; 192 ppm in 2024), total alkalinity 197 ppm (183–206), sodium 158 ppm (36–260), chloride 179 ppm (19–315), calcium 30 ppm (18–42), magnesium 23 ppm (9–24), conductance 1,145 µmho/cm (557–1,692), and fluoride, which is added, 0.74 ppm (0.64–0.85).

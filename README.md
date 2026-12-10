@@ -54,7 +54,7 @@ A systemd user timer (`pkcn-cert-reminder.timer`) runs `tools/cert-reminder.sh` 
 | Workflow | Runs on | What it does |
 | --- | --- | --- |
 | [Check](.github/workflows/check.yml) | every push and pull request | builds the site; fails if growth-chart SVGs are stale or any internal link or anchor is broken; reports (without failing) dead external links; shellchecks the scripts; uploads the built site as a downloadable artifact |
-| [Deploy](.github/workflows/deploy.yml) | pushes to `main` that touch the site, or run by hand | builds and uploads to the bucket with `SKIP_BUCKET_SETUP=1`, then checks the live site returns 200 |
+| [Deploy](.github/workflows/deploy.yml) | manual only: Actions tab → Deploy → Run workflow, or `gh workflow run deploy.yml --ref main` | builds and uploads to the bucket with `SKIP_BUCKET_SETUP=1`, then checks the live site returns 200 |
 
 One-time setup:
 
