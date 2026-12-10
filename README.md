@@ -54,3 +54,10 @@ A systemd user timer (`pkcn-cert-reminder.timer`) runs `tools/cert-reminder.sh` 
 Every factual claim on the site carries a footnote to a reputable source (university extension services, Kew, SANBI, RHS, the City of Lubbock water reports, CDC/WHO/HRSA for health). Keep it that way: when you add or change a claim, add or update its footnote in the same `.md` file.
 
 See [plant-site/seed-site/README.md](plant-site/seed-site/README.md) for the full instructions.
+
+## License
+
+- **Code** (scripts and build tooling): [MIT](LICENSE), © 2026 Plant Killers Club Nursery.
+- **Content** (the site's pages, glossary and growth-chart images): [CC BY 4.0](LICENSE-CONTENT). Reuse it freely, including commercially, with credit to Plant Killers Club Nursery and a link to https://www.plantkillersclubnursery.com/.
+
+Third-party material isn't covered. That includes the HTTP Gardens image shown on the 404 page (loaded from https://http.garden/, by Fili) and the cited sources themselves.
