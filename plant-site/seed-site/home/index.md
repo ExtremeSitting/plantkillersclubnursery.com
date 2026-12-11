@@ -30,7 +30,7 @@ Most houseplant problems come from the way the plant is cared for, such as too l
 | USDA hardiness zone 7b, with average coldest nights of 5–10°F[^agrilife] | Frost-tender plants have to spend winter indoors. |
 | Average first fall frost around November 5[^frost] | Bring tender plants in before then. |
 | About 18 in of rain a year[^nws] | Plants from humid places, such as coffee, need extra humidity indoors.[^rhs-coffee] |
-| Hard, alkaline tap water[^lubbockwater][^rhsdrac] | Some plants do better with rainwater, distilled or RO-DI water. See the [water guide](seed-adventure/supplies.html#water-tap-rainwater-and-ro-di). |
+| Tap water high in alkalinity, 197 ppm in the city's 2025 report,[^lubbockwater] which makes potting-mix pH rise over time[^umass-wq] | Some plants do better with rainwater, distilled or RO-DI water. See the [water guide](seed-adventure/supplies.html#water-tap-rainwater-and-ro-di). |
 
 ## Sources
 
@@ -42,9 +42,9 @@ Each numbered note links to the source for that statement.
 [^umn-light]: University of Minnesota Extension. [Lighting for indoor plants](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/lighting-for-indoor-plants).
 [^umn-water]: University of Minnesota Extension. [Fertilizing and watering container plants](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/fertilizing-and-watering-container-plants).
 [^csu]: Colorado State University Extension. [Managing houseplant pests](https://extension.colostate.edu/resource/managing-houseplant-pests).
-[^agrilife]: USDA Agricultural Research Service (2023). [Plant Hardiness Zone Map](https://planthardiness.ars.usda.gov/); enter ZIP code 79401 for Lubbock. Also summarised for Texas in Texas A&M AgriLife Extension (2024), [USDA Winter Plant Hardiness Zone Map memo](https://leon.agrilife.org/files/2024/09/2024-09Sept16-USDA-Winter-Plant-Hardiness-Zone-Map.pdf).
+[^agrilife]: USDA Agricultural Research Service (2023). [Plant Hardiness Zone Map](https://planthardiness.ars.usda.gov/); enter ZIP code 79401 for Lubbock.
 [^frost]: The Old Farmer's Almanac, using NOAA 1991–2020 climate normals. [Lubbock frost dates](https://www.almanac.com/gardening/frostdates/TX/Lubbock).
 [^nws]: National Weather Service Lubbock. [Lubbock 1991–2020 climate normals](https://www.weather.gov/lub/climate-klbb-norm-yearly): 18.33 in of precipitation a year.
-[^rhs-coffee]: Royal Horticultural Society. [Coffea arabica](https://www.rhs.org.uk/Plants/4159/wd/Details).
-[^lubbockwater]: City of Lubbock. [Annual Water Quality Report](https://www.mylubbock.us/waterqualityreport), 2024 and 2025 editions.
-[^rhsdrac]: Royal Horticultural Society. [How to grow dracaena](https://www.rhs.org.uk/plants/dracaena/how-to-grow-dracaena), which explains why hard tap water is alkaline.
+[^rhs-coffee]: Royal Horticultural Society. [Coffea arabica](https://www.rhs.org.uk/plants/4159/coffea-arabica/details).
+[^lubbockwater]: City of Lubbock. [Annual Water Quality Report](https://www.mylubbock.us/waterqualityreport), 2024 and 2025 editions. 2025 averages (ranges): hardness 169 ppm (81–244; 192 ppm in 2024), total alkalinity 197 ppm (183–206), sodium 158 ppm (36–260), chloride 179 ppm (19–315), calcium 30 ppm (18–42), magnesium 23 ppm (9–24), conductance 1,145 µmho/cm (557–1,692), and fluoride, which is added, 0.74 ppm (0.64–0.85).
+[^umass-wq]: UMass Extension Greenhouse Crops and Floriculture Program. [Water quality for crop production](https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/greenhouse-best-management-practices-bmp-manual/water-quality-for-crop-production). Greenhouse Best Management Practices manual.

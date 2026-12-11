@@ -20,13 +20,13 @@ Baobab is a sun-loving, drought-tolerant tree.[^nparks] It tolerates temperature
 | Light | Full sun[^rhs][^nparks] |
 | Water | Little; drought tolerant; avoid overwatering[^nparks][^rhs] |
 | Cold | Not frost tolerant; RHS rating H2, which survives 34–41°F but not freezing[^rhs] |
-| Time to maturity | 5–10 years (RHS estimate)[^rhs] |
+| Time to maturity | 5–10 years (RHS estimate, a separate figure from its maximum size)[^rhs] |
 
 ## History and names
 
 The genus is named after the French naturalist Michel Adanson (1727–1806).[^nparks] Radiocarbon dating of the largest African baobabs puts the oldest at close to 2,000 years.[^patrut] The fruit pulp is rich in vitamin C, and the wood has been used for rafts, canoes and fishing floats.[^fruits][^nparks]
 
-Baobab's large white flowers open at night and are visited by bats and moths drinking nectar. In West Africa the main pollinator is the straw-colored fruit bat. In East Africa it's the Egyptian fruit bat. In southern Africa, where no bats visit, moths take over.[^wits]
+Baobab's large white flowers open at night and are visited by bats and moths drinking nectar. In West Africa the main pollinator is the straw-colored fruit bat. In East Africa it's the Egyptian fruit bat. In southern Africa, moths predominate. Southern African flowers make only drops of nectar, enough for moths,[^wits] and a citizen-science study in northern South Africa and southern Zimbabwe saw a fruit bat visit only once, while hawk moths and other insects were frequent visitors.[^mdpi]
 
 ## Where it grows wild
 
@@ -34,7 +34,7 @@ The African baobab grows naturally in the savannas of Africa between latitudes 1
 
 ## Growth chart
 
-![Baobab growth chart: treated seed sprouts in 30 to 50 days; cultivated trees reach 4 to 8 m tall and wide in 5 to 10 years; wild adults are 10 to 25 m tall with a trunk girth usually 3 to 10 m; leaflets 5 to 15 cm; flowers 9 to 20 cm across on a stalk 20 to 90 cm long; fruit 12 to 40 cm long and 7 to 17 cm across; seeds about 1 cm](images/baobab-growth.svg)
+![Baobab growth chart: treated seed sprouts in 30 to 50 days; RHS gives a maximum size of 4 to 8 m tall and wide for cultivated trees, and separately a time to maturity of 5 to 10 years, which is not a forecast for a pot in Lubbock; wild adults are 10 to 25 m tall with a trunk girth usually 3 to 10 m; leaflets 5 to 15 cm; flowers 9 to 20 cm across on a stalk 20 to 90 cm long; fruit 12 to 40 cm long and 7 to 17 cm across; seeds about 1 cm](images/baobab-growth.svg)
 
 The drawings are artistic, not botanical illustrations. Each panel has its own scale bar, so compare sizes within a panel, not across panels.
 
@@ -125,8 +125,9 @@ Each numbered note links to the source for that statement.
 [^rhs]: Royal Horticultural Society. [Adansonia digitata](https://www.rhs.org.uk/plants/424/adansonia-digitata/details).
 [^waf]: World Agroforestry (ICRAF). [Suitable Tree database: Adansonia digitata](https://apps.worldagroforestry.org/suitable-tree/node/28292).
 [^patrut]: Patrut, A. et al. (2018). [The demise of the largest and oldest African baobabs](https://repository.up.ac.za/bitstream/2263/65292/1/Patrut_Demise_2018.pdf). *Nature Plants* 4: 423–426. Author's manuscript, University of Pretoria repository.
-[^fruits]: *Fruits* (2006), CIRAD/EDP Sciences: [study of baobab fruit pulp composition](https://fruits.edpsciences.org/articles/fruits/pdf/2006/01/i6005.pdf), reporting high vitamin C, calcium and magnesium.
+[^fruits]: Diop, A. G. et al. (2006). [Le baobab africain (Adansonia digitata L.): principales caractéristiques et utilisations](https://doi.org/10.1051/fruits:2006005). *Fruits* 61(1), CIRAD/EDP Sciences. A review of baobab fruit pulp composition, reporting high vitamin C, calcium and magnesium.
 [^wits]: University of the Witwatersrand (2025). [How bats and moths keep Africa's giant trees alive](https://www.wits.ac.za/news/latest-news/opinion/2025/2025-11/how-bats-and-moths-keep-africas-giant-trees-alive.html).
+[^mdpi]: *Diversity* (2020). [Citizen science confirms the rarity of fruit bat pollination of baobab (Adansonia digitata) flowers in southern Africa](https://www.mdpi.com/1424-2818/12/3/106).
 [^jas]: *Journal of Agricultural Science* (1991). [Studies on germination of Adansonia digitata seeds](https://doi.org/10.1017/S0021859600078990). Cambridge University Press.
 [^botstud]: *Botanical Studies* (2020). [study comparing hot-water and acid pre-treatments of baobab seed](https://as-botanicalstudies.springeropen.com/articles/10.1186/s40529-020-00296-0), with seeds incubated at 30 °C in the dark.
 [^icraf]: FAO AGRIS record of an ICRAF nursery trial, Nairobi (2017). [record of a baobab grafting trial](https://agris.fao.org/search/en/records/65dea22e63b8185d9ca8e3b3) (top cleft vs. side veneer).

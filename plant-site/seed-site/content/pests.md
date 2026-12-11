@@ -30,7 +30,7 @@ Most pest problems on these plants show up indoors in winter. This page covers h
 | --- | --- | --- |
 | Damping-off | Seedlings collapse at the soil line. It's caused mostly by *Rhizoctonia* and *Fusarium* fungi and the water mold *Pythium*, which thrive in cool, wet conditions.[^umndamp] | Use new or pasteurized mix and clean pots.[^umndamp][^wiscdamp] Give seedlings 12–16 hours of light a day.[^umndamp] |
 | Root and caudex rot | Soft, dark tissue, especially in cold, wet soil[^uaz] | Cut out rotted areas and keep the remaining tissue dry.[^uaz] Avoid watering during dormancy.[^uaz] |
-| Viruses (Adenium) | Mottled leaves, streaked or deformed flowers[^uaz] | Destroy infected plants. Viruses spread on dirty pruning tools.[^uaz] |
+| Possible virus (Adenium) | Mottled leaves, streaked or deformed flowers[^uaz] | Viruses spread on dirty pruning tools, and infected plants should be destroyed.[^uaz] Isolate the plant, use separate tools, and get a diagnosis first.[^tpddl] |
 | Tip burn (dragon tree) | Brown leaf tips from fluoride in tap water[^rhsdrac] | Use rainwater, distilled or RO-DI water.[^umass-wq] |
 
 ## Cleaning pots and tools
@@ -48,7 +48,8 @@ Each numbered note links to the source for that statement.
 [^ucipm-aphid]: University of California Statewide IPM Program. [Pest Notes: Aphids](https://ipm.ucanr.edu/PMG/PESTNOTES/pn7404.html).
 [^csu]: Colorado State University Extension. [Managing houseplant pests](https://extension.colostate.edu/resource/managing-houseplant-pests).
 [^uaz]: Chamberland, M. (2021). [Growing Adeniums in Southern Arizona (AZ1953)](https://extension.arizona.edu/sites/default/files/2024-08/az1953-2021.pdf). University of Arizona Cooperative Extension.
-[^umndamp]: University of Minnesota Extension. [Damping off](https://extension.umn.edu/garden/yard-garden/diseases/damping-off/).
+[^tpddl]: Texas A&M AgriLife Extension. [Texas Plant Disease Diagnostic Lab](https://plantclinic.tamu.edu/).
+[^umndamp]: University of Minnesota Extension. [Damping off](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/how-to-prevent-seedling-damping-off).
 [^wiscdamp]: University of Wisconsin–Madison Extension. [Dampening damping-off](https://hort.extension.wisc.edu/dampening-damping-off-tips-on-seed-starting-to-avoid-disease/).
 [^rhsdrac]: Royal Horticultural Society. [How to grow dracaena](https://www.rhs.org.uk/plants/dracaena/how-to-grow-dracaena).
 [^uh]: Kawabata, A., Miyahira, M. and Nakamoto, S. (2022). [Germinating Coffea liberica Rootstock Seedlings (FN-65)](https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/FN-65.pdf). University of Hawaii CTAHR.

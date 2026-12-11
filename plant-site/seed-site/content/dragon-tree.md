@@ -4,7 +4,7 @@ description: How to grow the Canary Island dragon tree from seed in Lubbock, Tex
 ---
 # Dracaena draco (Canary Island dragon tree)
 
-The dragon tree is a slow-growing evergreen that becomes a sparsely branched tree, topped with rosettes of sword-shaped leaves.[^rhs] It is close to extinction in the wild, so seed-grown plants like yours matter.[^frontiers] Sow your 20 seeds and expect slow growth. RHS rates it H1C: it can live outdoors in summer but needs protection when temperatures fall to about 41–50°F (5–10°C).[^rhs]
+The dragon tree is a slow-growing evergreen that becomes a sparsely branched tree, topped with rosettes of sword-shaped leaves.[^rhs] The IUCN Red List assesses it as Endangered.[^iucn] Your packet doesn't document where its seed came from, so treat these plants as garden plants rather than conservation stock. Sow your 20 seeds and expect slow growth. RHS rates it H1C: it can live outdoors in summer but needs protection when temperatures fall to about 41–50°F (5–10°C).[^rhs]
 
 > **Safety: toxic to cats and dogs.** The ASPCA lists dracaena as toxic to dogs and cats. Its toxic principle is saponins, and signs include vomiting (sometimes with blood), depression, loss of appetite, drooling, and dilated pupils in cats.[^aspca] RHS also notes that dracaenas are poisonous to cats and dogs.[^rhsguide] If a pet chews one, call the ASPCA Animal Poison Control Center at (888) 426-4435.[^apcc]
 
@@ -12,8 +12,8 @@ The dragon tree is a slow-growing evergreen that becomes a sparsely branched tre
 
 | Item | Detail |
 | --- | --- |
-| Native range | Madeira, the Canary Islands, Cape Verde and parts of North Africa[^frontiers] |
-| Status | Listed as Vulnerable on the IUCN Red List (2018 assessment)[^frontiers] |
+| Native range | Canary Islands, per Kew. Kew treats the Cape Verde and Moroccan dragon trees as separate species[^powo] |
+| Status | Endangered on the IUCN Red List (assessed January 2021)[^iucn] |
 | Form | Slow-growing, sparsely branched evergreen tree with sword-shaped leaves[^rhs] |
 | Germination | Sow in spring at 64–70°F (18–21°C)[^rhs] |
 | Light indoors | Bright, indirect light; keep out of direct summer sun[^rhsguide][^illinois] |
@@ -27,7 +27,7 @@ The dragon tree's resin, called "dragon's blood," is highly valued for medicinal
 
 ## Where it grows wild
 
-The species lives in Madeira, the Canary Islands, Cape Verde and parts of North Africa. It is close to extinction in the wild.[^frontiers] Its orange-red berries are eaten by fruit-eating animals that spread the seeds. The blackbird is the main legitimate disperser. The researchers found that removing the fruit pulp improves both seed survival and seedling emergence.[^frontiers]
+Kew's World Checklist of Vascular Plants lists it as native only to the Canary Islands, with Madeira among the places it has been introduced. Kew treats the dragon trees of Cape Verde and Morocco as separate species, *D. caboverdeana* and *D. ajgal*.[^powo] Older studies, including the dispersal study below, use a broader species that also covers Madeira, Cape Verde and North Africa.[^frontiers] The IUCN Red List assesses *D. draco* as Endangered.[^iucn] Its orange-red berries are eaten by fruit-eating animals that spread the seeds. The blackbird is the main legitimate disperser. The researchers found that removing the fruit pulp improves both seed survival and seedling emergence.[^frontiers]
 
 ## Growth chart
 
@@ -112,7 +112,7 @@ Feed from April to October with a general liquid houseplant fertilizer. Don't ov
 ## Photo references
 
 - [RHS: Dracaena draco](https://www.rhs.org.uk/plants/6092/dracaena-draco/details)
-- [Frontiers in Ecology and Evolution (2019): seed dispersal of the dragon tree](https://www.frontiersin.org/articles/10.3389/fevo.2019.00039/full)
+- [Frontiers in Ecology and Evolution (2019): seed dispersal of the dragon tree](https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2019.00039/full)
 
 ## Sources
 
@@ -123,9 +123,11 @@ Each numbered note links to the source for that statement.
 [^rhs]: Royal Horticultural Society. [Dracaena draco](https://www.rhs.org.uk/plants/6092/dracaena-draco/details).
 [^rhsguide]: Royal Horticultural Society. [How to grow dracaena](https://www.rhs.org.uk/plants/dracaena/how-to-grow-dracaena). General guide to dracaenas.
 [^illinois]: University of Illinois Extension. [Dragon tree](https://extension.illinois.edu/houseplants/dragon-tree).
-[^aspca]: ASPCA Animal Poison Control Center. [Dracaena](https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/dracaena).
-[^apcc]: ASPCA. [Animal Poison Control](https://www.aspca.org/pet-care/animal-poison-control). A consultation fee may apply.
-[^frontiers]: *Frontiers in Ecology and Evolution* (2019). [study of seed dispersal in the dragon tree, Dracaena draco](https://www.frontiersin.org/articles/10.3389/fevo.2019.00039/full).
+[^aspca]: ASPCA Animal Poison Control Center. [Dracaena](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dracaena).
+[^apcc]: ASPCA. [Animal Poison Control](https://www.aspca.org/pet-care/aspca-poison-control). A consultation fee may apply.
+[^frontiers]: *Frontiers in Ecology and Evolution* (2019). [study of seed dispersal in the dragon tree, Dracaena draco](https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2019.00039/full).
+[^iucn]: IUCN Red List of Threatened Species. [Dracaena draco](https://www.iucnredlist.org/species/30394/119836316): Endangered, criteria B2ab(ii,iii,iv,v), assessed 10 January 2021.
+[^powo]: Royal Botanic Gardens, Kew. [Plants of the World Online: Dracaena draco](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:534171-1), from the World Checklist of Vascular Plants.
 [^reforesta]: Kheloufi, A. et al. (2019). [Effect of pre-soaking, substrate and light availability on seed germination and seedling establishment of Dracaena draco](https://doi.org/10.21750/REFOR.9.03.77). *Reforesta* 9: 20–29.
 [^forests]: Bauerová, P. et al. (2020). [Germination of Dracaena cinnabari seeds under controlled temperature conditions](https://www.mdpi.com/1999-4907/11/5/521). *Forests* 11(5): 521. Its review section cites *D. draco* results.
 [^mu]: University of Missouri Integrated Pest Management (2021). [Dracaenas](https://ipm.missouri.edu/MEG/2021/1/dracaenas-DT).

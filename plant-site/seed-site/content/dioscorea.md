@@ -45,7 +45,7 @@ Sizes and timings: one- and five-year caudex sizes and the 9 cm pot from SANBI;[
 
 ## Germination step by step
 
-1. **Timing.** RHS recommends sowing in spring at 66–75°F (19–24°C).[^rhs] In South Africa, SANBI sows in March or April,[^sanbi] which is autumn there, the equivalent of September or October here.
+1. **Timing.** The two sources write for different settings. RHS, writing for growers under glass in the UK, recommends sowing in spring at 66–75°F (19–24°C).[^rhs] SANBI, growing it in South Africa, sows in March or April, the southern autumn, in a sunny spot;[^sanbi] that's the equivalent of September or October here.
 2. **Seeds.** The seeds are winged.[^sanbi]
 3. **Sow.** SANBI advises sowing the winged seeds in flat seed pans of sandy loam with very well-rotted compost, covering them with no more than 4–5 cm (about 2 in) of sowing medium, and moving them to a sunny spot.[^sanbi]
 4. **Mix.** Use a gritty, very well-draining potting mix.[^rhs]
@@ -112,7 +112,7 @@ Feed only while the plant is growing, with a balanced liquid fertilizer every 2�
 
 ## Photo references
 
-- [SANBI PlantZAfrica: Dioscorea elephantipes](https://pza.sanbi.org/node/10058)
+- [SANBI PlantZAfrica: Dioscorea elephantipes](https://pza.sanbi.org/dioscorea-elephantipes)
 - [RHS: Dioscorea elephantipes](https://www.rhs.org.uk/Plants/5913/Dioscorea-elephantipes/Details)
 
 ## Sources
@@ -122,9 +122,9 @@ Each numbered note links to the source for that statement.
 ///SOURCES///
 
 [^rhs]: Royal Horticultural Society. [Dioscorea elephantipes](https://www.rhs.org.uk/Plants/5913/Dioscorea-elephantipes/Details).
-[^sanbi]: South African National Biodiversity Institute. [PlantZAfrica: Dioscorea elephantipes](https://pza.sanbi.org/node/10058).
+[^sanbi]: South African National Biodiversity Institute. [PlantZAfrica: Dioscorea elephantipes](https://pza.sanbi.org/dioscorea-elephantipes).
 [^kew]: Royal Botanic Gardens, Kew. [Plants of the World Online: Dioscorea elephantipes](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:317936-1/general-information).
 [^poison]: U.S. Health Resources and Services Administration. [Calling Poison Help](https://poisonhelp.hrsa.gov/faq/calling-poison-help).
-[^apcc]: ASPCA. [Animal Poison Control](https://www.aspca.org/pet-care/animal-poison-control). A consultation fee may apply.
+[^apcc]: ASPCA. [Animal Poison Control](https://www.aspca.org/pet-care/aspca-poison-control). A consultation fee may apply.
 [^frost]: The Old Farmer's Almanac, using NOAA 1991–2020 climate normals. [Lubbock frost dates](https://www.almanac.com/gardening/frostdates/TX/Lubbock).
 [^isu]: Iowa State University Extension. [How do I set up supplemental lights for my seedlings?](https://yardandgarden.extension.iastate.edu/faq/how-do-i-set-supplemental-lights-my-seedlings)

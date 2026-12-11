@@ -52,12 +52,19 @@ jobs:
           fail: true
 
       # Source sites (Kew, RHS, extension services) sometimes block bots or
-      # time out, so dead external links are reported but don't fail the run.
+      # time out. Those are reported as unverified, not passed, and dead
+      # external links are reported, but neither fails the run.
       - name: External links (report only)
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --no-progress --max-retries 2 --timeout 30 --accept 200..=299,403,429 --root-dir "${{ github.workspace }}/plant-site/seed-site/public" plant-site/seed-site/public
+          args: --no-progress --max-retries 2 --timeout 30 --accept 200..=299 --root-dir "${{ github.workspace }}/plant-site/seed-site/public" plant-site/seed-site/public
           fail: false
+
+      # Lists citations that now redirect to a different page (often a
+      # generic landing page) and ones that couldn't be verified.
+      - name: Citations to review (report only)
+        continue-on-error: true
+        run: python3 tools/check_redirects.py public
 
       - uses: actions/upload-artifact@v7
         with:

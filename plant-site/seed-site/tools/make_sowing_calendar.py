@@ -69,7 +69,7 @@ PLANTS = [
         ("out", *LOW50, "Outdoors"),
         ("rest", *WINTER, "Dry"),
     ]),
-    ("Stephania", "Indoors all year; rests whenever its leaves drop", [
+    ("Stephania", "Indoors all year; established plants rest when leaves drop", [
         ("sow-any", *ALL_YEAR, "Any time with heat, above 64°F"),
     ]),
 ]
@@ -124,9 +124,9 @@ def main():
         '</pattern></defs>',
         f'<rect width="{W}" height="{height}" fill="{BG}"/>',
         text("Lubbock year at a glance", size=22, weight="700", at=(24, 34)),
-        text("When to sow, when each plant can live outdoors, and when it rests. Temperature limits are placed using "
-             "NWS 1991–2020 normal lows;", size=12.5, color=MUTED, at=(24, 56)),
-        text("spring means March–May. Sources are in the table under the chart.", size=12.5, color=MUTED, at=(24, 73)),
+        text("When to sow, when each plant can live outdoors, and when it rests. Dates are 1991–2020 climate averages "
+             "from NWS normal lows,", size=12.5, color=MUTED, at=(24, 56)),
+        text("not a forecast: use the forecast low to decide when to move plants. Sources are under the chart.", size=12.5, color=MUTED, at=(24, 73)),
     ]
     # Month grid
     for i, m in enumerate(MONTHS):
@@ -174,7 +174,7 @@ def main():
     parts.append(f'<line x1="{lx}" y1="{legend_y - 12}" x2="{lx}" y2="{legend_y + 3}" stroke="{CLAY}" '
                  'stroke-width="1.5" stroke-dasharray="4 3"/>')
     parts.append(text("Average frost date", size=12.5, color=INK, at=(lx + 9, legend_y)))
-    parts.append(text("Rows with no green band stay indoors all year.", size=11.5, color=MUTED,
+    parts.append(text("Rows with no green band stay indoors all year. Spring = March–May; winter = December–February.", size=11.5, color=MUTED,
                       at=(24, legend_y + 26)))
     parts.append("</svg>\n")
     p = OUT / "sowing-calendar.svg"

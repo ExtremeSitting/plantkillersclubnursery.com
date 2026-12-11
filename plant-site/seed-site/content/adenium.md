@@ -13,7 +13,7 @@ Adenium thrives in heat, and University of Arizona Extension rates it easy to gr
 | Item | Detail |
 | --- | --- |
 | Family | Apocynaceae (dogbane family)[^uaz] |
-| Name | *Adenium arabicum* Balf.f.; some botanists treat it as a form of *A. obesum*[^llifle] |
+| Name | Sold as *Adenium arabicum* Balf.f.; Kew's checklist treats that as a synonym of *A. obesum*, the accepted name[^powo][^powo-obesum] |
 | Native range | A narrow coastal strip of the western Arabian Peninsula, in Yemen and Saudi Arabia[^llifle] |
 | Form | Caudiciform succulent with a swollen base; no spines[^uaz] |
 | Germination | Fresh seed sprouts within days in warm, moist mix[^uaz] |
@@ -107,7 +107,7 @@ In Arizona, extension advises growing adeniums in containers and moving them wit
 
 - **Rot** is a major problem. Watering during dormancy, watering too early in spring, and cold, wet soil all cause root rot. Cut rotted areas away as soon as you see them and keep the remaining tissue dry.[^uaz]
 - **Pests:** Spider mites, aphids and mealybugs can be dislodged with a spray of water.[^uaz] Desert rose is especially prone to spider mites.[^llifle] Check the roots for ashy-white deposits from root mealybugs. If you find them, remove all the soil and spray the roots with rubbing alcohol.[^uaz] See [Pests and diseases](pests.html).
-- **Viruses** show as mottled leaves and streaked flowers. They spread on dirty pruning tools. Infected plants must be destroyed.[^uaz]
+- **Possible virus:** Mottled leaves and broken or streaked flower color, sometimes with deformed flowers, are signs of a virus. Viruses spread on dirty pruning tools, and Arizona Extension advises destroying infected plants.[^uaz] Before you do, keep the plant apart from the others, prune it only with its own tools, and get a diagnosis: Texas A&M AgriLife's Texas Plant Disease Diagnostic Lab examines plant samples.[^tpddl]
 - **Toxic sap:** See the safety note at the top of this page.
 
 ## Troubleshooting
@@ -121,11 +121,11 @@ In Arizona, extension advises growing adeniums in containers and moving them wit
 | Few flowers, weak growth | Too much shade in summer[^uaz] | More sun[^uaz] |
 | Weak, short branches | Pruned too late the year before[^uaz] | Prune in spring[^uaz] |
 | Ashy-white deposits on roots | Root mealybugs[^uaz] | Bare-root and spray with alcohol[^uaz] |
-| Mottled leaves, streaked flowers | Virus[^uaz] | Destroy the plant; clean your tools[^uaz] |
+| Mottled leaves, streaked flowers | Possible virus[^uaz] | Isolate it, use separate tools,[^uaz] and get a diagnosis[^tpddl] before destroying it[^uaz] |
 
 ## Photo references
 
-- [LLIFLE: Adenium arabicum](https://llifle.com/Encyclopedia/PLANT/Family/Apocynaceae/111/Adenium_arabicum), with photos from Djebel Haraz, Yemen
+- [LLIFLE: Adenium arabicum](https://llifle.com/Encyclopedia/SUCCULENTS/Family/Apocynaceae/111/Adenium_arabicum), with photos from Djebel Haraz, Yemen
 - [University of Arizona Extension AZ1953](https://extension.arizona.edu/sites/default/files/2024-08/az1953-2021.pdf), with photos of an arabicum caudex, seedlings, grafts and root mealybugs
 
 ## Sources
@@ -135,10 +135,13 @@ Each numbered note links to the source for that statement.
 ///SOURCES///
 
 [^uaz]: Chamberland, M. (2021). [Growing Adeniums in Southern Arizona (AZ1953)](https://extension.arizona.edu/sites/default/files/2024-08/az1953-2021.pdf). University of Arizona Cooperative Extension. Reviewed by university faculty.
-[^llifle]: [LLIFLE Encyclopedia of Living Forms: Adenium arabicum](https://llifle.com/Encyclopedia/PLANT/Family/Apocynaceae/111/Adenium_arabicum).
-[^aspca]: ASPCA Animal Poison Control Center. [Desert Rose (Adenium obesum)](https://www.aspca.org/Pet-care/poison-control/Plants/desert-rose).
+[^llifle]: [LLIFLE Encyclopedia of Living Forms: Adenium arabicum](https://llifle.com/Encyclopedia/SUCCULENTS/Family/Apocynaceae/111/Adenium_arabicum).
+[^powo]: Royal Botanic Gardens, Kew. [Plants of the World Online: Adenium arabicum](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:76358-1), listed as a synonym of *A. obesum* in the World Checklist of Vascular Plants.
+[^powo-obesum]: Royal Botanic Gardens, Kew. [Plants of the World Online: Adenium obesum](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:76369-1), whose native range includes Yemen and Saudi Arabia.
+[^tpddl]: Texas A&M AgriLife Extension. [Texas Plant Disease Diagnostic Lab](https://plantclinic.tamu.edu/).
+[^aspca]: ASPCA Animal Poison Control Center. [Desert Rose (Adenium obesum)](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/desert-rose).
 [^cpb]: *Chemical and Pharmaceutical Bulletin* (1990), vol. 38 no. 3, p. 669: [study of the cardiac glycosides of Adenium obesum](https://www.jstage.jst.go.jp/article/cpb1958/38/3/38_3_669/_article), reporting 30 cardiac glycosides.
 [^poison]: U.S. Health Resources and Services Administration. [Calling Poison Help](https://poisonhelp.hrsa.gov/faq/calling-poison-help).
-[^apcc]: ASPCA. [Animal Poison Control](https://www.aspca.org/pet-care/animal-poison-control). A consultation fee may apply.
-[^agrilife]: USDA Agricultural Research Service (2023). [Plant Hardiness Zone Map](https://planthardiness.ars.usda.gov/); enter ZIP code 79401 for Lubbock. Also summarised for Texas in Texas A&M AgriLife Extension (2024), [USDA Winter Plant Hardiness Zone Map memo](https://leon.agrilife.org/files/2024/09/2024-09Sept16-USDA-Winter-Plant-Hardiness-Zone-Map.pdf). Lubbock: zone 7b, 5–10°F.
+[^apcc]: ASPCA. [Animal Poison Control](https://www.aspca.org/pet-care/aspca-poison-control). A consultation fee may apply.
+[^agrilife]: USDA Agricultural Research Service (2023). [Plant Hardiness Zone Map](https://planthardiness.ars.usda.gov/); enter ZIP code 79401 for Lubbock. Lubbock: zone 7b, 5–10°F.
 [^isu]: Iowa State University Extension. [How do I set up supplemental lights for my seedlings?](https://yardandgarden.extension.iastate.edu/faq/how-do-i-set-supplemental-lights-my-seedlings)

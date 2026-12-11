@@ -15,7 +15,7 @@ Arabica coffee comes from the upland forests of Ethiopia.[^wcr] In a temperate c
 | Family | Rubiaceae[^ncsu] |
 | Native range | Ethiopia; also listed for Sudan and Kenya[^ncsu] |
 | Form | Evergreen shrub; 6–15 ft outdoors, usually kept at 4–6 ft indoors[^ncsu] |
-| Seed | Sow parchment seed (with the papery hull on) within about 3 months of harvest[^fao] |
+| Seed | Sow parchment seed (with the papery hull on) within about 3 months of harvest, unless it has been stored cool and humid[^fao] |
 | Germination | Root shows in 3–4 weeks; shoots in 30–50 days[^fao] |
 | Light | Bright light;[^ncsu] RHS lists partial shade[^rhs] |
 | Humidity | Moderate to high; protect from drafts[^rhs] |
@@ -25,7 +25,7 @@ Arabica coffee comes from the upland forests of Ethiopia.[^wcr] In a temperate c
 
 ## History and names
 
-A 2020 study coordinated by World Coffee Research and CIRAD concluded that arabica came from a natural cross between two other coffee species, *Coffea canephora* and *C. eugenioides*. Every arabica plant descends from a single ancestral plant that lived an estimated 10,000–20,000 years ago.[^wcr] Arabica is self-compatible and mostly pollinates itself,[^usda] so a single plant can set fruit.
+A 2020 study coordinated by World Coffee Research and CIRAD concluded that arabica came from a natural cross between two other coffee species, *Coffea canephora* and *C. eugenioides*. That study estimated that every arabica plant descends from a single ancestral plant that lived 10,000–20,000 years ago.[^wcr] A 2024 genome study, with more complete genomes of arabica and both parent species, dates the founding cross much earlier, to 350,000–610,000 years ago, followed by several population bottlenecks before people domesticated it.[^genome] Arabica is self-compatible and mostly pollinates itself,[^usda] so a single plant can set fruit.
 
 The Dutch obtained coffee seedlings in the second half of the 1600s and grew them successfully on Java. In 1723 the French naval officer Gabriel de Clieu carried a seedling to Martinique.[^nca]
 
@@ -58,7 +58,7 @@ Sizes and timings: seedling stages, seed-leaf size and transplant height from th
 - **Light:** Bright light.[^ncsu] Outdoors, NC State lists partial shade, meaning 2–6 hours of direct sun a day.[^ncsu]
 - **Humidity:** Moderate to high, away from drafts.[^rhs] Lubbock's air is dry, with only about 18 in of rain a year,[^nws] so run a humidifier near the plant indoors.
 - **Water:** Water freely during the growing season and moderately in winter.[^rhs] Keep the soil consistently moist but not soggy.[^ncsu]
-- **Water quality:** Lubbock's tap water is hard, averaging 169 ppm in the city's 2025 report.[^lubbockwater] Hard tap water is alkaline.[^rhsdrac] Coffee grows in acid to neutral soil,[^ncsu] so rainwater or distilled water is a good choice when you have it. If you switch to RO-DI or distilled water, feed calcium and magnesium; see [Supplies: water](supplies.html#water-tap-rainwater-and-ro-di).
+- **Water quality:** Lubbock's tap water has high alkalinity, averaging 197 ppm in the city's 2025 report.[^lubbockwater] High-alkalinity water acts like a constant, dilute dose of limestone, so the potting mix's pH tends to rise over time.[^umass-wq] Coffee grows in acid to neutral soil,[^ncsu] so rainwater or distilled water is a good choice when you have it. If you switch to RO-DI or distilled water, feed calcium and magnesium; see [Supplies: water](supplies.html#water-tap-rainwater-and-ro-di).
 
 ## Seasonal care summary
 
@@ -87,7 +87,7 @@ During the growing season, give a balanced liquid feed every two weeks.[^rhs]
 
 ## Tips and tricks
 
-- **Sow promptly.** Coffee seed loses viability within about three months.[^fao]
+- **Sow promptly.** Coffee seed loses viability within about three months unless it's stored at low temperature and high humidity.[^fao]
 - **Use deep pots.** If seedlings sit too long in shallow containers, the taproot bends.[^uh]
 
 ## Propagation and shaping
@@ -116,7 +116,7 @@ Mature plants bear green, two-seeded berries that ripen through yellow and light
 
 | Symptom | Likely cause | Fix |
 | --- | --- | --- |
-| Seeds don't sprout | Old seed; viability falls after about 3 months[^fao] | Sow fresh parchment seed[^fao] |
+| Seeds don't sprout | Old seed; viability falls after about 3 months without cool, humid storage[^fao] | Sow fresh parchment seed[^fao] |
 | Seedlings collapse at the soil line | Damping-off from overwatering[^fao] | Moist, not waterlogged[^uh] |
 | Bent or J-shaped taproot | Pot too shallow, or transplanted too late[^uh] | Use tall pots; transplant early[^uh] |
 | Leaves drop in a cold spell | Temperature below 55°F[^ncsu] | Keep above 59°F[^rhs] |
@@ -134,16 +134,17 @@ Each numbered note links to the source for that statement.
 ///SOURCES///
 
 [^wcr]: World Coffee Research (2020). [Study: All Arabica derived from a single ancestral plant](https://worldcoffeeresearch.org/news/2020/study-all-arabica-derived-from-a-single-ancestral-plant).
+[^genome]: Salojärvi, J. et al. (2024). [The genome and population genomics of allopolyploid Coffea arabica reveal the diversification history of modern coffee cultivars](https://doi.org/10.1038/s41588-024-01695-w). *Nature Genetics* 56: 721–731.
 [^ncsu]: North Carolina State Extension. [Plant Toolbox: Coffea arabica](https://plants.ces.ncsu.edu/plants/coffea-arabica/).
-[^rhs]: Royal Horticultural Society. [Coffea arabica](https://www.rhs.org.uk/Plants/4159/wd/Details).
-[^rhsdrac]: Royal Horticultural Society. [How to grow dracaena](https://www.rhs.org.uk/plants/dracaena/how-to-grow-dracaena), which explains why hard tap water is alkaline.
+[^rhs]: Royal Horticultural Society. [Coffea arabica](https://www.rhs.org.uk/plants/4159/coffea-arabica/details).
 [^fao]: Food and Agriculture Organization of the United Nations. [Arabica coffee manual for Lao PDR: seed and nursery](https://www.fao.org/4/ae939e/ae939e04.htm).
 [^uh]: Kawabata, A., Miyahira, M. and Nakamoto, S. (2022). [Germinating Coffea liberica Rootstock Seedlings (FN-65)](https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/FN-65.pdf). University of Hawaii CTAHR. Written for a related species; used here only for general seed-starting practice.
 [^usda]: USDA-ARS National Plant Germplasm System (2020). [Coffee Crop Vulnerability Statement](https://www.ars-grin.gov/npgs/cgc_reports/2020%20-%20Coffee%20Vulnerability%20Statement.pdf), on arabica's self-fertilization.
-[^nca]: National Coffee Association USA. [The History of Coffee](https://www.ncausa.org/i4a/pages/index.cfm?pageID=68).
+[^nca]: National Coffee Association USA. [History of coffee](https://www.aboutcoffee.org/origins/history-of-coffee/).
 [^vca]: VCA Animal Hospitals. [Caffeine toxicity in pets](https://www.vcahospitals.com/know-your-pet/caffeine-toxicity-in-pets).
-[^apcc]: ASPCA. [Animal Poison Control](https://www.aspca.org/pet-care/animal-poison-control). A consultation fee may apply.
+[^apcc]: ASPCA. [Animal Poison Control](https://www.aspca.org/pet-care/aspca-poison-control). A consultation fee may apply.
 [^nws]: National Weather Service Lubbock. [Lubbock 1991–2020 climate normals](https://www.weather.gov/lub/climate-klbb-norm-yearly): 18.33 in of precipitation a year.
 [^lubbockwater]: City of Lubbock. [Annual Water Quality Report](https://www.mylubbock.us/waterqualityreport), 2024 and 2025 editions. 2025 averages (ranges): hardness 169 ppm (81–244; 192 ppm in 2024), total alkalinity 197 ppm (183–206), sodium 158 ppm (36–260), chloride 179 ppm (19–315), calcium 30 ppm (18–42), magnesium 23 ppm (9–24), conductance 1,145 µmho/cm (557–1,692), and fluoride, which is added, 0.74 ppm (0.64–0.85).
-[^atk]: America's Test Kitchen. [Roasting coffee in a popcorn popper](https://www.americastestkitchen.com/how_tos/6598-roasting-coffee-in-a-popcorn-popper).
+[^umass-wq]: UMass Extension Greenhouse Crops and Floriculture Program. [Water quality for crop production](https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/greenhouse-best-management-practices-bmp-manual/water-quality-for-crop-production). Greenhouse Best Management Practices manual.
+[^atk]: America's Test Kitchen. [Roasting coffee in a popcorn popper](https://www.americastestkitchen.com/how-tos/6598-roasting-coffee-in-a-popcorn-popper).
 [^isu]: Iowa State University Extension. [How do I set up supplemental lights for my seedlings?](https://yardandgarden.extension.iastate.edu/faq/how-do-i-set-supplemental-lights-my-seedlings)

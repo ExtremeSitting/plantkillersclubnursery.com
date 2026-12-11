@@ -1,0 +1,109 @@
+#!/usr/bin/env python3
+"""Report external links that couldn't be verified or that redirect elsewhere.
+
+Report only: always exits 0. For every external link in the built site it
+follows redirects and sorts the result into:
+
+  unverified   timeouts, connection errors, HTTP 403/429 and other non-2xx
+               answers. The page may be fine in a browser; check it by hand.
+  redirected   the link ends up on a different page (a different path, not
+               just http->https, www, or a trailing slash). Sites often send
+               retired pages to a generic landing page, so review these.
+  ok           reached the same page with a 2xx answer.
+
+DOI links are expected to redirect to the publisher and are not flagged.
+
+Usage:  python3 tools/check_redirects.py [public]
+In GitHub Actions it also writes a table to the job summary and emits a
+warning annotation per finding.
+"""
+import concurrent.futures
+import os
+import sys
+import urllib.error
+import urllib.request
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import urlsplit
+
+UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"
+RESOLVERS = {"doi.org", "dx.doi.org"}
+TIMEOUT = 25
+
+
+class Links(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.urls = set()
+
+    def handle_starttag(self, tag, attrs):
+        for k, v in attrs:
+            if k in ("href", "src") and v and v.startswith(("http://", "https://")):
+                self.urls.add(v.split("#")[0])
+
+
+def norm(url):
+    u = urlsplit(url)
+    host = u.netloc.lower().removeprefix("www.")
+    path = u.path.rstrip("/")
+    for tail in ("/index.html", "/index.htm", "/index.php"):
+        path = path.removesuffix(tail)
+    return host, path.lower()
+
+
+def check(url):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,application/pdf,*/*"})
+    try:
+        with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+            r.read(512)
+            final, code = r.geturl(), r.status
+    except urllib.error.HTTPError as e:
+        return url, "unverified", f"HTTP {e.code}", e.geturl() or url
+    except Exception as e:  # timeouts, DNS, TLS
+        return url, "unverified", type(e).__name__, url
+    if not 200 <= code < 300:
+        return url, "unverified", f"HTTP {code}", final
+    (h1, p1), (h2, p2) = norm(url), norm(final)
+    if h1 in RESOLVERS or (h1, p1) == (h2, p2):
+        return url, "ok", f"HTTP {code}", final
+    if p1 == p2 and h1.split(".")[-2:] == h2.split(".")[-2:]:
+        return url, "ok", f"HTTP {code}", final  # same path on a sibling host, e.g. www3.
+    return url, "redirected", f"HTTP {code}", final
+
+
+def main():
+    root = Path(sys.argv[1] if len(sys.argv) > 1 else "public")
+    urls = set()
+    for f in root.rglob("*.html"):
+        p = Links()
+        p.feed(f.read_text(encoding="utf-8"))
+        urls |= p.urls
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
+        results = sorted(ex.map(check, sorted(urls)), key=lambda r: (r[1], r[0]))
+    groups = {k: [r for r in results if r[1] == k] for k in ("unverified", "redirected", "ok")}
+    print(f"{len(urls)} external links: {len(groups['ok'])} ok, "
+          f"{len(groups['redirected'])} redirected to a different page, {len(groups['unverified'])} unverified")
+    gha = os.environ.get("GITHUB_ACTIONS") == "true"
+    lines = ["## External citations", "",
+             f"{len(urls)} links: {len(groups['ok'])} ok, {len(groups['redirected'])} redirected to a different page "
+             f"(review), {len(groups['unverified'])} unverified (check in a browser).", ""]
+    for kind, title in (("redirected", "Redirected to a different page"), ("unverified", "Unverified")):
+        if not groups[kind]:
+            continue
+        lines += [f"### {title}", "", "| Link | Result | Ends at |", "| --- | --- | --- |"]
+        for url, _, why, final in groups[kind]:
+            print(f"  {kind:10} {why:22} {url}" + (f"\n             -> {final}" if final != url else ""))
+            lines.append(f"| {url} | {why} | {final if final != url else ''} |")
+            if gha:
+                msg = f"{why}: {url}" + (f" now ends at {final}" if final != url else "")
+                print(f"::warning title=Citation {kind}::{msg}")
+        lines.append("")
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        with open(summary, "a", encoding="utf-8") as fh:
+            fh.write("\n".join(lines) + "\n")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

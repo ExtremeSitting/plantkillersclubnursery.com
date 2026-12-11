@@ -96,7 +96,7 @@ Plain definitions of the terms used on this site. Each definition links to its s
 
 **Fertilizer analysis (N-P-K).** The three numbers on a fertilizer label. They give the percentage by weight of nitrogen (N), phosphorus (P) and potassium (K), always in that order.[^isu-g][^ncsu-g]
 
-**Field number.** A collector's code, such as LB 2178, that records which wild population the seed came from.
+**Field number.** A collector's code, such as LB 2178, for one wild collection made at a recorded place. Seed sold under a field number may come from that wild population or from cultivated plants descended from it.
 
 **First crack.** The loud crack coffee beans make about 3 minutes into roasting in a popcorn popper. It marks a light roast.[^atk]
 
@@ -182,7 +182,7 @@ Plain definitions of the terms used on this site. Each definition links to its s
 
 **Parchment.** The papery hull around a coffee seed. Planting seed is sown with it still on.[^fao]
 
-**Pasteurizing (mix).** Heating potting mix until it holds 180°F for 30 minutes to kill disease organisms.[^psu]
+**Pasteurizing (mix).** Heating potting mix until it holds 180°F for 30 minutes to kill disease organisms.[^okstate]
 
 **Peat (peat moss).** The partly decomposed remains of mosses, a common potting mix ingredient.[^isu-g] RHS recommends peat-free mixes for the dragon tree and coffee.[^rhs-draco][^rhs-coffee]
 
@@ -270,7 +270,7 @@ Plain definitions of the terms used on this site. Each definition links to its s
 
 **Vermiculite.** A sterile mix ingredient made by heating the mineral mica until it expands.[^isu-g] It's used in coffee seed-sowing mix.[^uh]
 
-**Viability.** A seed's ability to germinate.[^ncsu-g] Coffee seed loses viability after about 3 months.[^fao]
+**Viability.** A seed's ability to germinate.[^ncsu-g] Coffee seed loses viability after about 3 months unless stored cool and humid.[^fao]
 
 **Virus.** An infectious agent made of DNA or RNA that multiplies only inside living cells.[^ncsu-g] Adenium viruses spread on dirty pruning tools.[^uaz]
 
@@ -289,13 +289,13 @@ Each numbered note links to the source for that statement.
 ///SOURCES///
 
 [^isu-g]: Iowa State University Extension and Outreach. [Glossary of garden terms](https://yardandgarden.extension.iastate.edu/glossary-garden-terms).
-[^ncsu-g]: North Carolina State Extension. [Extension Gardener Handbook glossary](https://content.ces.ncsu.edu/glossary).
+[^ncsu-g]: North Carolina State Extension. [Extension Gardener Handbook glossary](https://content.ces.ncsu.edu/extension-gardener-handbook/glossary).
 [^usgs-ph]: U.S. Geological Survey. [pH and water](https://www.usgs.gov/water-science-school/science/ph-and-water).
 [^usgs-alk]: U.S. Geological Survey. [Alkalinity and water](https://www.usgs.gov/water-science-school/science/alkalinity-and-water).
 [^usgs-hard]: U.S. Geological Survey. [Hardness of water](https://www.usgs.gov/water-science-school/science/hardness-water).
 [^umass-wq]: UMass Extension Greenhouse Crops and Floriculture Program. [Water quality for crop production](https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/greenhouse-best-management-practices-bmp-manual/water-quality-for-crop-production).
 [^tamu-ro]: Texas A&M AgriLife Extension, Aggie Horticulture. [Treating irrigation water](https://aggie-horticulture.tamu.edu/ornamental/greenhouse-management/treating-irrigation-water/).
-[^lubbockwater]: City of Lubbock. [Annual Water Quality Report](https://www.mylubbock.us/waterqualityreport), 2024 and 2025 editions.
+[^lubbockwater]: City of Lubbock. [Annual Water Quality Report](https://www.mylubbock.us/waterqualityreport), 2024 and 2025 editions. 2025 averages (ranges): hardness 169 ppm (81–244; 192 ppm in 2024), total alkalinity 197 ppm (183–206), sodium 158 ppm (36–260), chloride 179 ppm (19–315), calcium 30 ppm (18–42), magnesium 23 ppm (9–24), conductance 1,145 µmho/cm (557–1,692), and fluoride, which is added, 0.74 ppm (0.64–0.85).
 [^cornell-alk]: Cornell University, Department of Animal Science. [Plants poisonous to livestock: alkaloids](https://poisonousplants.ansci.cornell.edu/toxicagents/alkaloid.html).
 [^cornell-cg]: Cornell University, Department of Animal Science. [Plants poisonous to livestock: cardiac glycosides](https://poisonousplants.ansci.cornell.edu/toxicagents/cardiacglyco.html).
 [^cornell-sap]: Cornell University, Department of Animal Science. [Plants poisonous to livestock: saponins](https://poisonousplants.ansci.cornell.edu/toxicagents/saponin.html).
@@ -310,34 +310,34 @@ Each numbered note links to the source for that statement.
 [^ucipm-ipm]: University of California Statewide IPM Program. [What is integrated pest management?](https://ipm.ucanr.edu/what-is-ipm/)
 [^ucipm]: University of California Statewide IPM Program. [Houseplant problems](https://ipm.ucanr.edu/home-and-landscape/houseplant-problems/).
 [^csu]: Colorado State University Extension. [Managing houseplant pests](https://extension.colostate.edu/resource/managing-houseplant-pests).
-[^umn-spittle]: University of Minnesota Extension. [Spittlebugs](https://extension.umn.edu/yard-and-garden-insects/spittlebugs).
-[^umndamp]: University of Minnesota Extension. [Damping off](https://extension.umn.edu/garden/yard-garden/diseases/damping-off/).
-[^rhs-agm]: Royal Horticultural Society. [RHS Award of Garden Merit](https://www.rhs.org.uk/plants/trials-awards/award-of-garden-merit).
+[^umn-spittle]: University of Minnesota Extension. [Spittlebugs](https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-insects/spittlebugs).
+[^umndamp]: University of Minnesota Extension. [Damping off](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/how-to-prevent-seedling-damping-off).
+[^rhs-agm]: Royal Horticultural Society. [RHS Plant Trials and Awards: what is the RHS Recommended: Award of Garden Merit?](https://www.rhs.org.uk/plants/trials-awards).
 [^iucn]: International Union for Conservation of Nature. [The IUCN Red List of Threatened Species](https://www.iucn.org/resources/conservation-tool/iucn-red-list-threatened-species).
-[^frontiers]: *Frontiers in Ecology and Evolution* (2019). [study of seed dispersal in the dragon tree, Dracaena draco](https://www.frontiersin.org/articles/10.3389/fevo.2019.00039/full).
+[^frontiers]: *Frontiers in Ecology and Evolution* (2019). [study of seed dispersal in the dragon tree, Dracaena draco](https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2019.00039/full).
 [^uaz]: Chamberland, M. (2021). [Growing Adeniums in Southern Arizona (AZ1953)](https://extension.arizona.edu/sites/default/files/2024-08/az1953-2021.pdf). University of Arizona Cooperative Extension.
-[^aspca-ad]: ASPCA Animal Poison Control Center. [Desert Rose](https://www.aspca.org/Pet-care/poison-control/Plants/desert-rose).
-[^aspca-drac]: ASPCA Animal Poison Control Center. [Dracaena](https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/dracaena).
+[^aspca-ad]: ASPCA Animal Poison Control Center. [Desert Rose](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/desert-rose).
+[^aspca-drac]: ASPCA Animal Poison Control Center. [Dracaena](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dracaena).
 [^mu]: University of Missouri Integrated Pest Management (2021). [Dracaenas](https://ipm.missouri.edu/MEG/2021/1/dracaenas-DT).
 [^fao]: Food and Agriculture Organization of the United Nations. [Arabica coffee manual for Lao PDR: seed and nursery](https://www.fao.org/4/ae939e/ae939e04.htm).
 [^fao-proc]: Food and Agriculture Organization of the United Nations. [Arabica coffee manual for Lao PDR: processing fresh cherry](https://www.fao.org/4/ae939e/ae939e08.htm).
 [^ncsu-coffee]: North Carolina State Extension. [Plant Toolbox: Coffea arabica](https://plants.ces.ncsu.edu/plants/coffea-arabica/).
 [^wcr]: World Coffee Research (2020). [Study: All Arabica derived from a single ancestral plant](https://worldcoffeeresearch.org/news/2020/study-all-arabica-derived-from-a-single-ancestral-plant).
 [^usda]: USDA-ARS National Plant Germplasm System (2020). [Coffee Crop Vulnerability Statement](https://www.ars-grin.gov/npgs/cgc_reports/2020%20-%20Coffee%20Vulnerability%20Statement.pdf).
-[^atk]: America's Test Kitchen. [Roasting coffee in a popcorn popper](https://www.americastestkitchen.com/how_tos/6598-roasting-coffee-in-a-popcorn-popper).
+[^atk]: America's Test Kitchen. [Roasting coffee in a popcorn popper](https://www.americastestkitchen.com/how-tos/6598-roasting-coffee-in-a-popcorn-popper).
 [^uh]: Kawabata, A., Miyahira, M. and Nakamoto, S. (2022). [Germinating Coffea liberica Rootstock Seedlings (FN-65)](https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/FN-65.pdf). University of Hawaii CTAHR.
 [^ncsu-gymno]: North Carolina State Extension. [Plant Toolbox: Gymnocalycium mihanovichii](https://plants.ces.ncsu.edu/plants/gymnocalycium-mihanovichii/common-name/moon-cactus/).
 [^llifle]: [LLIFLE Encyclopedia of Living Forms: Gymnocalycium friedrichii](https://www.llifle.net/Encyclopedia/CACTI/Family/Cactaceae/11932/Gymnocalycium_friedrichii).
 [^osu]: Oregon State University. [Landscape Plants: Adansonia digitata](https://landscapeplants.oregonstate.edu/plants/adansonia-digitata).
 [^ukh]: UK Houseplants. [Stephania pierrei care guide](https://www.ukhouseplants.com/plants/stephania-erecta). A specialist houseplant site.
-[^sanbi]: South African National Biodiversity Institute. [PlantZAfrica: Dioscorea elephantipes](https://pza.sanbi.org/node/10058).
+[^sanbi]: South African National Biodiversity Institute. [PlantZAfrica: Dioscorea elephantipes](https://pza.sanbi.org/dioscorea-elephantipes).
 [^kew]: Royal Botanic Gardens, Kew. [Plants of the World Online: Dioscorea elephantipes](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:317936-1/general-information).
 [^prosea]: Plant Resources of South-East Asia (PROSEA). [Stephania](https://prosea.prota4u.org/view.aspx?id=449).
-[^agrilife]: USDA Agricultural Research Service (2023). [Plant Hardiness Zone Map](https://planthardiness.ars.usda.gov/); enter ZIP code 79401 for Lubbock. Also summarised for Texas in Texas A&M AgriLife Extension (2024), [USDA Winter Plant Hardiness Zone Map memo](https://leon.agrilife.org/files/2024/09/2024-09Sept16-USDA-Winter-Plant-Hardiness-Zone-Map.pdf).
+[^agrilife]: USDA Agricultural Research Service (2023). [Plant Hardiness Zone Map](https://planthardiness.ars.usda.gov/); enter ZIP code 79401 for Lubbock.
 [^frost]: The Old Farmer's Almanac, using NOAA 1991–2020 climate normals. [Lubbock frost dates](https://www.almanac.com/gardening/frostdates/TX/Lubbock).
-[^psu]: Penn State Extension. [How to pasteurize medium and sterilize containers and tools](https://extension.psu.edu/how-to-pasteurize-medium-and-sterilize-containers-and-tools).
+[^okstate]: Olson, J. (2021). [Non-Chemical Methods for Controlling Diseases in the Home Landscape and Garden (EPP-7652)](https://pods.okstate.edu/fact-sheets/EPP-7652-2021.pdf). Oklahoma Cooperative Extension Service. Heat soil to at least 180°F and hold it there for 30 minutes or more.
 [^rhsdrac]: Royal Horticultural Society. [How to grow dracaena](https://www.rhs.org.uk/plants/dracaena/how-to-grow-dracaena).
-[^rhs-coffee]: Royal Horticultural Society. [Coffea arabica](https://www.rhs.org.uk/Plants/4159/wd/Details).
+[^rhs-coffee]: Royal Horticultural Society. [Coffea arabica](https://www.rhs.org.uk/plants/4159/coffea-arabica/details).
 [^rhs-draco]: Royal Horticultural Society. [Dracaena draco](https://www.rhs.org.uk/plants/6092/dracaena-draco/details).
 [^rhs-baobab]: Royal Horticultural Society. [Adansonia digitata](https://www.rhs.org.uk/plants/424/adansonia-digitata/details).
 [^rhs-dio]: Royal Horticultural Society. [Dioscorea elephantipes](https://www.rhs.org.uk/Plants/5913/Dioscorea-elephantipes/Details).

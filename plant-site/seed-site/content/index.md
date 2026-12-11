@@ -6,7 +6,7 @@ description: Growing guides for desert rose, baobab, dragon tree, coffee, elepha
 
 ## Collection overview
 
-This collection covers 8 seed packets of 7 species. None of these plants can stay outdoors through a Lubbock winter. This page covers what the seeds have in common. Each plant has its own page covering its history, where it grows wild, how to germinate it, how to care for it through the year, and warnings. Every statement on these pages links to its source.
+This collection covers 8 seed lots of 7 species, 14 packets and 110 seeds in all. None of these plants can stay outdoors through a Lubbock winter. This page covers what the seeds have in common. Each plant has its own page covering its history, where it grows wild, how to germinate it, how to care for it through the year, and warnings. Every statement on these pages links to its source.
 
 | Plant | Common name | Seeds ordered | Guide |
 | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ More help: [Pests and diseases](pests.html) · [Supplies](supplies.html) · [FAQ
 | Frost dates | Average last spring frost about Apr 2; first fall frost about Nov 5[^frost] | Each plant page gives its own temperature for moving outdoors and back in. |
 | Rainfall | 18.33 in a year (1991–2020 average)[^nws] | Dry air. Coffee and Stephania need extra care indoors (see their pages). |
 | Spring storms | Severe weather typically builds in spring. The airport has recorded gusts over 60 mph, and severe hail has hit the city.[^nwswind][^nwshail] | Use heavy pots and move plants under cover when storms are forecast. |
-| Tap water | Hard: averaged 169 ppm in 2025 and 192 ppm in 2024; high in alkalinity, sodium and chloride; fluoride is added[^lubbockwater] ([compare with RO-DI](supplies.html#water-tap-rainwater-and-ro-di)) | Hard tap water is alkaline.[^rhsdrac] Gymnocalycium dislikes lime,[^llifle] and dracaena leaf tips brown from fluoride in tap water.[^rhsdrac] |
+| Tap water | City's 2025 report: alkalinity 197 ppm; hardness 169 ppm (192 ppm in 2024); high in sodium and chloride; fluoride is added[^lubbockwater] ([compare with RO-DI](supplies.html#water-tap-rainwater-and-ro-di)) | High alkalinity makes potting-mix pH rise over time.[^umass-wq] Gymnocalycium dislikes lime,[^llifle] and dracaena leaf tips brown from fluoride in tap water.[^rhsdrac] |
 
 ## Shared seed-starting setup
 
@@ -54,7 +54,7 @@ More help: [Pests and diseases](pests.html) · [Supplies](supplies.html) · [FAQ
 | Stephania | Cactus and succulent mix with grit or sand[^ukh] |
 | Coffee | Sterile perlite with peat or vermiculite for seed;[^uh] loam-based compost with extra organic matter for plants[^rhs-coffee] |
 
-**Preventing damping-off.** Damping-off kills seedlings at the soil line. Its most common causes are *Rhizoctonia* and *Fusarium* fungi and the water mold *Pythium*. All of them thrive in cool, wet conditions.[^umndamp] Use pasteurized or new mix,[^wiscdamp][^umndamp] and clean pots.[^umndamp] To pasteurize mix at home, heat it until it holds 180°F for 30 minutes.[^psu]
+**Preventing damping-off.** Damping-off kills seedlings at the soil line. Its most common causes are *Rhizoctonia* and *Fusarium* fungi and the water mold *Pythium*. All of them thrive in cool, wet conditions.[^umndamp] Use pasteurized or new mix,[^wiscdamp][^umndamp] and clean pots.[^umndamp] To pasteurize mix at home, heat it until it holds 180°F for 30 minutes.[^okstate]
 
 ## Quick reference
 
@@ -63,7 +63,7 @@ More help: [Pests and diseases](pests.html) · [Supplies](supplies.html) · [FAQ
 | Adenium | Sow fresh seed on the surface[^llifle-ad] | Warm; grows actively above 80°F[^uaz] | Days[^uaz] | Damage below 50°F[^uaz] | Yes: dogs, cats, horses[^aspca-ad] |
 | Baobab | Scarify, then soak overnight[^waf] | One study used 86°F[^botstud] | 30–50 days[^waf] | No frost[^rhs-baobab] | Fruit pulp is eaten[^nparks] |
 | Gymnocalycium | Sow on the surface; cover very lightly with sand[^uazcactus] | 70–81°F[^llifle] | 7–14 days[^llifle] | Indoors below 50°F[^ncsu-gymno] | Not listed as toxic; spines |
-| Coffee | Parchment seed, sown within about 3 months[^fao] | Bottom heat helps[^uh] | Shoots in 30–50 days[^fao] | Leaf drop below 55°F[^ncsu-coffee] | Caffeine; dogs and cats[^vca] |
+| Coffee | Parchment seed, sown within about 3 months unless stored cool and humid[^fao] | Bottom heat helps[^uh] | Shoots in 30–50 days[^fao] | Leaf drop below 55°F[^ncsu-coffee] | Caffeine; dogs and cats[^vca] |
 | Stephania | Soak for 24 hours[^ukh] | Above 64°F[^ukh] | Up to 5 months[^ukh] | Never below 59°F[^ukh] | Poisonous[^ukh] |
 | Dioscorea | Sow in spring[^rhs-dio] | 66–75°F[^rhs-dio] | — | About 41–50°F (RHS H1C)[^rhs-dio] | Toxic if eaten; skin irritant[^rhs-dio] |
 | Dragon tree | Remove pulp; soak for 24 hours; sow in the dark[^frontiers][^reforesta] | 64–70°F[^rhs-draco] | — | About 41–50°F (RHS H1C)[^rhs-draco] | Yes: dogs and cats[^aspca-drac] |
@@ -72,22 +72,29 @@ More help: [Pests and diseases](pests.html) · [Supplies](supplies.html) · [FAQ
 
 ![Lubbock year at a glance: when to sow each plant, when it can be outdoors, and when it rests](images/sowing-calendar.svg)
 
-- **Coffee: now.** Its seed loses viability within about three months.[^fao]
+- **Coffee: now.** Its seed loses viability within about three months unless it's stored at low temperature and high humidity.[^fao]
 - **Dragon tree and Dioscorea: spring,** at the temperatures in the table.[^rhs-draco][^rhs-dio]
 - **Adenium: when it's warm.** Extension advises sowing in conditions like its peak growing season.[^uaz]
 - **Baobab, Gymnocalycium and Stephania:** whenever you can hold the temperatures in the table.[^botstud][^llifle][^ukh]
 
-Where a source gives a temperature instead of a month, the chart uses the dates when Lubbock's normal nighttime low crosses it. Normal lows are 50°F or higher from about April 27 to October 12, and 60°F or higher from about May 24 to September 16.[^nwsdaily] "Spring" means March to May and "winter" means December to February, the meteorological seasons.[^noaa-seasons] Real years vary, so check the forecast before moving plants.
+Where a source gives a temperature instead of a month, the chart uses the dates when Lubbock's normal nighttime low crosses it. Normal lows are 50°F or higher from about April 27 to October 12, and 60°F or higher from about May 24 to September 16.[^nwsdaily] "Spring" means March to May and "winter" means December to February, the meteorological seasons.[^noaa-seasons] All the plotted dates are 1991–2020 climate averages, not predictions for a given year.
+
+**Use the forecast, not the calendar, to bring plants in.** Move each plant indoors before the forecast low drops below its limit:
+
+- **Adenium, Dioscorea, dragon tree and Gymnocalycium:** 50°F.[^uaz][^rhs-dio][^rhs-draco][^ncsu-gymno] For Dioscorea and dragon tree, that's the safe end of RHS's 41–50°F H1C range.[^rhs-dio][^rhs-draco]
+- **Baobab:** 41°F. RHS rates it H2, which survives 34–41°F but not freezing.[^rhs-baobab]
+
+**Sowing indoors depends on the mix, not the month.** "Any time" on the chart means any time you can keep the mix at the plant's germination temperature with a heat mat (see the quick-reference table) and give seedlings 14–16 hours a day under an LED grow light 8–12 in above them.[^isu]
 
 | Plant | Sow | Outdoors | Rest |
 | --- | --- | --- | --- |
 | Adenium | In warm conditions like its peak growing season;[^uaz] charted as nights above 60°F | Once nights stay above 60°F, until they drop below 50°F:[^uaz] about May 24 to October 12[^nwsdaily] | Dry from nights below 50°F until nights stay above 50°F:[^uaz] about October 12 to April 27[^nwsdaily] |
 | Baobab | Any time you can hold the warmth; one study used 86°F[^botstud] | After the last frost and before the first, about April 2 to November 5;[^frost] no frost tolerance[^rhs-baobab] | Deciduous;[^osu] water sparingly while leafless;[^rhs-baobab] charted for winter |
-| Coffee | Within about 3 months, while the seed is still viable;[^fao] charted from Christmas, when the seed arrived | Indoors all year (RHS H1A)[^rhs-coffee] | None; water moderately in winter[^rhs-coffee] |
+| Coffee | Within about 3 months, while the seed is still viable without cool, humid storage;[^fao] charted from Christmas, when the seed arrived | Indoors all year (RHS H1A)[^rhs-coffee] | None; water moderately in winter[^rhs-coffee] |
 | Dioscorea | Spring, at 66–75°F;[^rhs-dio] or September to October, the equivalent of SANBI's March–April sowing in South Africa[^sanbi] | Outside in summer, protected below about 41–50°F (RHS H1C);[^rhs-dio] charted at 50°F, about April 27 to October 12[^nwsdaily] | Keep dry whenever it's leafless;[^rhs-dio] sources differ on when that is[^sanbi] |
 | Dragon tree | Spring, at 64–70°F[^rhs-draco] | Same RHS H1C limit as Dioscorea:[^rhs-draco] about April 27 to October 12[^nwsdaily] | None; it's evergreen.[^rhs-draco] Keep just moist in winter[^rhs-draco] |
 | Gymnocalycium | Any time you can hold 70–81°F[^llifle] | Indoors before temperatures drop below 50°F:[^ncsu-gymno] charted as about April 27 to October 12[^nwsdaily] | Kept dry in winter[^llifle] |
-| Stephania | Any time you can keep it above 64°F[^ukh] | Indoors all year; never below 59°F[^ukh] | Whenever its leaves drop: warm and dry until new growth appears[^ukh] |
+| Stephania | Any time you can keep it above 64°F[^ukh] | Indoors all year; never below 59°F[^ukh] | Established plants: whenever leaves drop, warm and dry until new growth appears. The source doesn't say whether seedlings rest[^ukh] |
 
 ## Safety warnings
 
@@ -112,25 +119,26 @@ Each numbered note links to the source for that statement. Plant-specific source
 
 ///SOURCES///
 
-[^agrilife]: USDA Agricultural Research Service (2023). [Plant Hardiness Zone Map](https://planthardiness.ars.usda.gov/); enter ZIP code 79401 for Lubbock. Also summarised for Texas in Texas A&M AgriLife Extension (2024), [USDA Winter Plant Hardiness Zone Map memo](https://leon.agrilife.org/files/2024/09/2024-09Sept16-USDA-Winter-Plant-Hardiness-Zone-Map.pdf). Lubbock: zone 7b, 5–10°F.
+[^agrilife]: USDA Agricultural Research Service (2023). [Plant Hardiness Zone Map](https://planthardiness.ars.usda.gov/); enter ZIP code 79401 for Lubbock. Lubbock: zone 7b, 5–10°F.
 [^txmg]: Lubbock Master Gardener Association, Texas Master Gardeners. [Climate information](https://txmg.org/lubbock/resources/climate-information/).
 [^frost]: The Old Farmer's Almanac, using NOAA 1991–2020 climate normals. [Lubbock frost dates](https://www.almanac.com/gardening/frostdates/TX/Lubbock).
 [^nws]: National Weather Service Lubbock. [Lubbock 1991–2020 climate normals](https://www.weather.gov/lub/climate-klbb-norm-yearly).
 [^nwsdaily]: National Weather Service Lubbock. [Lubbock normals and records by month](https://www.weather.gov/lub/climate-klbb-normrecs), daily normals for 1991–2020. The normal low first reaches 50°F on April 27 and last reaches it on October 12; it is 60°F or higher from May 24 to September 16.
 [^noaa-seasons]: NOAA National Centers for Environmental Information. [Meteorological versus astronomical seasons](https://www.ncei.noaa.gov/news/meteorological-versus-astronomical-seasons).
-[^sanbi]: South African National Biodiversity Institute. [PlantZAfrica: Dioscorea elephantipes](https://pza.sanbi.org/node/10058).
+[^sanbi]: South African National Biodiversity Institute. [PlantZAfrica: Dioscorea elephantipes](https://pza.sanbi.org/dioscorea-elephantipes).
 [^osu]: Oregon State University. [Landscape Plants: Adansonia digitata](https://landscapeplants.oregonstate.edu/plants/adansonia-digitata).
 [^nwswind]: National Weather Service Lubbock. [April 2025 storm data](https://www.weather.gov/media/lub/stormdata/2025/sd-202504.pdf) (62 mph gust at the airport) and [April 2025 severe-weather season summary](https://www.weather.gov/lub/events-2025-20250422-storms).
 [^nwshail]: National Weather Service Lubbock. [April 2023 storm data](https://weather.gov/media/lub/stormdata/2023/sd-202304.pdf) (severe hail across western and southern Lubbock).
 [^lubbockwater]: City of Lubbock. [Annual Water Quality Report](https://www.mylubbock.us/waterqualityreport), 2024 and 2025 editions. 2025 averages (ranges): hardness 169 ppm (81–244; 192 ppm in 2024), total alkalinity 197 ppm (183–206), sodium 158 ppm (36–260), chloride 179 ppm (19–315), calcium 30 ppm (18–42), magnesium 23 ppm (9–24), conductance 1,145 µmho/cm (557–1,692), and fluoride, which is added, 0.74 ppm (0.64–0.85).
+[^umass-wq]: UMass Extension Greenhouse Crops and Floriculture Program. [Water quality for crop production](https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/greenhouse-best-management-practices-bmp-manual/water-quality-for-crop-production). Greenhouse Best Management Practices manual.
 [^rhsdrac]: Royal Horticultural Society. [How to grow dracaena](https://www.rhs.org.uk/plants/dracaena/how-to-grow-dracaena).
 [^llifle]: [LLIFLE: Gymnocalycium friedrichii](https://www.llifle.net/Encyclopedia/CACTI/Family/Cactaceae/11932/Gymnocalycium_friedrichii).
-[^llifle-ad]: [LLIFLE: Adenium arabicum](https://llifle.com/Encyclopedia/PLANT/Family/Apocynaceae/111/Adenium_arabicum).
+[^llifle-ad]: [LLIFLE: Adenium arabicum](https://llifle.com/Encyclopedia/SUCCULENTS/Family/Apocynaceae/111/Adenium_arabicum).
 [^uh]: Kawabata, A., Miyahira, M. and Nakamoto, S. (2022). [Germinating Coffea liberica Rootstock Seedlings (FN-65)](https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/FN-65.pdf). University of Hawaii CTAHR.
 [^isu]: Iowa State University Extension. [How do I set up supplemental lights for my seedlings?](https://yardandgarden.extension.iastate.edu/faq/how-do-i-set-supplemental-lights-my-seedlings)
-[^umndamp]: University of Minnesota Extension. [Damping off](https://extension.umn.edu/garden/yard-garden/diseases/damping-off/).
+[^umndamp]: University of Minnesota Extension. [Damping off](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/how-to-prevent-seedling-damping-off).
 [^wiscdamp]: University of Wisconsin–Madison Extension. [Dampening damping-off: tips on seed starting to avoid disease](https://hort.extension.wisc.edu/dampening-damping-off-tips-on-seed-starting-to-avoid-disease/).
-[^psu]: Penn State Extension. [How to pasteurize medium and sterilize containers and tools](https://extension.psu.edu/how-to-pasteurize-medium-and-sterilize-containers-and-tools).
+[^okstate]: Olson, J. (2021). [Non-Chemical Methods for Controlling Diseases in the Home Landscape and Garden (EPP-7652)](https://pods.okstate.edu/fact-sheets/EPP-7652-2021.pdf). Oklahoma Cooperative Extension Service. Heat soil to at least 180°F and hold it there for 30 minutes or more.
 [^uaz]: Chamberland, M. (2021). [Growing Adeniums in Southern Arizona (AZ1953)](https://extension.arizona.edu/sites/default/files/2024-08/az1953-2021.pdf). University of Arizona Cooperative Extension.
 [^uazcactus]: Kelly, J. (2009). [How to Propagate Agaves and Cacti from Cuttings and Seed (AZ1483)](https://www.extension.arizona.edu/publication/how-propagate-agaves-and-cacti-cuttings-and-seed). University of Arizona Cooperative Extension.
 [^ncsu-gymno]: North Carolina State Extension. [Plant Toolbox: Gymnocalycium mihanovichii](https://plants.ces.ncsu.edu/plants/gymnocalycium-mihanovichii/common-name/moon-cactus/).
@@ -138,7 +146,7 @@ Each numbered note links to the source for that statement. Plant-specific source
 [^rhs-dio]: Royal Horticultural Society. [Dioscorea elephantipes](https://www.rhs.org.uk/Plants/5913/Dioscorea-elephantipes/Details).
 [^rhs-baobab]: Royal Horticultural Society. [Adansonia digitata](https://www.rhs.org.uk/plants/424/adansonia-digitata/details).
 [^rhs-draco]: Royal Horticultural Society. [Dracaena draco](https://www.rhs.org.uk/plants/6092/dracaena-draco/details).
-[^rhs-coffee]: Royal Horticultural Society. [Coffea arabica](https://www.rhs.org.uk/Plants/4159/wd/Details).
+[^rhs-coffee]: Royal Horticultural Society. [Coffea arabica](https://www.rhs.org.uk/plants/4159/coffea-arabica/details).
 [^ukh]: UK Houseplants. [Stephania pierrei (Stephania erecta) care guide](https://www.ukhouseplants.com/plants/stephania-erecta). A specialist houseplant site, not an academic source.
 [^waf]: World Agroforestry (ICRAF). [Suitable Tree database: Adansonia digitata](https://apps.worldagroforestry.org/suitable-tree/node/28292).
 [^botstud]: *Botanical Studies* (2020). [study comparing hot-water and acid pre-treatments of baobab seed](https://as-botanicalstudies.springeropen.com/articles/10.1186/s40529-020-00296-0).
@@ -146,9 +154,9 @@ Each numbered note links to the source for that statement. Plant-specific source
 [^nparks]: National Parks Board Singapore. [Flora & Fauna Web: Adansonia digitata](https://www.nparks.gov.sg/FloraFaunaWeb/Flora/2/6/2696).
 [^fao]: Food and Agriculture Organization of the United Nations. [Arabica coffee manual for Lao PDR: seed and nursery](https://www.fao.org/4/ae939e/ae939e04.htm).
 [^vca]: VCA Animal Hospitals. [Caffeine toxicity in pets](https://www.vcahospitals.com/know-your-pet/caffeine-toxicity-in-pets).
-[^frontiers]: *Frontiers in Ecology and Evolution* (2019). [study of seed dispersal in the dragon tree](https://www.frontiersin.org/articles/10.3389/fevo.2019.00039/full).
+[^frontiers]: *Frontiers in Ecology and Evolution* (2019). [study of seed dispersal in the dragon tree](https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2019.00039/full).
 [^reforesta]: Kheloufi, A. et al. (2019). [Effect of pre-soaking, substrate and light availability on seed germination and seedling establishment of Dracaena draco](https://doi.org/10.21750/REFOR.9.03.77). *Reforesta* 9: 20–29.
-[^aspca-ad]: ASPCA Animal Poison Control Center. [Desert Rose](https://www.aspca.org/Pet-care/poison-control/Plants/desert-rose).
-[^aspca-drac]: ASPCA Animal Poison Control Center. [Dracaena](https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/dracaena).
+[^aspca-ad]: ASPCA Animal Poison Control Center. [Desert Rose](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/desert-rose).
+[^aspca-drac]: ASPCA Animal Poison Control Center. [Dracaena](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dracaena).
 [^poison]: U.S. Health Resources and Services Administration. [Calling Poison Help](https://poisonhelp.hrsa.gov/faq/calling-poison-help).
-[^apcc]: ASPCA. [Animal Poison Control](https://www.aspca.org/pet-care/animal-poison-control).
+[^apcc]: ASPCA. [Animal Poison Control](https://www.aspca.org/pet-care/aspca-poison-control).

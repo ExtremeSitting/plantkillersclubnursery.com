@@ -17,7 +17,7 @@ This list covers everything the plant pages call for, with the reason for each i
 | Tall pots or tubes | Coffee taproots bend in shallow containers.[^uh] | Coffee |
 | Terracotta pots | Porous sides help the mix dry.[^uaz] | Adenium and other succulents |
 | Household bleach | 1 part bleach to 9 parts water, 30-minute soak, to clean used pots.[^umndamp] | All |
-| Oven thermometer or probe | To check that mix reaches 180°F for 30 minutes when pasteurizing.[^psu] | Optional |
+| Oven thermometer or probe | To check that mix reaches 180°F for 30 minutes when pasteurizing.[^okstate] | Optional |
 | Nail clipper, file or sandpaper | To nick baobab seed until the white layer shows.[^waf] | Baobab |
 | Labels and a waterproof marker | Record species and sowing date (see the [growth diary](diary.html)). | All |
 
@@ -107,16 +107,16 @@ Each numbered note links to the source for that statement.
 [^isu]: Iowa State University Extension. [How do I set up supplemental lights for my seedlings?](https://yardandgarden.extension.iastate.edu/faq/how-do-i-set-supplemental-lights-my-seedlings)
 [^llifle]: [LLIFLE: Gymnocalycium friedrichii](https://www.llifle.net/Encyclopedia/CACTI/Family/Cactaceae/11932/Gymnocalycium_friedrichii).
 [^uaz]: Chamberland, M. (2021). [Growing Adeniums in Southern Arizona (AZ1953)](https://extension.arizona.edu/sites/default/files/2024-08/az1953-2021.pdf). University of Arizona Cooperative Extension.
-[^umndamp]: University of Minnesota Extension. [Damping off](https://extension.umn.edu/garden/yard-garden/diseases/damping-off/).
-[^psu]: Penn State Extension. [How to pasteurize medium and sterilize containers and tools](https://extension.psu.edu/how-to-pasteurize-medium-and-sterilize-containers-and-tools).
+[^umndamp]: University of Minnesota Extension. [Damping off](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/how-to-prevent-seedling-damping-off).
+[^okstate]: Olson, J. (2021). [Non-Chemical Methods for Controlling Diseases in the Home Landscape and Garden (EPP-7652)](https://pods.okstate.edu/fact-sheets/EPP-7652-2021.pdf). Oklahoma Cooperative Extension Service. Heat soil to at least 180°F and hold it there for 30 minutes or more.
 [^waf]: World Agroforestry (ICRAF). [Suitable Tree database: Adansonia digitata](https://apps.worldagroforestry.org/suitable-tree/node/28292).
 [^rhs-dio]: Royal Horticultural Society. [Dioscorea elephantipes](https://www.rhs.org.uk/Plants/5913/Dioscorea-elephantipes/Details).
 [^ukh]: UK Houseplants. [Stephania pierrei care guide](https://www.ukhouseplants.com/plants/stephania-erecta). A specialist houseplant site.
 [^ncsu-gymno]: North Carolina State Extension. [Plant Toolbox: Gymnocalycium mihanovichii](https://plants.ces.ncsu.edu/plants/gymnocalycium-mihanovichii/common-name/moon-cactus/).
-[^rhs-coffee]: Royal Horticultural Society. [Coffea arabica](https://www.rhs.org.uk/Plants/4159/wd/Details).
+[^rhs-coffee]: Royal Horticultural Society. [Coffea arabica](https://www.rhs.org.uk/plants/4159/coffea-arabica/details).
 [^lubbockwater]: City of Lubbock. [Annual Water Quality Report](https://www.mylubbock.us/waterqualityreport), 2024 and 2025 editions. 2025 averages (ranges): hardness 169 ppm (81–244; 192 ppm in 2024), total alkalinity 197 ppm (183–206), sodium 158 ppm (36–260), chloride 179 ppm (19–315), calcium 30 ppm (18–42), magnesium 23 ppm (9–24), conductance 1,145 µmho/cm (557–1,692), and fluoride, which is added, 0.74 ppm (0.64–0.85).
 [^rhsdrac]: Royal Horticultural Society. [How to grow dracaena](https://www.rhs.org.uk/plants/dracaena/how-to-grow-dracaena).
-[^aspca-ad]: ASPCA Animal Poison Control Center. [Desert Rose](https://www.aspca.org/Pet-care/poison-control/Plants/desert-rose).
+[^aspca-ad]: ASPCA Animal Poison Control Center. [Desert Rose](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/desert-rose).
 [^ucipm]: University of California Statewide IPM Program. [Houseplant problems](https://ipm.ucanr.edu/home-and-landscape/houseplant-problems/).
 [^umass-wq]: UMass Extension Greenhouse Crops and Floriculture Program. [Water quality for crop production](https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/greenhouse-best-management-practices-bmp-manual/water-quality-for-crop-production). Greenhouse Best Management Practices manual.
 [^umass-camg]: UMass Extension. [Floriculture water quality project II: pH, alkalinity, calcium, magnesium and other nutrients](https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/umass-extension-floriculture-water-quality-project-ii-ph-alkalinity-calcium-magnesium-other).

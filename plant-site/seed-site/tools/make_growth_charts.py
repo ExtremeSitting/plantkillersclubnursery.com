@@ -418,9 +418,9 @@ def baobab():
     s.scalebar(x + 20, y0 + 40, 10 * k, "1 cm")
     s.lines(cx, y0 + 60, ["30–50 days after the seed", "coat is treated"], size=12.5, color=ACCENT)
 
-    x = xs[1]; s.panel(x, y0, pw, ph, "Cultivated, 5–10 years")
-    k = 0.035
-    cx, gy = x + pw / 2 + 10, y0 + 360
+    x = xs[1]; s.panel(x, y0, pw, ph, "RHS maximum size")
+    k = 0.031
+    cx, gy = x + pw / 2 + 10, y0 + 330
     s.ground(x + 14, x + pw - 14, gy)
     h = 8000 * k
     tw = 34
@@ -434,7 +434,7 @@ def baobab():
     s.dim_v(x + pw - 18, gy - h, gy, ["4–8 m", "(13–26 ft)"], side="left")
     s.dim_h(cx - 4000 * k * 0.9, cx + 4000 * k * 0.9, y0 + 64, "spread 4–8 m", above=True)
     s.scalebar(x + 20, y0 + 36, 1000 * k * 2, "2 m")
-    s.lines(x + pw / 2 + 30, y0 + ph - 6, ["RHS figures for cultivated plants"], size=11.5)
+    s.lines(x + pw / 2, y0 + ph - 36, ["RHS maximum for cultivated plants;", "RHS time to maturity: 5–10 years.", "Not a forecast for a pot in Lubbock."], size=11.5)
 
     x = xs[2]; s.panel(x, y0, pw, ph, "Wild adult")
     k = 0.0115

@@ -1,8 +1,8 @@
 ---
-title: Gymnocalycium friedrichii LB 2178 'Agua Dulce'
+title: Gymnocalycium friedrichii LB 2178 (Agua Dulce)
 description: How to grow the Paraguayan chin cactus Gymnocalycium friedrichii LB 2178 from seed in Lubbock, Texas, with cited sources.
 ---
-# Gymnocalycium friedrichii LB 2178 'Agua Dulce'
+# Gymnocalycium friedrichii LB 2178 (Agua Dulce)
 
 This small chin cactus comes from Paraguay's Chaco.[^llifle] It is the most numerous seed in the collection (20 seeds). Llifle describes it as relatively fast-growing and quick to flower, and its seed germinates in 7–14 days at 70–81°F (21–27°C).[^llifle] It prefers filtered sun or afternoon shade to full sun.[^llifle]
 
@@ -27,7 +27,7 @@ Werdermann introduced the name *Gymnocalycium mihanovichii* var. *friedrichii* i
 
 The red, orange and yellow "moon cacti" sold grafted onto other cacti are color mutants in this group. They have no chlorophyll, so they can survive only when grafted onto a green cactus.[^llifle] Your seeds are the normal green form.
 
-LB 2178 is a field number, the collector's record of the wild population the seed came from. Llifle's photos of this population are from southwest of Agua Dulce, Alto Paraguay.[^llifle]
+The packet labels this seed LB 2178, Agua Dulce. LB 2178 is a field number, a collector's code for one wild collection, and the packet ties it to Agua Dulce in Alto Paraguay. Agua Dulce is a place name, not a cultivar. A field number on a packet names the original collection, but it can't tell you whether your seed was collected from that wild population or grown from cultivated plants descended from it. Llifle doesn't list LB 2178. Its photos from southwest of Agua Dulce show a different collection, VOS 12-1241.[^llifle]
 
 ## Where it grows wild
 
@@ -60,7 +60,7 @@ The plant tends to bronze in strong light, which encourages flowering.[^llifle]
 - **Summer water:** Water moderately to heavily in summer, but don't overwater, because it's prone to rot.[^llifle] Let the mix dry out completely between waterings.[^ncsu]
 - **Winter:** Keep it dry.[^llifle] Water even less during its winter rest.[^ncsu]
 - **Cold:** It's not frost tolerant. Bring it indoors before temperatures drop below 50°F.[^ncsu] Lubbock's average first fall frost is around November 5.[^frost]
-- **Water quality:** It prefers a low-pH mix and stops growing in limestone-rich soil.[^llifle] Lubbock's tap water is hard, averaging 169 ppm in 2025,[^lubbockwater] and hard water is alkaline.[^rhsdrac] Rainwater or distilled water is the safer choice. If you switch to RO-DI or distilled water, feed calcium and magnesium; see [Supplies: water](supplies.html#water-tap-rainwater-and-ro-di).
+- **Water quality:** It prefers a low-pH mix and stops growing in limestone-rich soil.[^llifle] Lubbock's tap water has high alkalinity, averaging 197 ppm in the city's 2025 report.[^lubbockwater] High-alkalinity water acts like a constant, dilute dose of limestone, so the potting mix's pH tends to rise over time.[^umass-wq] Rainwater or distilled water is the safer choice. If you switch to RO-DI or distilled water, feed calcium and magnesium; see [Supplies: water](supplies.html#water-tap-rainwater-and-ro-di).
 
 ## Seasonal care summary
 
@@ -94,7 +94,7 @@ Use a high-potassium fertilizer in summer.[^llifle] University of Minnesota Exte
 
 - **Seed** is the main method, because this plant seldom produces offsets.[^llifle]
 - **Grafting** is another way to propagate the group.[^ncsu]
-- **Keep the locality pure.** To keep the LB 2178 line true, cross it only with other LB 2178 plants.
+- **Keep the label meaningful.** If you collect seed, cross only with other plants labelled LB 2178, and record where your parent plants came from.
 
 ## Warnings and problems
 
@@ -127,10 +127,10 @@ Each numbered note links to the source for that statement.
 [^llifle]: [LLIFLE Encyclopedia of Living Forms: Gymnocalycium friedrichii](https://www.llifle.net/Encyclopedia/CACTI/Family/Cactaceae/11932/Gymnocalycium_friedrichii).
 [^ncsu]: North Carolina State Extension. [Plant Toolbox: Gymnocalycium mihanovichii](https://plants.ces.ncsu.edu/plants/gymnocalycium-mihanovichii/common-name/moon-cactus/).
 [^kew]: Royal Botanic Gardens, Kew. [Plants of the World Online: Gymnocalycium mihanovichii](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:115434-2).
-[^umn]: University of Minnesota Extension. [Cacti and succulents](https://extension.umn.edu/gardening-minnesota/cacti-and-succulents).
-[^umndamp]: University of Minnesota Extension. [Damping off](https://extension.umn.edu/garden/yard-garden/diseases/damping-off/).
+[^umn]: University of Minnesota Extension. [Cacti and succulents](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/cacti-and-succulents).
+[^umndamp]: University of Minnesota Extension. [Damping off](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/how-to-prevent-seedling-damping-off).
 [^uaz]: Kelly, J. (2009). [How to Propagate Agaves and Cacti from Cuttings and Seed (AZ1483)](https://www.extension.arizona.edu/publication/how-propagate-agaves-and-cacti-cuttings-and-seed). University of Arizona Cooperative Extension.
 [^isu]: Iowa State University Extension. [How do I set up supplemental lights for my seedlings?](https://yardandgarden.extension.iastate.edu/faq/how-do-i-set-supplemental-lights-my-seedlings)
 [^frost]: The Old Farmer's Almanac, using NOAA 1991–2020 climate normals. [Lubbock frost dates](https://www.almanac.com/gardening/frostdates/TX/Lubbock).
 [^lubbockwater]: City of Lubbock. [Annual Water Quality Report](https://www.mylubbock.us/waterqualityreport), 2024 and 2025 editions. 2025 averages (ranges): hardness 169 ppm (81–244; 192 ppm in 2024), total alkalinity 197 ppm (183–206), sodium 158 ppm (36–260), chloride 179 ppm (19–315), calcium 30 ppm (18–42), magnesium 23 ppm (9–24), conductance 1,145 µmho/cm (557–1,692), and fluoride, which is added, 0.74 ppm (0.64–0.85).
-[^rhsdrac]: Royal Horticultural Society. [How to grow dracaena](https://www.rhs.org.uk/plants/dracaena/how-to-grow-dracaena), which explains why hard tap water is alkaline.
+[^umass-wq]: UMass Extension Greenhouse Crops and Floriculture Program. [Water quality for crop production](https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/greenhouse-best-management-practices-bmp-manual/water-quality-for-crop-production). Greenhouse Best Management Practices manual.

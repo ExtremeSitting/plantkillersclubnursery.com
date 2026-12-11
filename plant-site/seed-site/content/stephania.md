@@ -4,7 +4,7 @@ description: How to grow Stephania erecta (Stephania pierrei) from seed in Lubbo
 ---
 # Stephania erecta (potato plant)
 
-You're starting Stephania the slow way: from 5 seeds, not from a caudex. Most Stephania sold online is just the caudex, the round "bulb" a mature plant grows from.[^ukh] A seed has to germinate, grow into a seedling and build that caudex over the years. The seed can take up to five months to sprout,[^ukh] and a plant can take over twenty years to reach full maturity.[^ukh] As a houseplant it wants warmth, a bright spot with little or no direct sun, and careful watering.[^ukh]
+You're starting Stephania the slow way: from 5 seeds, not from a caudex. Most Stephania sold online is just the caudex, the round "bulb" a mature plant grows from.[^ukh] A seed has to germinate, grow into a seedling and build that caudex over the years. UK Houseplants, a specialist houseplant site, says the seed can take up to five months to sprout and a plant can take over twenty years to reach full maturity.[^ukh] As a houseplant it wants warmth, a bright spot with little or no direct sun, and careful watering.[^ukh]
 
 > **Safety: poisonous.** Stephania is classified as poisonous. Eating it can cause vomiting, nausea and loss of appetite.[^ukh] Its roots contain alkaloids. In one study, researchers isolated eight new alkaloids from the tubers.[^prosea][^rsc] Keep it away from children and pets, and don't use it as a home remedy. If any part is swallowed, call Poison Help at 1-800-222-1222.[^poison] For pets, call the ASPCA Animal Poison Control Center at (888) 426-4435.[^apcc]
 
@@ -18,8 +18,8 @@ You're starting Stephania the slow way: from 5 seeds, not from a caudex. Most St
 | Family | Menispermaceae (moonseed family)[^prosea] |
 | Native range | Cambodia, Laos, Thailand and Vietnam[^ukh] |
 | What you have | 5 seeds |
-| Germination | Soak for 24 hours; can take up to five months; keep above 64°F (18°C)[^ukh] |
-| Mature plant | Vines up to about 3 ft (1 m) long from a caudex up to about 7 in (17 cm) across; maturity can take over 20 years[^ukh] |
+| Germination | Soak for 24 hours; can take up to five months, per UK Houseplants; keep above 64°F (18°C)[^ukh] |
+| Mature plant | Vines up to about 3 ft (1 m) long from a caudex up to about 7 in (17 cm) across; maturity can take over 20 years, per UK Houseplants[^ukh] |
 | Light | Bright, with little or no direct sun[^ukh] |
 | Temperature | 61–79°F (16–26°C); never below 59°F (15°C)[^ukh] |
 | Sexes | The genus is dioecious: male and female flowers grow on separate plants[^prosea] |
@@ -123,7 +123,7 @@ For established plants, fertilize every 4–6 waterings while the plant is growi
 | --- | --- | --- |
 | No sprouts after weeks | Normal; germination can take up to five months[^ukh] | Keep warm, moist and covered, and wait[^ukh] |
 | Seedlings collapse at the soil line | Damping-off[^umndamp] | Use clean pots and fresh mix for the next sowing[^umndamp] |
-| Leaves yellow and drop | Most likely going dormant[^ukh] | Keep warm and dry until new growth appears[^ukh] |
+| Leaves yellow and drop | Most likely going dormant;[^ukh] the source doesn't say whether seedlings rest | Established plant: keep warm and dry until new growth appears.[^ukh] Seedling: check the base before you stop watering; a fully softened base usually means it has died[^ukh] |
 | Soft, mushy base | Overwatering[^ukh] | Water less; a fully softened base usually can't be saved[^ukh] |
 | Damage after a cold night | Temperature below 59°F[^ukh] | Keep it warmer[^ukh] |
 
@@ -141,6 +141,6 @@ Each numbered note links to the source for that statement.
 [^prosea]: Plant Resources of South-East Asia (PROSEA). [Stephania](https://prosea.prota4u.org/view.aspx?id=449).
 [^rsc]: *RSC Advances* (2021). [Alkaloids from the tubers of Stephania pierrei](https://pubs.rsc.org/en/content/articlehtml/2021/ra/d1ra03276c), describing eight new alkaloids.
 [^poison]: U.S. Health Resources and Services Administration. [Calling Poison Help](https://poisonhelp.hrsa.gov/faq/calling-poison-help).
-[^apcc]: ASPCA. [Animal Poison Control](https://www.aspca.org/pet-care/animal-poison-control). A consultation fee may apply.
+[^apcc]: ASPCA. [Animal Poison Control](https://www.aspca.org/pet-care/aspca-poison-control). A consultation fee may apply.
 [^isu]: Iowa State University Extension. [How do I set up supplemental lights for my seedlings?](https://yardandgarden.extension.iastate.edu/faq/how-do-i-set-supplemental-lights-my-seedlings)
-[^umndamp]: University of Minnesota Extension. [Damping off](https://extension.umn.edu/garden/yard-garden/diseases/damping-off/).
+[^umndamp]: University of Minnesota Extension. [Damping off](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/how-to-prevent-seedling-damping-off).
