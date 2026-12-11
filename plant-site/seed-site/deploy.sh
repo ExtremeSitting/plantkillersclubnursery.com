@@ -49,6 +49,10 @@ for css in style.css seed-adventure/style.css; do
 done
 $S3 modify --recursive --add-header="Content-Type:image/svg+xml" \
   --exclude="*" --include="*.svg" "s3://${BUCKET}/" >/dev/null
+$S3 modify --recursive --add-header="Content-Type:image/webp" \
+  --exclude="*" --include="*.webp" "s3://${BUCKET}/" >/dev/null
+$S3 modify --add-header="Content-Type:image/x-icon" "s3://${BUCKET}/brand/icons/favicon.ico" >/dev/null
+$S3 modify --add-header="Content-Type:application/manifest+json" "s3://${BUCKET}/site.webmanifest" >/dev/null
 
 echo
 echo "Done. Test it here first:"

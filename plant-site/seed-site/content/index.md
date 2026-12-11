@@ -70,10 +70,24 @@ More help: [Pests and diseases](pests.html) · [Supplies](supplies.html) · [FAQ
 
 ## When to sow
 
+![Lubbock year at a glance: when to sow each plant, when it can be outdoors, and when it rests](images/sowing-calendar.svg)
+
 - **Coffee: now.** Its seed loses viability within about three months.[^fao]
 - **Dragon tree and Dioscorea: spring,** at the temperatures in the table.[^rhs-draco][^rhs-dio]
-- **Adenium: when it's warm.** Extension advises sowing in conditions like its peak growing season.[^uaz] With a heat mat and grow light, late winter indoors works.
+- **Adenium: when it's warm.** Extension advises sowing in conditions like its peak growing season.[^uaz]
 - **Baobab, Gymnocalycium and Stephania:** whenever you can hold the temperatures in the table.[^botstud][^llifle][^ukh]
+
+Where a source gives a temperature instead of a month, the chart uses the dates when Lubbock's normal nighttime low crosses it. Normal lows are 50°F or higher from about April 27 to October 12, and 60°F or higher from about May 24 to September 16.[^nwsdaily] "Spring" means March to May and "winter" means December to February, the meteorological seasons.[^noaa-seasons] Real years vary, so check the forecast before moving plants.
+
+| Plant | Sow | Outdoors | Rest |
+| --- | --- | --- | --- |
+| Adenium | In warm conditions like its peak growing season;[^uaz] charted as nights above 60°F | Once nights stay above 60°F, until they drop below 50°F:[^uaz] about May 24 to October 12[^nwsdaily] | Dry from nights below 50°F until nights stay above 50°F:[^uaz] about October 12 to April 27[^nwsdaily] |
+| Baobab | Any time you can hold the warmth; one study used 86°F[^botstud] | After the last frost and before the first, about April 2 to November 5;[^frost] no frost tolerance[^rhs-baobab] | Deciduous;[^osu] water sparingly while leafless;[^rhs-baobab] charted for winter |
+| Coffee | Within about 3 months, while the seed is still viable;[^fao] charted from Christmas, when the seed arrived | Indoors all year (RHS H1A)[^rhs-coffee] | None; water moderately in winter[^rhs-coffee] |
+| Dioscorea | Spring, at 66–75°F;[^rhs-dio] or September to October, the equivalent of SANBI's March–April sowing in South Africa[^sanbi] | Outside in summer, protected below about 41–50°F (RHS H1C);[^rhs-dio] charted at 50°F, about April 27 to October 12[^nwsdaily] | Keep dry whenever it's leafless;[^rhs-dio] sources differ on when that is[^sanbi] |
+| Dragon tree | Spring, at 64–70°F[^rhs-draco] | Same RHS H1C limit as Dioscorea:[^rhs-draco] about April 27 to October 12[^nwsdaily] | None; it's evergreen.[^rhs-draco] Keep just moist in winter[^rhs-draco] |
+| Gymnocalycium | Any time you can hold 70–81°F[^llifle] | Indoors before temperatures drop below 50°F:[^ncsu-gymno] charted as about April 27 to October 12[^nwsdaily] | Kept dry in winter[^llifle] |
+| Stephania | Any time you can keep it above 64°F[^ukh] | Indoors all year; never below 59°F[^ukh] | Whenever its leaves drop: warm and dry until new growth appears[^ukh] |
 
 ## Safety warnings
 
@@ -90,7 +104,7 @@ Several of these plants are poisonous to people or pets. Grow them out of reach 
 
 ## About the pictures
 
-The drawn growth-stage strips and sowing chart from earlier versions of this site have been removed. Some of their timings and temperatures didn't match the sources cited here. Each plant page's "Photo references" section links to photos from the cited sources. Taking your own photo of each pot every 2 weeks, in the [growth diary](diary.html), is the best record of how your seedlings develop.
+The drawn growth-stage strips and sowing chart from earlier versions of this site have been removed, because some of their timings and temperatures didn't match the sources cited here. The growth charts on each plant page and the calendar above replace them, and every date or size on them comes from the sources listed with them. Each plant page's "Photo references" section links to photos from the cited sources. Taking your own photo of each pot every 2 weeks, in the [growth diary](diary.html), is the best record of how your seedlings develop.
 
 ## Sources
 
@@ -102,6 +116,10 @@ Each numbered note links to the source for that statement. Plant-specific source
 [^txmg]: Lubbock Master Gardener Association, Texas Master Gardeners. [Climate information](https://txmg.org/lubbock/resources/climate-information/).
 [^frost]: The Old Farmer's Almanac, using NOAA 1991–2020 climate normals. [Lubbock frost dates](https://www.almanac.com/gardening/frostdates/TX/Lubbock).
 [^nws]: National Weather Service Lubbock. [Lubbock 1991–2020 climate normals](https://www.weather.gov/lub/climate-klbb-norm-yearly).
+[^nwsdaily]: National Weather Service Lubbock. [Lubbock normals and records by month](https://www.weather.gov/lub/climate-klbb-normrecs), daily normals for 1991–2020. The normal low first reaches 50°F on April 27 and last reaches it on October 12; it is 60°F or higher from May 24 to September 16.
+[^noaa-seasons]: NOAA National Centers for Environmental Information. [Meteorological versus astronomical seasons](https://www.ncei.noaa.gov/news/meteorological-versus-astronomical-seasons).
+[^sanbi]: South African National Biodiversity Institute. [PlantZAfrica: Dioscorea elephantipes](https://pza.sanbi.org/node/10058).
+[^osu]: Oregon State University. [Landscape Plants: Adansonia digitata](https://landscapeplants.oregonstate.edu/plants/adansonia-digitata).
 [^nwswind]: National Weather Service Lubbock. [April 2025 storm data](https://www.weather.gov/media/lub/stormdata/2025/sd-202504.pdf) (62 mph gust at the airport) and [April 2025 severe-weather season summary](https://www.weather.gov/lub/events-2025-20250422-storms).
 [^nwshail]: National Weather Service Lubbock. [April 2023 storm data](https://weather.gov/media/lub/stormdata/2023/sd-202304.pdf) (severe hail across western and southern Lubbock).
 [^lubbockwater]: City of Lubbock. [Annual Water Quality Report](https://www.mylubbock.us/waterqualityreport), 2024 and 2025 editions. 2025 averages (ranges): hardness 169 ppm (81–244; 192 ppm in 2024), total alkalinity 197 ppm (183–206), sodium 158 ppm (36–260), chloride 179 ppm (19–315), calcium 30 ppm (18–42), magnesium 23 ppm (9–24), conductance 1,145 µmho/cm (557–1,692), and fluoride, which is added, 0.74 ppm (0.64–0.85).

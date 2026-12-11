@@ -13,6 +13,7 @@ Needs:  Python 3.8+ and the "markdown" package (pip install markdown)
 """
 import html
 import re
+import json
 import shutil
 from pathlib import Path
 
@@ -23,11 +24,53 @@ CONTENT = ROOT / "content"
 STATIC = ROOT / "static"
 HOME = ROOT / "home"
 OUT = ROOT / "public"
+# Logo files live once, at the repo root; the build copies the ones the
+# site uses into public/brand/ (same sub-folders as the source).
+BRAND_SRC = ROOT.parent.parent / "plantkillers-logo-assets"
+BRAND_DIR = "brand"
+BRAND_FILES = [
+    "icons/favicon.ico",
+    "icons/favicon-16x16.png",
+    "icons/favicon-32x32.png",
+    "icons/apple-touch-icon.png",
+    "icons/android-chrome-192x192.png",
+    "icons/android-chrome-512x512.png",
+    "icons/maskable-icon-192x192.png",
+    "icons/maskable-icon-512x512.png",
+    "webp/pkcn-logo-48.webp",
+    "webp/pkcn-logo-96.webp",
+    "social/og-image-1200x630.png",
+]
+SITE_URL = "https://www.plantkillersclubnursery.com"
+THEME_COLOR = "#2c6302"   # the logo's green
 
 NURSERY_NAME = "Plant Killers Club Nursery"
 SITE_NAME = "Stephanie's Christmas Seed Adventure"
 # The seed adventure lives in this folder under the site root.
 SEED_DIR = "seed-adventure"
+
+HEAD_BRAND = """<link rel="icon" href="{b}/icons/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="{b}/icons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="{b}/icons/favicon-16x16.png">
+<link rel="apple-touch-icon" href="{b}/icons/apple-touch-icon.png">
+<link rel="manifest" href="{root}site.webmanifest">
+<meta name="theme-color" content="{theme}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{nursery}">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{description}">
+<meta property="og:url" content="{url}">
+<meta property="og:image" content="{site_url}/{brand_dir}/social/og-image-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Plant Killers Club Nursery logo: a wilting plant in a cracked, skull-shaped pot.">
+<meta name="twitter:card" content="summary_large_image">"""
+
+LOGO_IMG = (
+    '<img class="logo" src="{b}/webp/pkcn-logo-{s}.webp" '
+    'srcset="{b}/webp/pkcn-logo-{s}.webp 1x, {b}/webp/pkcn-logo-{s2}.webp 2x" '
+    'width="{s}" height="{s}" alt="">'
+)
 
 # Order and labels for the navigation bar. Flat file names (no folders)
 # keep links working on Object Storage custom domains.
@@ -60,13 +103,16 @@ TEMPLATE = """<!DOCTYPE html>
 <title>{title}</title>
 <meta name="description" content="{description}">
 <link rel="stylesheet" href="style.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%B1%3C/text%3E%3C/svg%3E">
+{head_brand}
 </head>
 <body>
 <header class="site-header">
-  <div class="brand-wrap">
-    <a class="crumb" href="../index.html">&larr; {nursery}</a>
-    <a class="brand" href="index.html">{site}</a>
+  <div class="brand-row">
+    <a class="logo-link" href="../index.html" aria-label="{nursery} home">{logo}</a>
+    <div class="brand-wrap">
+      <a class="crumb" href="../index.html">&larr; {nursery}</a>
+      <a class="brand" href="index.html">{site}</a>
+    </div>
   </div>
   <div class="navs">
     <nav aria-label="Plant guides">{nav}</nav>
@@ -103,11 +149,11 @@ HOME_TEMPLATE = """<!DOCTYPE html>
 <title>{title}</title>
 <meta name="description" content="{description}">
 <link rel="stylesheet" href="style.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%AA%B4%3C/text%3E%3C/svg%3E">
+{head_brand}
 </head>
 <body>
 <header class="site-header">
-  <a class="brand" href="index.html">{nursery}</a>
+  <a class="brand-row brand" href="index.html">{logo}<span>{nursery}</span></a>
   <div class="navs">
     <nav aria-label="Site"><a href="index.html" aria-current="page">Home</a><a href="{seed_dir}/index.html">{site}</a></nav>
   </div>
@@ -152,11 +198,28 @@ def markdown_to_html(body_md):
     return body
 
 
+def head_brand(title, description, url, depth):
+    root = "../" * depth
+    return HEAD_BRAND.format(
+        b=root + BRAND_DIR, root=root, theme=THEME_COLOR, nursery=NURSERY_NAME,
+        title=title, description=description, url=url,
+        site_url=SITE_URL, brand_dir=BRAND_DIR,
+    )
+
+
+def logo(depth, size):
+    return LOGO_IMG.format(b="../" * depth + BRAND_DIR, s=size, s2=size * 2)
+
+
 def render_home(text):
     meta, body_md = split_front_matter(text)
+    title = html.escape(meta.get("title", NURSERY_NAME))
+    description = html.escape(meta.get("description", ""))
     return HOME_TEMPLATE.format(
-        title=html.escape(meta.get("title", NURSERY_NAME)),
-        description=html.escape(meta.get("description", "")),
+        title=title,
+        description=description,
+        head_brand=head_brand(title, description, f"{SITE_URL}/", 0),
+        logo=logo(0, 48),
         nursery=NURSERY_NAME,
         site=SITE_NAME,
         seed_dir=SEED_DIR,
@@ -188,9 +251,13 @@ def render(slug, text):
 
     title = meta.get("title", SITE_NAME)
     full_title = title if slug == "index" else f"{title} | {SITE_NAME}"
+    title = html.escape(full_title)
+    description = html.escape(meta.get("description", ""))
     return TEMPLATE.format(
-        title=html.escape(full_title),
-        description=html.escape(meta.get("description", "")),
+        title=title,
+        description=description,
+        head_brand=head_brand(title, description, f"{SITE_URL}/{SEED_DIR}/{slug}.html", 1),
+        logo=logo(1, 48),
         site=SITE_NAME,
         nursery=NURSERY_NAME,
         nav=links(NAV),
@@ -210,6 +277,24 @@ def main():
     # Site root: shared stylesheet, error page and the nursery home page.
     shutil.copy2(STATIC / "style.css", OUT / "style.css")
     shutil.copy2(STATIC / "404.html", OUT / "404.html")
+    for rel in BRAND_FILES:
+        dest = OUT / BRAND_DIR / rel
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(BRAND_SRC / rel, dest)
+    (OUT / "site.webmanifest").write_text(json.dumps({
+        "name": NURSERY_NAME,
+        "short_name": "Plant Killers",
+        "start_url": "/index.html",
+        "display": "browser",
+        "background_color": "#ffffff",
+        "theme_color": THEME_COLOR,
+        "icons": [
+            {"src": f"/{BRAND_DIR}/icons/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png"},
+            {"src": f"/{BRAND_DIR}/icons/android-chrome-512x512.png", "sizes": "512x512", "type": "image/png"},
+            {"src": f"/{BRAND_DIR}/icons/maskable-icon-192x192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+            {"src": f"/{BRAND_DIR}/icons/maskable-icon-512x512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
+        ],
+    }, indent=2) + "\n", encoding="utf-8")
     (OUT / "index.html").write_text(render_home((HOME / "index.md").read_text(encoding="utf-8")), encoding="utf-8")
     print("built index.html (nursery home)")
     for slug, _ in PAGES:

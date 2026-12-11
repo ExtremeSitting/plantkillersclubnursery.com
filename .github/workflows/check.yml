@@ -36,11 +36,12 @@ jobs:
       - name: Build site
         run: python3 build.py
 
-      - name: Growth charts are up to date
+      - name: Charts are up to date
         run: |
           python3 tools/make_growth_charts.py
+          python3 tools/make_sowing_calendar.py
           if ! git diff --exit-code -- static/images; then
-            echo "::error::Growth-chart SVGs are out of date. Run 'python3 tools/make_growth_charts.py' and commit the result."
+            echo "::error::Chart SVGs are out of date. Run 'python3 tools/make_growth_charts.py' and 'python3 tools/make_sowing_calendar.py', then commit the result."
             exit 1
           fi
 

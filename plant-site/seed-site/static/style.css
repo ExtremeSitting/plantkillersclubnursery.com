@@ -234,3 +234,15 @@ sup a { text-decoration: none; font-size: 0.75em; padding: 0 0.1em; }
 @media print {
   .crumb, .button { display: none; }
 }
+
+/* ---- Logo in the site header ---- */
+.brand-row { display: flex; align-items: center; gap: 0.6rem; }
+.brand-row .brand-wrap { flex-shrink: 1; min-width: 0; }
+a.brand-row { text-decoration: none; }
+.logo { display: block; width: 40px; height: 40px; flex-shrink: 0; }
+.logo-link { display: block; flex-shrink: 0; border-radius: 50%; }
+.logo-link:focus-visible, a.brand-row:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (min-width: 900px) {
+  .brand-row { flex-shrink: 0; }
+  .logo { width: 48px; height: 48px; }
+}

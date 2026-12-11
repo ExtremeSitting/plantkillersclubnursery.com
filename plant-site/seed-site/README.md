@@ -12,7 +12,7 @@ The website for plantkillersclubnursery.com. It has a nursery home page and, und
 home/index.md     Markdown source for the nursery home page
 content/          Markdown source for the seed adventure pages (edit these)
 static/           style.css, 404.html and images (growth charts)
-tools/            make_growth_charts.py redraws the growth-chart SVGs
+tools/            make_growth_charts.py and make_sowing_calendar.py redraw the chart SVGs
 build.py          turns home/ + content/ + static/ into public/
 public/           the finished site; this is what gets uploaded
 deploy.sh         builds, then uploads public/ to Linode Object Storage
