@@ -24,9 +24,6 @@ a { color: var(--accent); }
 a:hover { color: var(--clay); }
 
 .site-header {
-  position: sticky;
-  top: 0;
-  z-index: 10;
   background: rgba(251, 250, 246, 0.95);
   backdrop-filter: blur(6px);
   border-bottom: 1px solid var(--rule);
@@ -44,12 +41,9 @@ a:hover { color: var(--clay); }
 
 .site-header nav {
   display: flex;
+  flex-wrap: wrap;
   gap: 0.35rem;
-  overflow-x: auto;
-  white-space: nowrap;
-  scrollbar-width: none;
 }
-.site-header nav::-webkit-scrollbar { display: none; }
 
 .site-header nav a {
   font-size: 0.85rem;
@@ -154,7 +148,7 @@ blockquote p { margin: 0.3rem 0; }
 .pager { display: flex; justify-content: space-between; gap: 1rem; font-size: 0.95rem; }
 
 @media (min-width: 900px) {
-  .site-header { display: flex; align-items: center; gap: 1.5rem; padding: 0.7rem 1.5rem; }
+  .site-header { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 1.5rem; padding: 0.7rem 1.5rem; }
   .brand { margin: 0; flex-shrink: 0; }
 }
 
