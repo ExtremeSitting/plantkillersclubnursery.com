@@ -79,13 +79,13 @@ LOGO_IMG = (
 # keep links working on Object Storage custom domains.
 NAV = [
     ("index", "Overview"),
-    ("stephania", "Stephania"),
-    ("adenium", "Adenium"),
-    ("dioscorea", "Dioscorea"),
-    ("gymnocalycium", "Gymnocalycium"),
-    ("coffee", "Coffee"),
-    ("baobab", "Baobab"),
-    ("dragon-tree", "Dragon tree"),
+    ("stephania", "Stephania erecta"),
+    ("adenium", "Desert rose"),
+    ("dioscorea", "Elephant's foot"),
+    ("gymnocalycium", "Paraguayan chin cactus"),
+    ("coffee", "Arabica coffee"),
+    ("baobab", "African baobab"),
+    ("dragon-tree", "Canary Island dragon tree"),
 ]
 
 # Site-wide reference pages, shown as a second row in the header.
