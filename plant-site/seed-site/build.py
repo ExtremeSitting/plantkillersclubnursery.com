@@ -49,12 +49,15 @@ SITE_NAME = "Stephanie's Christmas Seed Adventure"
 # The seed adventure lives in this folder under the site root.
 SEED_DIR = "seed-adventure"
 
-HEAD_BRAND = """<link rel="icon" href="{b}/icons/favicon.ico" sizes="any">
+HEAD_ICONS = """<link rel="icon" href="{b}/icons/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="{b}/icons/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="{b}/icons/favicon-16x16.png">
 <link rel="apple-touch-icon" href="{b}/icons/apple-touch-icon.png">
 <link rel="manifest" href="{root}site.webmanifest">
-<meta name="theme-color" content="{theme}">
+<meta name="theme-color" content="{theme}">"""
+
+HEAD_BRAND = HEAD_ICONS + """
+<link rel="canonical" href="{url}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{nursery}">
 <meta property="og:title" content="{title}">
@@ -102,10 +105,11 @@ TEMPLATE = """<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{description}">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../style.css">
 {head_brand}
 </head>
-<body>
+<body class="page-{slug}">
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="brand-row">
     <a class="logo-link" href="../index.html" aria-label="{nursery} home">{logo}</a>
@@ -114,12 +118,19 @@ TEMPLATE = """<!DOCTYPE html>
       <a class="brand" href="index.html">{site}</a>
     </div>
   </div>
-  <div class="navs">
+  <div class="navs navs-wide">
     <nav aria-label="Plant guides">{nav}</nav>
     <nav aria-label="Grower resources" class="nav-resources">{nav_resources}</nav>
   </div>
+  <details class="menu">
+    <summary><span class="menu-label">Menu</span><span class="menu-current">{current}</span></summary>
+    <div class="navs">
+      <nav aria-label="Plant guides">{nav}</nav>
+      <nav aria-label="Grower resources" class="nav-resources">{nav_resources}</nav>
+    </div>
+  </details>
 </header>
-<main>
+<main id="main">
 {body}
 </main>
 <footer class="site-footer">
@@ -132,6 +143,7 @@ TEMPLATE = """<!DOCTYPE html>
 
 
 def split_front_matter(text):
+    text = text.replace("\r\n", "\n")
     meta = {}
     if text.startswith("---\n"):
         head, _, text = text[4:].partition("\n---\n")
@@ -152,13 +164,41 @@ HOME_TEMPLATE = """<!DOCTYPE html>
 {head_brand}
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
   <a class="brand-row brand" href="index.html">{logo}<span>{nursery}</span></a>
   <div class="navs">
     <nav aria-label="Site"><a href="index.html" aria-current="page">Home</a><a href="{seed_dir}/index.html">{site}</a></nav>
   </div>
 </header>
-<main>
+<main id="main">
+{body}
+</main>
+<footer class="site-footer">
+  <p>{nursery} &middot; Lubbock, Texas.</p>
+</footer>
+</body>
+</html>
+"""
+
+
+# The error page can be served at any path, so its links are all absolute.
+ERROR_TEMPLATE = """<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404 Not Found | {nursery}</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/style.css">
+{head_icons}
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="brand-row brand" href="/index.html">{logo}<span>{nursery}</span></a>
+</header>
+<main id="main">
 {body}
 </main>
 <footer class="site-footer">
@@ -184,11 +224,7 @@ def markdown_to_html(body_md):
         "</table>", "</table></div>"
     )
     # Images: lazy-load, and make them tap-to-open at full size.
-    body = re.sub(
-        r'<img alt="([^"]*)" src="([^"]+)" />',
-        r'<figure><a href="\2"><img alt="\1" src="\2" loading="lazy"></a></figure>',
-        body,
-    )
+    body = re.sub(r"<p>\s*(<img\b[^>]*?)\s*/?>\s*</p>", _figure, body)
     # External links open in a new tab.
     body = re.sub(
         r'<a href="(https?://[^"]+)">',
@@ -196,6 +232,52 @@ def markdown_to_html(body_md):
         body,
     )
     return body
+
+
+CHART_WIDTHS = (1000, 1400)  # smaller copies made alongside each full-size chart
+
+
+def webp_size(path):
+    """Width and height of a WebP file, read from its header."""
+    data = path.read_bytes()[:30]
+    chunk = data[12:16]
+    if chunk == b"VP8X":
+        return (int.from_bytes(data[24:27], "little") + 1,
+                int.from_bytes(data[27:30], "little") + 1)
+    if chunk == b"VP8 ":
+        return (int.from_bytes(data[26:28], "little") & 0x3FFF,
+                int.from_bytes(data[28:30], "little") & 0x3FFF)
+    if chunk == b"VP8L":
+        bits = int.from_bytes(data[21:25], "little")
+        return (bits & 0x3FFF) + 1, ((bits >> 14) & 0x3FFF) + 1
+    raise ValueError(f"not a WebP file: {path}")
+
+
+def _figure(m):
+    """Turn a paragraph holding only an image into a tap-to-open figure.
+
+    A WebP chart with smaller copies (name-1000.webp, name-1400.webp) gets a
+    srcset, so phones download a smaller file; the link opens the full-size
+    original, where the text can be read with pinch-zoom.
+    """
+    img = m.group(1)
+    src = re.search(r'\bsrc="([^"]+)"', img).group(1)
+    extra = ' loading="lazy" decoding="async"'
+    full = STATIC / "images" / Path(src).name if src.endswith(".webp") else None
+    if full is not None and full.exists():
+        w, h = webp_size(full)
+        stem = src[: -len(".webp")]
+        sizes = [(f"{stem}-{cw}.webp", cw) for cw in CHART_WIDTHS
+                 if (full.parent / f"{full.stem}-{cw}.webp").exists()]
+        if sizes:
+            srcset = ", ".join(f"{s} {cw}w" for s, cw in sizes) + f", {src} {w}w"
+            small = sizes[0][0]
+            img = img.replace(f'src="{src}"', f'src="{small}"')
+            extra += (f' srcset="{srcset}" sizes="(min-width: 48rem) 46rem, 100vw"'
+                      f' width="{w}" height="{h}"')
+    hint = ('<figcaption class="zoom-hint">Tap to open full size, '
+            "then pinch to zoom.</figcaption>")
+    return f'<figure><a href="{src}">{img}{extra}></a>{hint}</figure>'
 
 
 def head_brand(title, description, url, depth):
@@ -207,8 +289,18 @@ def head_brand(title, description, url, depth):
     )
 
 
-def logo(depth, size):
-    return LOGO_IMG.format(b="../" * depth + BRAND_DIR, s=size, s2=size * 2)
+def logo(depth, size, absolute=False):
+    b = "/" + BRAND_DIR if absolute else "../" * depth + BRAND_DIR
+    return LOGO_IMG.format(b=b, s=size, s2=size * 2)
+
+
+def render_error(body_html):
+    return ERROR_TEMPLATE.format(
+        nursery=NURSERY_NAME,
+        head_icons=HEAD_ICONS.format(b="/" + BRAND_DIR, root="/", theme=THEME_COLOR),
+        logo=logo(0, 48, absolute=True),
+        body=body_html.strip(),
+    )
 
 
 def render_home(text):
@@ -262,6 +354,8 @@ def render(slug, text):
         nursery=NURSERY_NAME,
         nav=links(NAV),
         nav_resources=links(RESOURCES),
+        current=html.escape(dict(PAGES)[slug]),
+        slug=slug,
         body=body,
         pager=pager,
     )
@@ -271,12 +365,11 @@ def main():
     if OUT.exists():
         shutil.rmtree(OUT)
     seed_out = OUT / SEED_DIR
-    # The seed adventure gets its own copy of the CSS and images, so its
-    # relative links work unchanged inside its folder.
-    shutil.copytree(STATIC, seed_out, ignore=shutil.ignore_patterns("404.html"))
-    # Site root: shared stylesheet, error page and the nursery home page.
+    # The seed adventure gets its own copy of the images; every page shares
+    # the one stylesheet at the site root.
+    shutil.copytree(STATIC, seed_out, ignore=shutil.ignore_patterns("style.css"))
     shutil.copy2(STATIC / "style.css", OUT / "style.css")
-    shutil.copy2(STATIC / "404.html", OUT / "404.html")
+    (OUT / "404.html").write_text(render_error((HOME / "404.html").read_text(encoding="utf-8")), encoding="utf-8")
     for rel in BRAND_FILES:
         dest = OUT / BRAND_DIR / rel
         dest.parent.mkdir(parents=True, exist_ok=True)

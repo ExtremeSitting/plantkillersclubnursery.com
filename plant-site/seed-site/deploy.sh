@@ -22,7 +22,12 @@ BUCKET="${BUCKET:-www.plantkillersclubnursery.com}"
 REGION="${REGION:-us-ord-1}"
 
 HOST="${REGION}.linodeobjects.com"
-S3="s3cmd --host=${HOST} --host-bucket=%(bucket)s.${HOST}"
+S3=(s3cmd "--host=${HOST}" "--host-bucket=%(bucket)s.${HOST}")
+
+# Pages are re-checked after 5 minutes; images, CSS and icons after a day.
+# File names aren't versioned, so keep both short enough that updates show up.
+PAGE_CACHE="Cache-Control:public, max-age=300"
+ASSET_CACHE="Cache-Control:public, max-age=86400"
 
 cd "$(dirname "$0")"
 
@@ -31,28 +36,29 @@ python3 build.py
 
 if [ "${SKIP_BUCKET_SETUP:-0}" != 1 ]; then
   echo "==> Creating bucket s3://${BUCKET} (skipped if it exists)"
-  $S3 mb "s3://${BUCKET}" 2>/dev/null || true
+  "${S3[@]}" mb "s3://${BUCKET}" 2>/dev/null || true
 
   echo "==> Turning on static website hosting"
-  $S3 ws-create --ws-index=index.html --ws-error=404.html "s3://${BUCKET}"
+  "${S3[@]}" ws-create --ws-index=index.html --ws-error=404.html "s3://${BUCKET}"
 fi
 
 echo "==> Uploading files (public-read)"
-$S3 sync --acl-public --delete-removed --no-mime-magic --guess-mime-type \
+"${S3[@]}" sync --acl-public --delete-removed --no-mime-magic --guess-mime-type \
   public/ "s3://${BUCKET}/"
 
-# Make sure browsers get the right content types.
-$S3 modify --recursive --add-header="Content-Type:text/html; charset=utf-8" \
-  --exclude="*" --include="*.html" "s3://${BUCKET}/" >/dev/null
-for css in style.css seed-adventure/style.css; do
-  $S3 modify --add-header="Content-Type:text/css; charset=utf-8" "s3://${BUCKET}/${css}" >/dev/null
-done
-$S3 modify --recursive --add-header="Content-Type:image/svg+xml" \
-  --exclude="*" --include="*.svg" "s3://${BUCKET}/" >/dev/null
-$S3 modify --recursive --add-header="Content-Type:image/webp" \
-  --exclude="*" --include="*.webp" "s3://${BUCKET}/" >/dev/null
-$S3 modify --add-header="Content-Type:image/x-icon" "s3://${BUCKET}/brand/icons/favicon.ico" >/dev/null
-$S3 modify --add-header="Content-Type:application/manifest+json" "s3://${BUCKET}/site.webmanifest" >/dev/null
+# Set each file type's content type and cache lifetime in one pass, so no
+# object is rewritten twice.
+set_headers() {  # set_headers <type> <cache> <pattern>
+  "${S3[@]}" modify --recursive --add-header="Content-Type:$1" --add-header="$2" \
+    --exclude="*" --include="$3" "s3://${BUCKET}/" >/dev/null
+}
+set_headers "text/html; charset=utf-8" "$PAGE_CACHE" "*.html"
+set_headers "text/css; charset=utf-8" "$ASSET_CACHE" "*.css"
+set_headers "image/svg+xml" "$ASSET_CACHE" "*.svg"
+set_headers "image/webp" "$ASSET_CACHE" "*.webp"
+set_headers "image/png" "$ASSET_CACHE" "*.png"
+set_headers "image/x-icon" "$ASSET_CACHE" "*.ico"
+set_headers "application/manifest+json" "$ASSET_CACHE" "site.webmanifest"
 
 echo
 echo "Done. Test it here first:"

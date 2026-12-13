@@ -31,15 +31,15 @@ Kew's World Checklist of Vascular Plants lists it as native only to the Canary I
 
 ## Growth chart
 
-![Dragon tree growth chart: a young plant is drawn without measurements; mature cultivated trees reach 4 to 8 m tall with a 2.5 to 4 m spread after 20 to 50 years; sword-shaped leaves up to 60 cm long grow in rosettes at the branch tips](images/dragon-tree-growth.svg)
+![Dragon tree growth chart: a young plant is drawn without measurements; mature cultivated trees reach 4 to 8 m tall with a 2.5 to 4 m spread after 20 to 50 years; sword-shaped leaves up to 60 cm long grow in rosettes at the branch tips; the chart also shows the red resin called dragon's blood and the orange-red berries. Size references: an adult person 1.7 m tall and an unsharpened pencil 19 cm long](images/dragon-tree-growth.webp)
 
-The drawings are artistic, not botanical illustrations. Each panel has its own scale bar, so compare sizes within a panel, not across panels.
+The pictures are artistic, not botanical illustrations. Each stage is drawn at its own scale, beside a familiar object such as a person or a US quarter, and the chart's legend gives each object's exact size in metric and imperial.
 
 Sizes and timings: height, spread, time to maturity and leaf length from the RHS;[^rhs] slow growth from University of Illinois Extension;[^illinois] the resin note from University of Missouri.[^mu]
 
 ## Germination step by step
 
-1. **Clean.** Remove all the fruit pulp. Pulp removal improves seed survival and seedling emergence.[^frontiers]
+1. **Clean.** If any fruit pulp is still on the seeds, remove it. Pulp removal improves seed survival and seedling emergence.[^frontiers]
 2. **Soak.** A study reported 82.5% germination for seeds soaked 24 hours in warm water, then sown in sand in the dark.[^reforesta]
 3. **Sow covered.** The same study found better germination in the dark for seeds sown 3/4 in (2 cm) deep.[^reforesta]
 4. **Temperature.** RHS recommends sowing in spring at 64–70°F (18–21°C).[^rhs] A review of *Dracaena* germination cites high germination for *D. draco* at a constant 68°F (20°C).[^forests] That's cooler than a typical heat-mat setting, so set the thermostat to about 68°F.

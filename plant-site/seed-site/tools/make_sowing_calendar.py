@@ -16,8 +16,24 @@ on content/index.md cites each band.
 Run from the seed-site folder:  python3 tools/make_sowing_calendar.py
 """
 import datetime
+from pathlib import Path
 
-from make_growth_charts import ACCENT, BG, CLAY, FONT, INK, MUTED, OUT, RULE, W, esc
+OUT = Path(__file__).resolve().parent.parent / "static" / "images"
+
+# Site palette (matches static/style.css).
+INK = "#23261f"
+MUTED = "#5d6356"
+RULE = "#d9d5c6"
+ACCENT = "#3f6b2a"
+CLAY = "#b5532c"
+BG = "#fbfaf6"
+FONT = 'system-ui, -apple-system, "Segoe UI", sans-serif'
+W = 1000
+
+
+def esc(s):
+    return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
 
 SOW = "#2f6f9f"
 SOW_SOFT = "#a9c8de"

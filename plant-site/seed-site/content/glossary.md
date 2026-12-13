@@ -14,7 +14,7 @@ Plain definitions of the terms used on this site. Each definition links to its s
 
 **Air layering.** A way to root a branch while it's still on the plant. You notch the branch, apply rooting hormone, wrap it in moist sphagnum or coir and plastic, and cut it off once roots show.[^uaz]
 
-**Alkaline.** Having a pH above 7. Also called basic.[^usgs-ph] Hard tap water is alkaline.[^rhsdrac]
+**Alkaline.** Having a pH above 7. Also called basic.[^usgs-ph] Lubbock's tap water has high alkalinity, averaging 197 ppm in 2025,[^lubbockwater] which raises the pH of potting mix over time.[^umass-wq] Alkalinity is not the same thing as hardness; see *Alkalinity* and *Hardness (water)*.
 
 **Alkalinity.** The ability of water to neutralize acids and keep its pH fairly stable. It comes from dissolved bicarbonates, carbonates and hydroxides, and it isn't the same thing as pH.[^usgs-alk] Water high in alkalinity makes the pH of potting mix rise over time.[^umass-wq] Lubbock's tap water averaged 197 ppm in 2025.[^lubbockwater]
 
@@ -22,7 +22,7 @@ Plain definitions of the terms used on this site. Each definition links to its s
 
 **Aphids.** Small, soft-bodied insects with long, slender mouthparts that they use to pierce stems and leaves and suck out fluids.[^ucipm-aphid]
 
-**Arabica.** *Coffea arabica*, the coffee species in this collection. A 2020 study found that all arabica descends from a single ancestral plant.[^wcr] It is self-compatible and mostly pollinates itself.[^usda]
+**Arabica.** *Coffea arabica*, the coffee species in this collection. A 2020 study found that all arabica descends from a single ancestral plant, which it dated to 10,000–20,000 years ago.[^wcr] A 2024 genome study dates the founding cross much earlier, to 350,000–610,000 years ago.[^genome] It is self-compatible and mostly pollinates itself.[^usda]
 
 **Areole.** The spot on a cactus from which a cluster of spines grows. Each areole on Gymnocalycium carries 3–6 spines.[^ncsu-gymno][^llifle]
 
@@ -96,19 +96,19 @@ Plain definitions of the terms used on this site. Each definition links to its s
 
 **Fertilizer analysis (N-P-K).** The three numbers on a fertilizer label. They give the percentage by weight of nitrogen (N), phosphorus (P) and potassium (K), always in that order.[^isu-g][^ncsu-g]
 
-**Field number.** A collector's code, such as LB 2178, for one wild collection made at a recorded place. Seed sold under a field number may come from that wild population or from cultivated plants descended from it.
+**Field number.** A code of letters and numbers, such as LB 2178, that a collector assigns to plants found on one site visit, at a specific place and time.[^fieldno] It records where the original collection was made. On its own, it doesn't show whether a packet of seed came from that wild population or from cultivated plants descended from it.
 
 **First crack.** The loud crack coffee beans make about 3 minutes into roasting in a popcorn popper. It marks a light roast.[^atk]
 
-**Frost date.** The average date of the last killing frost in spring or the first in fall.[^isu-g] Lubbock's average first fall frost is around November 5.[^frost]
-
 **Froghopper (spittlebug).** A jumping insect whose young feed on plants inside a mass of froth. The froth protects them from enemies and from drying out. They usually do little damage.[^umn-spittle] RHS lists froghoppers as a pest of Dioscorea.[^rhs-dio]
+
+**Frost date.** The average date of the last killing frost in spring or the first in fall.[^isu-g] Lubbock's average first fall frost is around November 5.[^frost]
 
 **Fungus (plural fungi).** An organism that lacks chlorophyll, reproduces by spores and usually grows in threads.[^ncsu-g]
 
-**Fungus gnats.** Small flies whose larvae live in damp soil and potting mix.[^ucipm-gnat]
-
 **Full sun.** A spot that gets more than 6 hours of direct sun a day.[^isu-g]
+
+**Fungus gnats.** Small flies whose larvae live in damp soil and potting mix.[^ucipm-gnat]
 
 ## G
 
@@ -140,7 +140,7 @@ Plain definitions of the terms used on this site. Each definition links to its s
 
 **Integrated pest management (IPM).** An approach to pests that focuses on long-term prevention and combines several methods,[^ucipm-ipm][^isu-g] trying the mildest treatment first.[^ucipm]
 
-**IUCN Red List.** The world's most comprehensive source on the extinction risk of species. It places species in one of nine categories. Species rated Vulnerable, Endangered or Critically Endangered are considered threatened with extinction.[^iucn] The dragon tree is listed as Vulnerable.[^frontiers]
+**IUCN Red List.** The world's most comprehensive source on the extinction risk of species. It places species in one of nine categories. Species rated Vulnerable, Endangered or Critically Endangered are considered threatened with extinction.[^iucn] The dragon tree is assessed as Endangered (January 2021).[^iucn-draco]
 
 ## L
 
@@ -314,7 +314,7 @@ Each numbered note links to the source for that statement.
 [^umndamp]: University of Minnesota Extension. [Damping off](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/how-to-prevent-seedling-damping-off).
 [^rhs-agm]: Royal Horticultural Society. [RHS Plant Trials and Awards: what is the RHS Recommended: Award of Garden Merit?](https://www.rhs.org.uk/plants/trials-awards).
 [^iucn]: International Union for Conservation of Nature. [The IUCN Red List of Threatened Species](https://www.iucn.org/resources/conservation-tool/iucn-red-list-threatened-species).
-[^frontiers]: *Frontiers in Ecology and Evolution* (2019). [study of seed dispersal in the dragon tree, Dracaena draco](https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2019.00039/full).
+[^iucn-draco]: IUCN Red List of Threatened Species. [Dracaena draco](https://www.iucnredlist.org/species/30394/119836316): Endangered, criteria B2ab(ii,iii,iv,v), assessed 10 January 2021.
 [^uaz]: Chamberland, M. (2021). [Growing Adeniums in Southern Arizona (AZ1953)](https://extension.arizona.edu/sites/default/files/2024-08/az1953-2021.pdf). University of Arizona Cooperative Extension.
 [^aspca-ad]: ASPCA Animal Poison Control Center. [Desert Rose](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/desert-rose).
 [^aspca-drac]: ASPCA Animal Poison Control Center. [Dracaena](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dracaena).
@@ -342,3 +342,5 @@ Each numbered note links to the source for that statement.
 [^rhs-baobab]: Royal Horticultural Society. [Adansonia digitata](https://www.rhs.org.uk/plants/424/adansonia-digitata/details).
 [^rhs-dio]: Royal Horticultural Society. [Dioscorea elephantipes](https://www.rhs.org.uk/Plants/5913/Dioscorea-elephantipes/Details).
 [^waf]: World Agroforestry (ICRAF). [Suitable Tree database: Adansonia digitata](https://apps.worldagroforestry.org/suitable-tree/node/28292).
+[^genome]: Salojärvi, J. et al. (2024). [The genome and population genomics of allopolyploid Coffea arabica reveal the diversification history of modern coffee cultivars](https://doi.org/10.1038/s41588-024-01695-w). *Nature Genetics* 56: 721–731.
+[^fieldno]: Cactus-art. [Dictionary of botanic terminology: Field number](https://www.cactus-art.biz/note-book/Dictionary/Dictionary_F/dictionary_field_number.htm).

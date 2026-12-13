@@ -41,7 +41,7 @@ This list covers everything the plant pages call for, with the reason for each i
 | Low-nitrogen, high-potassium fertilizer | Use at quarter to half strength for adenium[^uaz] | Adenium |
 | High-potassium fertilizer | For Gymnocalycium in summer[^llifle] | Gymnocalycium |
 | Balanced liquid fertilizer | For coffee, dragon tree and Dioscorea[^rhs-coffee][^rhs-draco][^rhs-dio] | Coffee, dragon tree, Dioscorea |
-| Rainwater, distilled or RO-DI water | Lubbock tap water is hard,[^lubbockwater] and fluoride in tap water browns dracaena tips.[^rhsdrac] See [water](#water-tap-rainwater-and-ro-di) below before switching. | Dragon tree, Gymnocalycium, coffee |
+| Rainwater, distilled or RO-DI water | Lubbock tap water is hard and high in alkalinity,[^lubbockwater] and fluoride in tap water browns dracaena tips.[^rhsdrac] See [water](#water-tap-rainwater-and-ro-di) below before switching. | Dragon tree, Gymnocalycium, coffee |
 | Humidifier | Coffee needs moderate to high humidity[^rhs-coffee] | Coffee |
 
 ## Water: tap, rainwater and RO-DI

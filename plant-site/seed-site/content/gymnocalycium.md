@@ -4,7 +4,7 @@ description: How to grow the Paraguayan chin cactus Gymnocalycium friedrichii LB
 ---
 # Gymnocalycium friedrichii LB 2178 (Agua Dulce)
 
-This small chin cactus comes from Paraguay's Chaco.[^llifle] It is the most numerous seed in the collection (20 seeds). Llifle describes it as relatively fast-growing and quick to flower, and its seed germinates in 7–14 days at 70–81°F (21–27°C).[^llifle] It prefers filtered sun or afternoon shade to full sun.[^llifle]
+This small chin cactus comes from Paraguay's Chaco.[^llifle] You have 20 seeds, in two packets of 10. Llifle describes it as relatively fast-growing and quick to flower, and its seed germinates in 7–14 days at 70–81°F (21–27°C).[^llifle] It prefers filtered sun or afternoon shade to full sun.[^llifle]
 
 > **Safety: spines.** None of the cited sources list Gymnocalycium as toxic. The spines can still lodge in skin, so handle plants with folded newspaper, foam or kitchen tongs when repotting.
 
@@ -35,9 +35,9 @@ It grows from south to northwestern Paraguay, in the Chaco of Boquerón departme
 
 ## Growth chart
 
-![Gymnocalycium friedrichii growth chart: seeds sprout in 7 to 14 days at 70 to 81 degrees F; adult plants are 10 to 12 cm tall or more and 6 to 12 cm across, with 8 to 14 prominent ribs; 3 to 6 spines per areole, 0.7 to 4 cm long; pale to purplish pink flowers 6 to 7 cm long; fruit up to 4 cm long and 1 cm across](images/gymnocalycium-growth.svg)
+![Gymnocalycium friedrichii growth chart: seeds sprout in 7 to 14 days at 70 to 81 degrees F; adult plants are 10 to 12 cm tall or more and 6 to 12 cm across, with 8 to 14 prominent ribs; 3 to 6 spines per areole, 0.7 to 4 cm long; pale to purplish pink flowers 6 to 7 cm long; fruit up to 4 cm long and 1 cm across. Size references: a 12 oz soda can 12.2 cm tall, a credit card 8.6 by 5.4 cm, and a US quarter 2.4 cm across](images/gymnocalycium-growth.webp)
 
-The drawings are artistic, not botanical illustrations. Each panel has its own scale bar, so compare sizes within a panel, not across panels.
+The pictures are artistic, not botanical illustrations. Each stage is drawn at its own scale, beside a familiar object such as a person or a US quarter, and the chart's legend gives each object's exact size in metric and imperial.
 
 Sizes and timings: all from Llifle's *G. friedrichii* entry.[^llifle]
 

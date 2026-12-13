@@ -34,9 +34,9 @@ The African baobab grows naturally in the savannas of Africa between latitudes 1
 
 ## Growth chart
 
-![Baobab growth chart: treated seed sprouts in 30 to 50 days; RHS gives a maximum size of 4 to 8 m tall and wide for cultivated trees, and separately a time to maturity of 5 to 10 years, which is not a forecast for a pot in Lubbock; wild adults are 10 to 25 m tall with a trunk girth usually 3 to 10 m; leaflets 5 to 15 cm; flowers 9 to 20 cm across on a stalk 20 to 90 cm long; fruit 12 to 40 cm long and 7 to 17 cm across; seeds about 1 cm](images/baobab-growth.svg)
+![Baobab growth chart: treated seed sprouts in 30 to 50 days; RHS gives a maximum size of 4 to 8 m tall and wide for cultivated trees, and separately a time to maturity of 5 to 10 years, which is not a forecast for a pot in Lubbock; wild adults are 10 to 25 m tall with a trunk girth usually 3 to 10 m; leaflets 5 to 15 cm; flowers 9 to 20 cm across on a stalk 20 to 90 cm long; fruit 12 to 40 cm long and 7 to 17 cm across; seeds about 1 cm. Size references: an adult person 1.7 m tall, an unsharpened pencil 19 cm long, and a US quarter 2.4 cm across](images/baobab-growth.webp)
 
-The drawings are artistic, not botanical illustrations. Each panel has its own scale bar, so compare sizes within a panel, not across panels.
+The pictures are artistic, not botanical illustrations. Each stage is drawn at its own scale, beside a familiar object such as a person or a US quarter, and the chart's legend gives each object's exact size in metric and imperial.
 
 Sizes and timings: sprouting time from World Agroforestry;[^waf] cultivated height, spread and time to maturity from the RHS;[^rhs] wild height, trunk girth, leaflet, seed and flower width (about 20 cm) from Singapore's National Parks Board;[^nparks] flower size (9 × 7 cm), flower stalk and fruit size from Oregon State University.[^osu]
 

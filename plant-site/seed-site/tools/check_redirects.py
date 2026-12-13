@@ -51,7 +51,27 @@ def norm(url):
     return host, path.lower()
 
 
+# Second-level labels that sit under a country code, as in .co.uk or .ac.za.
+# Hosts under these share three labels, not two, before they count as siblings.
+SECOND_LEVEL = {"ac", "co", "com", "edu", "gov", "net", "org"}
+
+
+def site(host):
+    """The registrable part of a host: nparks.gov.sg, not gov.sg."""
+    labels = host.split(".")
+    n = 3 if len(labels) >= 3 and len(labels[-1]) == 2 and labels[-2] in SECOND_LEVEL else 2
+    return labels[-n:]
+
+
 def check(url):
+    """Fetch url, retrying once after a timeout or server error."""
+    result = fetch(url)
+    if result[1] == "unverified" and (result[2].startswith("HTTP 5") or not result[2].startswith("HTTP")):
+        result = fetch(url)
+    return result
+
+
+def fetch(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,application/pdf,*/*"})
     try:
         with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
@@ -66,7 +86,7 @@ def check(url):
     (h1, p1), (h2, p2) = norm(url), norm(final)
     if h1 in RESOLVERS or (h1, p1) == (h2, p2):
         return url, "ok", f"HTTP {code}", final
-    if p1 == p2 and h1.split(".")[-2:] == h2.split(".")[-2:]:
+    if p1 == p2 and site(h1) == site(h2):
         return url, "ok", f"HTTP {code}", final  # same path on a sibling host, e.g. www3.
     return url, "redirected", f"HTTP {code}", final
 

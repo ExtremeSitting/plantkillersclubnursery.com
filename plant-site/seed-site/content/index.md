@@ -111,7 +111,7 @@ Several of these plants are poisonous to people or pets. Grow them out of reach 
 
 ## About the pictures
 
-The drawn growth-stage strips and sowing chart from earlier versions of this site have been removed, because some of their timings and temperatures didn't match the sources cited here. The growth charts on each plant page and the calendar above replace them, and every date or size on them comes from the sources listed with them. Each plant page's "Photo references" section links to photos from the cited sources. Taking your own photo of each pot every 2 weeks, in the [growth diary](diary.html), is the best record of how your seedlings develop.
+Every date and size on the growth charts on each plant page, and on the calendar above, comes from the sources listed with them. Each plant page's "Photo references" section links to photos from the cited sources. Taking your own photo of each pot every 2 weeks, in the [growth diary](diary.html), is the best record of how your seedlings develop.
 
 ## Sources
 

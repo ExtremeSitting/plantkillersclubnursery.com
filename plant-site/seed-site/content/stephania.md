@@ -35,9 +35,9 @@ It grows naturally in Cambodia, Laos, Thailand and Vietnam,[^ukh] in semi-dry co
 
 ## Growth chart
 
-![Stephania growth chart: seed sown 0.5 cm deep sprouts in up to 5 months, and each seedling moves into a 5 cm pot once it has its second leaf; a first repot after about 3 years, with no caudex size given for that age; mature plants after 20 or more years are over 1.1 m tall, with branches up to 1 m long and a caudex up to 17 cm across; leaves about 6 cm across](images/stephania-growth.svg)
+![Stephania growth chart: seed sown 0.5 cm deep sprouts in up to 5 months, and each seedling moves into a 5 cm pot once it has its second leaf; a first repot after about 3 years, with no caudex size given for that age; mature plants after 20 or more years are over 1.1 m tall, with branches up to 1 m long and a caudex up to 17 cm across; leaves about 6 cm across. Size reference: a US quarter 2.4 cm across](images/stephania-growth.webp)
 
-The drawings are artistic, not botanical illustrations. Each panel has its own scale bar, so compare sizes within a panel, not across panels.
+The pictures are artistic, not botanical illustrations. Each stage is drawn at its own scale, beside a familiar object such as a person or a US quarter, and the chart's legend gives each object's exact size in metric and imperial.
 
 Sizes and timings: all from UK Houseplants,[^ukh] a specialist houseplant site rather than an academic source. No university or botanic garden publishes sizes for this plant.
 

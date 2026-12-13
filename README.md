@@ -19,10 +19,10 @@ Source for the Plant Killers Club Nursery website: a small nursery home page wit
     ├── README.md           full build, deploy, DNS and HTTPS instructions
     ├── build.py            Markdown → public/ (static HTML, no JavaScript)
     ├── deploy.sh           build, then sync public/ to the bucket
-    ├── home/               nursery home page source
+    ├── home/               nursery home page and 404 page sources
     ├── content/            seed adventure page sources (one .md per page)
-    ├── static/             style.css, 404.html, images
-    └── tools/              growth-chart generator, certificate scripts, renewal reminder
+    ├── static/             style.css, images
+    └── tools/              sowing-calendar generator, certificate scripts, renewal reminder
 ```
 
 Not tracked (see `.gitignore`): `.envrc`, `s3cfg`, the generated `public/` folder, `saved sources/` (third-party pages and PDFs kept locally for fact-checking), and the original `.zip` upload.
@@ -44,9 +44,9 @@ Run these from `plant-site/seed-site/` with `.envrc` loaded:
 | --- | --- |
 | Build | `python3 build.py` |
 | Preview | `python3 -m http.server -d public 8000`, then open http://localhost:8000/index.html |
-| Redraw charts | `python3 tools/make_growth_charts.py` and `python3 tools/make_sowing_calendar.py` |
+| Redraw the sowing calendar | `python3 tools/make_sowing_calendar.py` (the growth charts are raster art in `static/images`, each with 1000 and 1400 px copies) |
 | Deploy | `./deploy.sh` |
-| Renew HTTPS certificate | `./tools/https-cert.sh` (add `--force` to renew early) |
+| Renew HTTPS certificate | `./tools/https-cert.sh` (add `--force` to renew early). It checks the new certificate and key before changing the bucket, retries the upload, and puts the previous certificate back if the upload still fails. |
 
 A systemd user timer (`pkcn-cert-reminder.timer`) runs `tools/cert-reminder.sh` daily and shows a desktop notification when the live certificate has 30 days or fewer left. It only reminds you; it does not renew.
 
@@ -54,7 +54,7 @@ A systemd user timer (`pkcn-cert-reminder.timer`) runs `tools/cert-reminder.sh` 
 
 | Workflow | Runs on | What it does |
 | --- | --- | --- |
-| [Check](.github/workflows/check.yml) | every push and pull request | builds the site; fails if the chart SVGs (growth charts and sowing calendar) are stale or any internal link or anchor is broken; reports (without failing) dead external links, citations it couldn't verify (timeouts, HTTP 403), and citations that now redirect to a different page; shellchecks the scripts; uploads the built site as a downloadable artifact |
+| [Check](.github/workflows/check.yml) | every push and pull request | builds the site; fails if the sowing-calendar SVG is stale or any internal link or anchor is broken; reports (without failing) dead external links, citations it couldn't verify (timeouts, HTTP 403), and citations that now redirect to a different page; shellchecks the scripts; uploads the built site as a downloadable artifact |
 | [Deploy](.github/workflows/deploy.yml) | manual only: Actions tab → Deploy → Run workflow, or `gh workflow run deploy.yml --ref main` | builds and uploads to the bucket with `SKIP_BUCKET_SETUP=1`, then checks the live site returns 200 |
 
 One-time setup:

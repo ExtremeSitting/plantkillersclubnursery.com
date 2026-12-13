@@ -37,9 +37,9 @@ The two botanic sources give different calendars. SANBI describes the plant as s
 
 ## Growth chart
 
-![Elephant's foot growth chart: caudex about 10 mm across at one year, when the seedling is ready for a 9 cm pot; about 120 mm at five years; cultivated plants 0.5 to 1 m tall and wide at 5 to 10 years; old wild plants climb to 1.5 m from a tuber up to 75 cm across; leaves under 3 cm; three-winged seed capsule up to 2 cm long and 1.8 cm wide; flower spikes up to 8 cm](images/dioscorea-growth.svg)
+![Elephant's foot growth chart: caudex about 10 mm across at one year, when the seedling is ready for a 9 cm pot; about 120 mm at five years; cultivated plants 0.5 to 1 m tall and wide at 5 to 10 years; old wild plants climb to 1.5 m from a tuber up to 75 cm across; leaves under 3 cm; three-winged seed capsule up to 2 cm long and 1.8 cm wide; flower spikes up to 8 cm. Size references: an adult person 1.7 m tall, a 12 oz soda can 12.2 cm tall, a credit card 8.6 by 5.4 cm, and a US quarter 2.4 cm across](images/dioscorea-growth.webp)
 
-The drawings are artistic, not botanical illustrations. Each panel has its own scale bar, so compare sizes within a panel, not across panels.
+The pictures are artistic, not botanical illustrations. Each stage is drawn at its own scale, beside a familiar object such as a person or a US quarter, and the chart's legend gives each object's exact size in metric and imperial.
 
 Sizes and timings: one- and five-year caudex sizes and the 9 cm pot from SANBI;[^sanbi] cultivated height, spread and time to maturity from the RHS;[^rhs] wild height, tuber, leaf, capsule and flower-spike sizes from Kew.[^kew]
 

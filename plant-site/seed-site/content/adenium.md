@@ -4,7 +4,7 @@ description: How to grow Adenium arabicum 'Black God' and black-skin desert rose
 ---
 # Adenium arabicum (desert rose)
 
-Adenium thrives in heat, and University of Arizona Extension rates it easy to grow in hot, dry climates as long as it gets a dry, frost-free winter under cover.[^uaz] *Adenium arabicum* in particular is known for a massive swollen base, or caudex.[^uaz] This page covers both packets: 'Black God' (5 seeds) and the black-skin form (10 seeds). Both names are seller trade names for selections of the same plant.
+Adenium thrives in heat, and University of Arizona Extension rates it easy to grow in hot, dry climates as long as it gets a dry, frost-free winter under cover.[^uaz] *Adenium arabicum* in particular is known for a massive swollen base, or caudex.[^uaz] This page covers three packets from two seed lots: one packet of 'Black God' (5 seeds) and two packets of the black-skin form (10 seeds). Both names are seller trade names for selections of the same plant.
 
 > **Safety: poisonous sap.** The ASPCA lists desert rose as toxic to dogs, cats and horses. Its toxic principle is cardiac glycosides, and signs include vomiting, diarrhea, depression, irregular heartbeat and death.[^aspca] Researchers have isolated about 30 cardiac glycosides from the plant.[^cpb] University of Arizona Extension notes that the plant is extremely bitter and that no human deaths from it are known. It still advises washing off any sap and keeping sap away from the eyes.[^uaz] Wear gloves when you handle it.[^llifle] If a person swallows any part, call Poison Help at 1-800-222-1222.[^poison] For pets, call the ASPCA Animal Poison Control Center at (888) 426-4435.[^apcc]
 
@@ -35,9 +35,9 @@ Adeniums generally can't pollinate themselves, so seed comes from crossing two d
 
 ## Growth chart
 
-![Desert rose growth chart: seed 10 to 14 mm long; a bonsai-size plant in about 5 years and striking caudex shapes by about 10 years; old wild plants 2 to 5 m tall, usually much smaller, with a caudex up to 1 m across; leaves 5 to 12 cm long; flowers 4 to 6 cm across; twin seed pods 10 to 22 cm long](images/adenium-growth.svg)
+![Desert rose growth chart: seed 10 to 14 mm long; a bonsai-size plant in about 5 years and striking caudex shapes by about 10 years; old wild plants 2 to 5 m tall, usually much smaller, with a caudex up to 1 m across; leaves 5 to 12 cm long; flowers 4 to 6 cm across; twin seed pods 10 to 22 cm long. Size references: an adult person 1.7 m tall, an unsharpened pencil 19 cm long, a credit card 8.6 by 5.4 cm, and a US quarter 2.4 cm across](images/adenium-growth.webp)
 
-The drawings are artistic, not botanical illustrations. Each panel has its own scale bar, so compare sizes within a panel, not across panels.
+The pictures are artistic, not botanical illustrations. Each stage is drawn at its own scale, beside a familiar object such as a person or a US quarter, and the chart's legend gives each object's exact size in metric and imperial.
 
 Sizes and timings: seed, leaf, flower, pod, wild plant and caudex sizes, and the 5- and 10-year milestones, are from Llifle.[^llifle]
 

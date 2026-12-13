@@ -35,11 +35,13 @@ Arabica originated in the wild upland forests of Ethiopia.[^wcr] Lubbock's clima
 
 ## Growth chart
 
-![Arabica coffee growth chart: the shoot appears 30 to 50 days after sowing; seed leaves 20 to 50 mm across open at the butterfly stage; the first side branch appears 4 to 6 weeks after emerging, with 5 to 11 pairs of leaves; seedlings are ready to pot on at 200 to 300 mm, 2 to 3 months after sowing; indoor plants are kept at 4 to 6 ft and flower at 3 to 4 years](images/coffee-growth.svg)
+![Arabica coffee growth chart: the shoot appears 30 to 50 days after sowing; seed leaves 20 to 50 mm across open at the butterfly stage; the first side branch appears 4 to 6 weeks after emerging, with 5 to 11 pairs of leaves; transplant at the matchstick or butterfly stage; FAO gives 200 to 300 mm, 2 to 3 months after sowing, as the size for moving seedlings from a nursery bed into bags; indoor plants are kept at 4 to 6 ft and flower at 3 to 4 years; outdoors in the tropics plants grow 6 to 15 ft tall and are trimmed to about 6 ft on plantations; flowers are under 1 in across, and berries ripen from green to deep red. Size references: an adult person 1.7 m tall, an unsharpened pencil 19 cm long, and a US quarter 2.4 cm across](images/coffee-growth.webp)
 
-The drawings are artistic, not botanical illustrations. Each panel has its own scale bar, so compare sizes within a panel, not across panels.
+Use the seedling's stage, not its height, to decide when to pot it up. FAO says to transplant at the matchstick or butterfly stage and not to use larger seedlings, which grow too slowly. Its 200–300 mm figure is for nursery seedlings raised in a bed and moved into bags 2–3 months after sowing.[^fao]
 
-Sizes and timings: seedling stages, seed-leaf size and transplant height from the FAO nursery manual;[^fao] indoor and outdoor height, flower size, berry colors and first flowering at 3–4 years from NC State Extension;[^ncsu] the 8 m maximum, 5–10 years to full size and flowers in the leaf joints from the RHS.[^rhs]
+The pictures are artistic, not botanical illustrations. Each stage is drawn at its own scale, beside a familiar object such as a person or a US quarter, and the chart's legend gives each object's exact size in metric and imperial.
+
+Sizes and timings: seedling stages, seed-leaf size and nursery-bed transplant height from the FAO nursery manual;[^fao] indoor and outdoor height, the 6 ft plantation trim, flower size, berry colors and first flowering at 3–4 years from NC State Extension;[^ncsu] the 8 m maximum, 5–10 years to full size and flowers in the leaf joints from the RHS.[^rhs]
 
 ## Germination step by step
 
@@ -50,7 +52,7 @@ Sizes and timings: seedling stages, seed-leaf size and transplant height from th
 5. **Warmth.** Bottom heat speeds germination.[^uh]
 6. **Moisture.** Keep the mix moist but not waterlogged.[^uh] Overwatering in the nursery causes damping-off.[^fao]
 7. **Wait.** The root appears 3–4 weeks after sowing, and shoots appear in 30–50 days.[^fao] RHS warns that germination may be erratic.[^rhs]
-8. **Pot up.** Move seedlings at the "matchstick" or "butterfly" (open seed-leaf) stage.[^fao] Use tall pots so the taproot doesn't twist or bend.[^uh]
+8. **Pot up.** Move seedlings at the "matchstick" or "butterfly" (open seed-leaf) stage, before the taproot is well developed. Don't wait for larger seedlings: FAO says they grow too slowly.[^fao] Use tall pots so the taproot doesn't twist or bend.[^uh]
 
 ## Growing it in Lubbock
 
@@ -73,7 +75,7 @@ Sizes and timings: seedling stages, seed-leaf size and transplant height from th
 
 - **Mix:** Peat-free, loam-based potting compost with extra organic matter.[^rhs] Organically rich and well drained.[^ncsu]
 - **Repotting:** Every 2–3 years, in spring.[^rhs]
-- **Height:** Indoor plants are usually kept at 4–6 ft.[^ncsu]
+- **Height:** Indoor plants are usually kept at 4–6 ft. Outdoors in the tropics it grows 6–15 ft tall, and most plantations trim it to 6 ft for easier picking.[^ncsu]
 
 ## Feeding
 
