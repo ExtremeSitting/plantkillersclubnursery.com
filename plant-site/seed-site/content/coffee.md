@@ -1,5 +1,5 @@
 ---
-title: Coffea arabica (arabica coffee)
+title: Arabica coffee
 description: How to grow arabica coffee from seed as a houseplant in Lubbock, Texas, with cited sources.
 ---
 # Coffea arabica (arabica coffee)

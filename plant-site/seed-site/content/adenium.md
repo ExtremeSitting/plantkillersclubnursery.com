@@ -1,5 +1,5 @@
 ---
-title: Adenium arabicum (desert rose)
+title: Desert rose
 description: How to grow Adenium arabicum 'Black God' and black-skin desert rose from seed in Lubbock, Texas, with cited sources.
 ---
 # Adenium arabicum (desert rose)

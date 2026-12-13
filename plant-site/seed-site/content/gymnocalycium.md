@@ -1,5 +1,5 @@
 ---
-title: Gymnocalycium friedrichii LB 2178 (Agua Dulce)
+title: Paraguayan chin cactus
 description: How to grow the Paraguayan chin cactus Gymnocalycium friedrichii LB 2178 from seed in Lubbock, Texas, with cited sources.
 ---
 # Gymnocalycium friedrichii LB 2178 (Agua Dulce)

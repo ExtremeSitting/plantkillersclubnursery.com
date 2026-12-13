@@ -1,5 +1,5 @@
 ---
-title: Stephania erecta (potato plant)
+title: Stephania erecta
 description: How to grow Stephania erecta (Stephania pierrei) from seed in Lubbock, Texas, from sowing through the seedling years, with cited sources.
 ---
 # Stephania erecta (potato plant)

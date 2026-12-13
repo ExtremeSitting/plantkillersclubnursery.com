@@ -1,5 +1,5 @@
 ---
-title: Dioscorea elephantipes (elephant's foot)
+title: Elephant's foot
 description: How to grow Dioscorea elephantipes, the elephant's foot or tortoise plant, from seed in Lubbock, Texas, with cited sources.
 ---
 # Dioscorea elephantipes (elephant's foot, tortoise plant)

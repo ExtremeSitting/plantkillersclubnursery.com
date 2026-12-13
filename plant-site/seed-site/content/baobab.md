@@ -1,5 +1,5 @@
 ---
-title: Adansonia digitata (African baobab)
+title: African baobab
 description: How to grow the African baobab from seed in Lubbock, Texas, including seed scarification, with cited sources.
 ---
 # Adansonia digitata (African baobab)

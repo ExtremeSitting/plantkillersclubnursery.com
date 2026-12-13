@@ -1,5 +1,5 @@
 ---
-title: Dracaena draco (Canary Island dragon tree)
+title: Canary Island dragon tree
 description: How to grow the Canary Island dragon tree from seed in Lubbock, Texas, with cited sources.
 ---
 # Dracaena draco (Canary Island dragon tree)
