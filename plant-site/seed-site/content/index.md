@@ -1,12 +1,12 @@
 ---
 title: Stephanie's Christmas Seed Adventure
-description: Growing guides for desert rose, baobab, dragon tree, coffee, elephant's foot, Stephania and chin cactus from seed in Lubbock, Texas, with cited sources.
+description: Growing guides for desert rose, baobab, dragon tree, coffee, elephant's foot, Stephania, chin cactus and Bolivian torch from seed in Lubbock, Texas, with cited sources.
 ---
 # Stephanie's Christmas Seed Adventure: Grower's Guide
 
 ## Collection overview
 
-This collection covers 8 seed lots of 7 species, 14 packets and 110 seeds in all. None of these plants can stay outdoors through a Lubbock winter. This page covers what the seeds have in common. Each plant has its own page covering its history, where it grows wild, how to germinate it, how to care for it through the year, and warnings. Every statement on these pages links to its source.
+This collection covers 9 seed lots of 8 species. The first eight lots are 14 packets and 110 seeds; the Bolivian torch quantity isn't recorded here. None of these plants can stay outdoors through a Lubbock winter. This page covers what the seeds have in common. Each plant has its own page covering its history, where it grows wild, how to germinate it, how to care for it through the year, and warnings. Every statement on these pages links to its source.
 
 | Plant | Common name | Seeds ordered | Guide |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@ This collection covers 8 seed lots of 7 species, 14 packets and 110 seeds in all
 | *Coffea arabica* | Arabica coffee | 15 × 2 = 30 | [Coffea arabica](coffee.html) |
 | *Adansonia digitata* | African baobab | 5 × 2 = 10 | [Adansonia digitata](baobab.html) |
 | *Dracaena draco* | Dragon tree | 10 × 2 = 20 | [Dracaena draco](dragon-tree.html) |
+| *Trichocereus bridgesii* | Bolivian torch, achuma | — | [Trichocereus bridgesii](bridgesii.html) |
 
 **How to use these guides.** Read this page first, then each plant's page before you sow it. Don't sow every seed at once. Holding some back gives you a second chance if the first sowing fails. Temperatures are in °F.
 
@@ -53,6 +54,7 @@ More help: [Pests and diseases](pests.html) · [Supplies](supplies.html) · [FAQ
 | Dragon tree | Peat-free, loam-based potting compost[^rhs-draco] |
 | Stephania | Cactus and succulent mix with grit or sand[^ukh] |
 | Coffee | Sterile perlite with peat or vermiculite for seed;[^uh] loam-based compost with extra organic matter for plants[^rhs-coffee] |
+| Bolivian torch | Fertile, well-drained mix[^cactusart] |
 
 **Preventing damping-off.** Damping-off kills seedlings at the soil line. Its most common causes are *Rhizoctonia* and *Fusarium* fungi and the water mold *Pythium*. All of them thrive in cool, wet conditions.[^umndamp] Use pasteurized or new mix,[^wiscdamp][^umndamp] and clean pots.[^umndamp] To pasteurize mix at home, heat it until it holds 180°F for 30 minutes.[^okstate]
 
@@ -67,6 +69,7 @@ More help: [Pests and diseases](pests.html) · [Supplies](supplies.html) · [FAQ
 | Stephania | Soak for 24 hours[^ukh] | Above 64°F[^ukh] | Up to 5 months[^ukh] | Never below 59°F[^ukh] | Poisonous[^ukh] |
 | Dioscorea | Sow in spring[^rhs-dio] | 66–75°F[^rhs-dio] | — | About 41–50°F (RHS H1C)[^rhs-dio] | Toxic if eaten; skin irritant[^rhs-dio] |
 | Dragon tree | Remove pulp; soak for 24 hours; sow in the dark[^frontiers][^reforesta] | 64–70°F[^rhs-draco] | — | About 41–50°F (RHS H1C)[^rhs-draco] | Yes: dogs and cats[^aspca-drac] |
+| Bolivian torch | Sow on the surface; cover very lightly with sand[^uazcactus] | Warm and humid[^cactusart] | — | Sources differ; bring under cover before frost (see its page) | Contains mescaline;[^llifle-bt] long spines |
 
 ## When to sow
 
@@ -76,6 +79,7 @@ More help: [Pests and diseases](pests.html) · [Supplies](supplies.html) · [FAQ
 - **Dragon tree and Dioscorea: spring,** at the temperatures in the table.[^rhs-draco][^rhs-dio]
 - **Adenium: when it's warm.** Extension advises sowing in conditions like its peak growing season.[^uaz]
 - **Baobab, Gymnocalycium and Stephania:** whenever you can hold the temperatures in the table.[^botstud][^llifle][^ukh]
+- **Bolivian torch:** any time you can keep it warm and humid indoors.[^cactusart] The cited sources give no species temperature.
 
 Where a source gives a temperature instead of a month, the chart uses the dates when Lubbock's normal nighttime low crosses it. Normal lows are 50°F or higher from about April 27 to October 12, and 60°F or higher from about May 24 to September 16.[^nwsdaily] "Spring" means March to May and "winter" means December to February, the meteorological seasons.[^noaa-seasons] All the plotted dates are 1991–2020 climate averages, not predictions for a given year.
 
@@ -83,6 +87,7 @@ Where a source gives a temperature instead of a month, the chart uses the dates 
 
 - **Adenium, Dioscorea, dragon tree and Gymnocalycium:** 50°F.[^uaz][^rhs-dio][^rhs-draco][^ncsu-gymno] For Dioscorea and dragon tree, that's the safe end of RHS's 41–50°F H1C range.[^rhs-dio][^rhs-draco]
 - **Baobab:** 41°F. RHS rates it H2, which survives 34–41°F but not freezing.[^rhs-baobab]
+- **Bolivian torch:** before the first frost. Sources differ on how much cold it takes: NC State lists the genus for zones 8b–11b,[^ncsu-echi] and a specialist nursery says it survives 10°F or less if kept dry.[^cactusart] Lubbock is zone 7b.[^agrilife]
 
 **Sowing indoors depends on the mix, not the month.** "Any time" on the chart means any time you can keep the mix at the plant's germination temperature with a heat mat (see the quick-reference table) and give seedlings 14–16 hours a day under an LED grow light 8–12 in above them.[^isu]
 
@@ -94,6 +99,7 @@ Where a source gives a temperature instead of a month, the chart uses the dates 
 | Dioscorea | Spring, at 66–75°F;[^rhs-dio] or September to October, the equivalent of SANBI's March–April sowing in South Africa[^sanbi] | Outside in summer, protected below about 41–50°F (RHS H1C);[^rhs-dio] charted at 50°F, about April 27 to October 12[^nwsdaily] | Keep dry whenever it's leafless;[^rhs-dio] sources differ on when that is[^sanbi] |
 | Dragon tree | Spring, at 64–70°F[^rhs-draco] | Same RHS H1C limit as Dioscorea:[^rhs-draco] about April 27 to October 12[^nwsdaily] | None; it's evergreen.[^rhs-draco] Keep just moist in winter[^rhs-draco] |
 | Gymnocalycium | Any time you can hold 70–81°F[^llifle] | Indoors before temperatures drop below 50°F:[^ncsu-gymno] charted as about April 27 to October 12[^nwsdaily] | Kept dry in winter[^llifle] |
+| Bolivian torch | Any time you can keep it warm and humid[^cactusart] | After the last frost and before the first, about April 2 to November 5[^frost] | Winter: cool, bright and dry, with no water or feed[^cactusart] |
 | Stephania | Any time you can keep it above 64°F[^ukh] | Indoors all year; never below 59°F[^ukh] | Established plants: whenever leaves drop, warm and dry until new growth appears. The source doesn't say whether seedlings rest[^ukh] |
 
 ## Safety warnings
@@ -105,6 +111,7 @@ Several of these plants are poisonous to people or pets. Grow them out of reach 
 - **Coffee:** Caffeine is dangerous to dogs and cats.[^vca]
 - **Stephania:** Classified as poisonous.[^ukh]
 - **Dioscorea:** Toxic if eaten, a skin irritant, and toxic to dogs.[^rhs-dio]
+- **Bolivian torch:** Contains mescaline,[^llifle-bt] a Schedule I controlled substance under US federal law.[^cfr] Grow it as an ornamental only, and don't eat any part. Its spines can reach 10 cm (4 in).[^llifle-bt]
 - **Baobab seed treatment:** Studies have used concentrated sulfuric acid to break the seed coat.[^jas] That is dangerous at home. Nick the seed instead.[^waf]
 
 **If someone swallows part of a plant,** call Poison Help at 1-800-222-1222. It's free, confidential, and available 24 hours a day, 7 days a week, with interpreters in 161 languages. A poison expert will tell you what to do and can stay on the line while you get other help.[^poison] **If a pet eats part of a plant,** call the ASPCA Animal Poison Control Center at (888) 426-4435, available 24/7. A consultation fee may apply.[^apcc]
@@ -157,6 +164,10 @@ Each numbered note links to the source for that statement. Plant-specific source
 [^frontiers]: *Frontiers in Ecology and Evolution* (2019). [study of seed dispersal in the dragon tree](https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2019.00039/full).
 [^reforesta]: Kheloufi, A. et al. (2019). [Effect of pre-soaking, substrate and light availability on seed germination and seedling establishment of Dracaena draco](https://doi.org/10.21750/REFOR.9.03.77). *Reforesta* 9: 20–29.
 [^aspca-ad]: ASPCA Animal Poison Control Center. [Desert Rose](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/desert-rose).
+[^llifle-bt]: [LLIFLE: Echinopsis lageniformis (Cereus bridgesii var. lageniformis)](https://llifle.eu/Encyclopedia/CACTI/Family/Cactaceae/8213/Cereus_bridgesii_var._lageniformis).
+[^cactusart]: Cactus-art. [Trichocereus bridgesii](https://www.cactus-art.biz/schede/TRICHOCEREUS/Trichocereus_bridgesii/Trichocereus_bridgesii/Trichocereus_bridgesii.htm). A specialist cactus nursery's encyclopedia, not an academic source.
+[^ncsu-echi]: North Carolina State Extension. [Plant Toolbox: Echinopsis](https://plants.ces.ncsu.edu/plants/echinopsis/).
+[^cfr]: Code of Federal Regulations, [21 CFR 1308.11, Schedule I](https://www.law.cornell.edu/cfr/text/21/1308.11), paragraph (d)(24): mescaline.
 [^aspca-drac]: ASPCA Animal Poison Control Center. [Dracaena](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dracaena).
 [^poison]: U.S. Health Resources and Services Administration. [Calling Poison Help](https://poisonhelp.hrsa.gov/faq/calling-poison-help).
 [^apcc]: ASPCA. [Animal Poison Control](https://www.aspca.org/pet-care/aspca-poison-control).

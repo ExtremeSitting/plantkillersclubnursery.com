@@ -30,6 +30,7 @@ This list covers everything the plant pages call for, with the reason for each i
 | Grit for top dressing | RHS recommends mulching Dioscorea with grit[^rhs-dio] | Dioscorea |
 | Coir | A common ingredient in adenium mixes[^uaz] | Adenium |
 | Cactus and succulent mix | For Stephania (with grit or sand)[^ukh] and Gymnocalycium[^ncsu-gymno] | Stephania, Gymnocalycium |
+| Fertile, well-drained mix | For Bolivian torch[^cactusart] | Bolivian torch |
 | Peat-free, loam-based potting compost | RHS recommendation for dragon tree and coffee[^rhs-draco][^rhs-coffee] | Dragon tree, coffee |
 | Vermiculite and peat | For sowing coffee seed[^uh] | Coffee |
 
@@ -40,7 +41,7 @@ This list covers everything the plant pages call for, with the reason for each i
 | Fertilizer with calcium, magnesium and micronutrients | Needed if you water with RO-DI, distilled or rainwater[^umass-wq][^tamu-ro] | Any plant on purified water |
 | Low-nitrogen, high-potassium fertilizer | Use at quarter to half strength for adenium[^uaz] | Adenium |
 | High-potassium fertilizer | For Gymnocalycium in summer[^llifle] | Gymnocalycium |
-| Balanced liquid fertilizer | For coffee, dragon tree and Dioscorea[^rhs-coffee][^rhs-draco][^rhs-dio] | Coffee, dragon tree, Dioscorea |
+| Balanced liquid fertilizer | For coffee, dragon tree and Dioscorea,[^rhs-coffee][^rhs-draco][^rhs-dio] and monthly for Bolivian torch in the growing season[^cactusart] | Coffee, dragon tree, Dioscorea, Bolivian torch |
 | Rainwater, distilled or RO-DI water | Lubbock tap water is hard and high in alkalinity,[^lubbockwater] and fluoride in tap water browns dracaena tips.[^rhsdrac] See [water](#water-tap-rainwater-and-ro-di) below before switching. | Dragon tree, Gymnocalycium, coffee |
 | Humidifier | Coffee needs moderate to high humidity[^rhs-coffee] | Coffee |
 
@@ -82,7 +83,7 @@ Reverse osmosis (RO) removes 95 to 99 percent of the dissolved salts in water, a
 | Gymnocalycium | Prefers a low-pH mix and stops growing in limestone-rich soil,[^llifle] so purified water or a blend suits it. Feed calcium and magnesium. |
 | Dragon tree | Fluoride browns dracaena leaf tips,[^rhsdrac] and RO and DI remove fluoride.[^umass-wq] |
 | Coffee | Grows in acid to neutral soil;[^ncsu-coffee] a blend keeps alkalinity down. |
-| Adenium, baobab, Dioscorea, Stephania | The sources don't call for purified water. Dioscorea grows in acid, neutral or alkaline soil.[^rhs-dio] If you use RO-DI water anyway, follow the steps above. |
+| Adenium, baobab, Dioscorea, Stephania, Bolivian torch | The sources don't call for purified water. Dioscorea grows in acid, neutral or alkaline soil.[^rhs-dio] If you use RO-DI water anyway, follow the steps above. |
 
 ## Care and safety
 
@@ -101,6 +102,7 @@ Each numbered note links to the source for that statement.
 
 ///SOURCES///
 
+[^cactusart]: Cactus-art. [Trichocereus bridgesii](https://www.cactus-art.biz/schede/TRICHOCEREUS/Trichocereus_bridgesii/Trichocereus_bridgesii/Trichocereus_bridgesii.htm). A specialist cactus nursery's encyclopedia, not an academic source.
 [^uh]: Kawabata, A., Miyahira, M. and Nakamoto, S. (2022). [Germinating Coffea liberica Rootstock Seedlings (FN-65)](https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/FN-65.pdf). University of Hawaii CTAHR.
 [^rhs-draco]: Royal Horticultural Society. [Dracaena draco](https://www.rhs.org.uk/plants/6092/dracaena-draco/details).
 [^botstud]: *Botanical Studies* (2020). [study comparing hot-water and acid pre-treatments of baobab seed](https://as-botanicalstudies.springeropen.com/articles/10.1186/s40529-020-00296-0).

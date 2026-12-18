@@ -1,6 +1,6 @@
 # plantkillersclubnursery.com
 
-Source for the Plant Killers Club Nursery website: a small nursery home page with **Stephanie's Christmas Seed Adventure** under it. The adventure is a cited growing guide for seven species started from seed in Lubbock, Texas.
+Source for the Plant Killers Club Nursery website: a small nursery home page with **Stephanie's Christmas Seed Adventure** under it. The adventure is a cited growing guide for eight species started from seed in Lubbock, Texas.
 
 - Live site: https://www.plantkillersclubnursery.com/
 - Hosting: a static website bucket on Linode Object Storage (`www.plantkillersclubnursery.com`, region `us-ord-1`)

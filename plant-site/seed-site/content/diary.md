@@ -20,6 +20,7 @@ Fill this in once, when the seeds arrive. The lot or field number is whatever th
 | Dragon tree | | | | | | |
 | Gymnocalycium LB 2178 | | | | | | |
 | Stephania | | | | | | |
+| Bolivian torch | | | | | | |
 
 ## Sowing log
 
@@ -67,6 +68,7 @@ Record a check-in every 2 weeks for each pot.
 | Dragon tree | | | | | | |
 | Gymnocalycium | | | | | | |
 | Stephania | | | | | | |
+| Bolivian torch | | | | | | |
 
 ## Notes
 

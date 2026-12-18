@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Draw static/images/sowing-calendar.svg: a Lubbock year for all seven plants.
+"""Draw static/images/sowing-calendar.svg: a Lubbock year for all eight plants.
 
 Every band comes from a statement cited on the plant's own page. Where a
 source gives a temperature rather than a month, the date is where Lubbock's
@@ -88,6 +88,11 @@ PLANTS = [
     ("Stephania", "Indoors all year; established plants rest when leaves drop", [
         ("sow-any", *ALL_YEAR, "Any time with heat, above 64°F"),
     ]),
+    ("Bolivian torch", "Cool, bright and dry in winter; no water or feed", [
+        ("sow-any", *ALL_YEAR, "Any time, warm and humid"),
+        ("out", LAST_FROST, FIRST_FROST, "Outdoors, frost-free"),
+        ("rest", *WINTER, "Cool, dry"),
+    ]),
 ]
 
 X0, X1 = 238, W - 24
@@ -132,7 +137,7 @@ def main():
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {height}" role="img" aria-labelledby="t d" '
         f"font-family='{FONT}'>",
-        '<title id="t">A year of sowing, outdoor time and rest for the seven plants in Lubbock</title>',
+        '<title id="t">A year of sowing, outdoor time and rest for the eight plants in Lubbock</title>',
         '<desc id="d">Month-by-month bands for each plant showing when to sow, when it can be outdoors, and when it '
         'rests. The same dates, with sources, are in the table under the chart.</desc>',
         '<defs><pattern id="anytime" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'

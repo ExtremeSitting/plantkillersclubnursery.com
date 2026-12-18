@@ -1,8 +1,8 @@
 # Growth chart briefs
 
-These are art briefs for redrawing the seven growth charts on the seed-adventure site as artistic, hyper-realistic representations of each plant's growth stages. Each brief describes one chart: its layout, every stage, every measurement and label, how to draw the plant, and what to leave out. All figures come from the sources the site already cites; the source for each figure is named so the chart's credit line stays accurate.
+These are art briefs for redrawing the growth charts on the seed-adventure site as artistic, hyper-realistic representations of each plant's growth stages. Each brief describes one chart: its layout, every stage, every measurement and label, how to draw the plant, and what to leave out. All figures come from the sources the site already cites; the source for each figure is named so the chart's credit line stays accurate.
 
-## Rules for all seven charts
+## Rules for all charts
 
 - **The idea.** Each chart is an artistic representation of the plant's growth stages: one continuous, realistic scene in which the plant grows from seed to adult, left to right, like a time-lapse frozen into a single picture. It should read first as a beautiful image and second as a measured chart.
 - **Canvas.** Landscape, in the 1000 × 720 proportions of the existing charts (25:18), so the new art drops into the same place on each page. The growth scene fills the top 60–65% of the canvas. A strip of close-up vignettes of notable features (leaf, flower, fruit, seed and so on) runs along the bottom.
@@ -12,7 +12,7 @@ These are art briefs for redrawing the seven growth charts on the seed-adventure
   - footer text is a small **note** under the stage;
   - the "notable features" panels are the **vignettes** in the bottom strip. Give these soft-edged, rounded or irregular shapes rather than rectangles.
 - **Style: hyper-realistic.** Render every plant, pot, soil surface and habitat as a hyper-realistic illustration: true-to-life color, texture and lighting, at a level of detail that holds up when zoomed to 200%. Show surface detail such as bark, corky plates, waxy leaf sheen, leaf veins, fine hairs, spines and soil grains. Proportions must be botanically correct: leaf shape, leaf arrangement, branching and flower structure should match the species, not a generic plant.
-- **Lighting.** Light each species the way its natural habitat lights it (see the "Lighting" paragraph in each brief), with physically plausible shadows. Keep the light's direction, color and quality the same across the whole scene, including the pot stages, so the chart reads as one picture. The seven charts will deliberately look different from one another.
+- **Lighting.** Light each species the way its natural habitat lights it (see the "Lighting" paragraph in each brief), with physically plausible shadows. Keep the light's direction, color and quality the same across the whole scene, including the pot stages, so the chart reads as one picture. The charts will deliberately look different from one another.
 - **Measurements: keep every one, quietly.** Every number, unit and range in the briefs must appear exactly as given. Don't round ranges, add measurements, or show sizes the sources don't give.
   - **Style:** set measurements as fine annotations that sit lightly on the art, the way a botanist pencils notes on a plate: hairline dimension lines (about 1–1.5 px at 1000 px display width, so they survive downscaling) with small, open arrowheads or end ticks.
   - **Text:** small, light text in a warm clay color, on a soft, translucent backing where the art behind is busy.
@@ -46,9 +46,9 @@ These are art briefs for redrawing the seven growth charts on the seed-adventure
 - **Brand.** The site's accent green, #2c6302, is used for timing labels. Measurements use a warm clay color.
 - **Fixed text.** Each chart carries the title given below and the subtitle "An artistic representation of the growth stages. Stages are drawn at different scales, each shown against a familiar object for size; the legend gives the objects' exact sizes. Sources are listed under the chart." Set the title and subtitle quietly in a top corner, not in a banner. The source list itself stays on the web page, not in the image.
 - **Format: one finished raster image.** This style is painted or rendered artwork, not vector graphics, so each chart is delivered as a finished bitmap with all text, dimension lines and the legend rendered into the image.
-  - **Web image:** 2000 × 1440 px WebP (quality 85–90), sRGB, named after the existing chart: `dioscorea-growth.webp`, `adenium-growth.webp`, `baobab-growth.webp`, `dragon-tree-growth.webp`, `gymnocalycium-growth.webp`, `coffee-growth.webp`, `stephania-growth.webp`. This is 2× the 1000 px display width, so it stays sharp on high-density screens and when zoomed to 200%.
+  - **Web image:** 2000 × 1440 px WebP (quality 85–90), sRGB, named after the existing chart: `dioscorea-growth.webp`, `adenium-growth.webp`, `baobab-growth.webp`, `dragon-tree-growth.webp`, `gymnocalycium-growth.webp`, `coffee-growth.webp`, `stephania-growth.webp`, `bridgesii-growth.webp`. This is 2× the 1000 px display width, so it stays sharp on high-density screens and when zoomed to 200%.
   - **Master file:** at least 4000 × 2880 px, layered (PSD, TIFF with layers, or the native file of the painting app). Keep the text, dimension lines and legend on their own named layers, separate from the art, so a figure or typo can be corrected and re-exported without repainting.
-  - **Text:** use one clean sans-serif typeface across all seven charts, with the font named in the delivery so corrections match. Check that the smallest text is still crisp in the 2000 px export and readable at 1000 px display width.
+  - **Text:** use one clean sans-serif typeface across all the charts, with the font named in the delivery so corrections match. Check that the smallest text is still crisp in the 2000 px export and readable at 1000 px display width.
   - **No SVG.** Don't trace or vectorize the art, and don't deliver an SVG version. The web page's alt text carries every figure on the chart, so readers using screen readers and search engines don't depend on the text in the image.
 ---
 
@@ -535,3 +535,69 @@ The arc of this chart is patience: a seed that may take five months to sprout, a
 - The leaf reads "about 6 cm (2.4 in) across".
 - No flowers are drawn, and no seedling is shown dormant.
 - The credit line says the figures come from UK Houseplants, a specialist houseplant site.
+
+---
+
+## 8. Bolivian torch (*Trichocereus bridgesii*)
+
+**Title:** "Bolivian torch (Trichocereus bridgesii): growth and sizes"
+
+**Sources:** Llifle (*Echinopsis lageniformis*) for the adult height, stem width, ribs, spines, areole spacing and flower length; Cactus-art, a specialist nursery, for the growth rate and the flower's colour, scent and night opening.
+
+**The plant.** A tall, columnar cactus from the Andean valleys of Bolivia, where it grows on cliffs beside rivers in the La Paz valley (Llifle). An adult is a shrub or small tree of several upright columns branching from the base. The stems are pale green to bluish, with a slightly waxy, frosted bloom. Each column has 4–8 broad, rounded ribs (usually 5–7), with spine clusters evenly spaced down the rib crests. The spines are few, 2 to 4 per cluster, very unequal in length, honey-coloured to brown, and the longest are long and drooping. The flowers are large, white, funnel-shaped and open at night, from a long, scaly tube covered with black curled hairs (Cactus-art).
+
+**Palette.** Pale sage-green to blue-green columns with a frosted bloom. Honey to amber-brown spines. Pure white flower with a pale green throat. Dry, rocky, sun-bleached ground with grey-brown stone; a pale, clear sky in the habitat stage.
+
+**Realism.** Render the stem skin as smooth and slightly powdery, with the bloom thinner on the rib crests where it catches the light. Spines should look hard and slightly translucent, each casting a thin shadow. The flower's petals should be satiny and slightly translucent, with fine black hairs and small scales on the tube.
+
+**Lighting.** Strong, clear, high-altitude sun, as in the La Paz valley at about 2,000–3,000 m (Llifle): crisp, hard-edged shadows and a slightly cool sky light. The flower vignette is the one exception: it opens at night (Cactus-art), so light it softly, as if by moonlight or a torch.
+
+**Size references.**
+- Seedlings and young plant: no reference object, because the sources give no sizes for them.
+- Adult plant: an adult person standing beside the columns.
+- Stem vignette: a soda can.
+- Spine and flower vignettes: an unsharpened pencil.
+
+**Legend:** Person; soda can; pencil.
+
+### Top band: "Growth from seed", three panels
+
+**Panel 1, "Seedlings."** A small pot under a clear cover, with condensation on the inside, and a scatter of tiny, round, green seedlings on a top-dressing of coarse sand. The largest show their first tiny spines. Timing label in the accent green: "Sow on the surface; keep humid". No dimension lines or size reference. Footer text, two lines, kept exactly: "The sources give no germination time / or seedling sizes."
+
+**Panel 2, "Young plant."** A single young column in a pot, a few times taller than it is wide, with the ribs clearly formed. Timing label in the accent green: "Grows about 30 cm (1 ft) a year once established". No dimension lines or size reference.
+
+**Panel 3, "Adult plant."** Several upright columns branching from the base, set in the rocky habitat, with an adult person standing beside them.
+- Vertical dimension line beside the tallest column, labeled "2–5 m / (6½–16 ft) tall".
+- Note beside a column: "4–8 ribs". Draw 5 to 7 ribs visible on each column.
+
+Draw the tallest column about 3.5 m against the 1.7 m person, so it sits inside the labelled range.
+
+### Bottom band: "Notable features"
+
+**Stem.** A short section of one column, seen at a slight angle so its ribs and rounded cross-section both show, with a soda can standing beside it. Horizontal dimension line across it: "10–15 cm (4–6 in) across, / sometimes 20 cm (8 in)".
+
+**Spines.** A close-up of two spine clusters on one rib crest, one above the other, with a pencil laid alongside. Each cluster has 2 to 4 spines of very unequal length. Label the longest: "up to 6–7 cm (2⅓–2¾ in), / sometimes 10 cm (4 in)". Dimension line between the two clusters: "2–3 cm (¾–1¼ in) apart".
+
+**Flower.** One open flower seen from the side, with a pencil laid beside it. Vertical dimension line along its full length: "about 18 cm (7 in) long". Note: "white, fragrant, / opens at night".
+
+### Composition
+
+Panel 3 is the hero: the columns should rise well above the person's head, with the sky behind them, so the plant's height reads immediately. Keep panels 1 and 2 small and quiet in contrast, so the jump in scale from seedling to adult is part of the story.
+
+### Don't
+
+- Don't draw a globe-shaped cactus. *Echinopsis bridgesii* is a different, small, globe-shaped species that's often confused with this one (Llifle).
+- Don't draw monstrose, cristate or variegated forms.
+- Don't draw dense white wool or many fine spines; the spines are few and strong.
+- Don't show any cut, dried or prepared cactus, or any reference to its alkaloids.
+
+### Check before delivery
+
+- The seedlings panel reads "Sow on the surface; keep humid", has no dimension lines, and its two-line footer is word-for-word.
+- The young plant reads "Grows about 30 cm (1 ft) a year once established" and has no dimension lines.
+- The adult height reads "2–5 m (6½–16 ft) tall", and the tallest column is inside that range against the 1.7 m person.
+- Every column shows between 4 and 8 ribs.
+- The stem reads "10–15 cm (4–6 in) across, sometimes 20 cm (8 in)".
+- Each spine cluster has 2 to 4 spines; the labels read "up to 6–7 cm (2⅓–2¾ in), sometimes 10 cm (4 in)" and "2–3 cm (¾–1¼ in) apart".
+- The flower is white and reads "about 18 cm (7 in) long".
+- The web image is named `bridgesii-growth.webp`.

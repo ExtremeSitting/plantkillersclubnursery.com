@@ -13,6 +13,7 @@ Check the expected time on the plant's page first. Some are fast and some are ve
 - **Coffee:** shoots in 30–50 days.[^fao]
 - **Baobab:** 30–50 days, even after scarifying.[^waf]
 - **Stephania:** up to five months, according to UK Houseplants.[^ukh]
+- **Bolivian torch:** the sources cited here don't give a time; the seed is described as easy to germinate in high humidity.[^cactusart]
 - **Dioscorea and dragon tree:** the sources cited here don't give a germination time. Check each plant's page for its sowing temperature,[^rhs-dio][^rhs-draco] and for dragon tree, sow the seeds about 3/4 in (2 cm) deep, in the dark.[^reforesta]
 
 Temperature matters too. The plants need different temperatures, and dragon tree wants about 64–70°F, cooler than most of the others.[^rhs-draco]
@@ -40,11 +41,11 @@ Probably not. Adenium normally drops its leaves in winter dormancy,[^uaz] baobab
 - **Gymnocalycium:** every other year.[^llifle]
 - **Stephania:** about every three years, in early summer.[^ukh]
 - **Dioscorea:** SANBI's seedlings are strong enough for their own 9 cm (3½ in) pot about a year after sowing.[^sanbi]
-- **Baobab and dragon tree:** the sources cited here don't give a repotting schedule. Their pages give the mix each one needs.[^rhs-baobab][^rhs-draco]
+- **Baobab, dragon tree and Bolivian torch:** the sources cited here don't give a repotting schedule. Their pages give the mix each one needs.[^rhs-baobab][^rhs-draco]
 
 ## Are these plants safe around my pets?
 
-Several aren't. Adenium[^aspca-ad] and dragon tree[^aspca-drac] are listed as toxic to dogs and cats. Caffeine in coffee is dangerous to pets.[^vca] Dioscorea is toxic to dogs,[^rhs-dio] and Stephania is classified as poisonous.[^ukh] If a pet eats any of them, call the ASPCA Animal Poison Control Center at (888) 426-4435. A consultation fee may apply.[^apcc]
+Several aren't. Adenium[^aspca-ad] and dragon tree[^aspca-drac] are listed as toxic to dogs and cats. Caffeine in coffee is dangerous to pets.[^vca] Dioscorea is toxic to dogs,[^rhs-dio] and Stephania is classified as poisonous.[^ukh] Bolivian torch contains mescaline,[^llifle-bt] so keep pets and children away from it. If a pet eats any of them, call the ASPCA Animal Poison Control Center at (888) 426-4435. A consultation fee may apply.[^apcc]
 
 ## Can I save my own seed?
 
@@ -67,6 +68,8 @@ Each numbered note links to the source for that statement.
 [^uaz]: Chamberland, M. (2021). [Growing Adeniums in Southern Arizona (AZ1953)](https://extension.arizona.edu/sites/default/files/2024-08/az1953-2021.pdf). University of Arizona Cooperative Extension.
 [^llifle]: [LLIFLE: Gymnocalycium friedrichii](https://www.llifle.net/Encyclopedia/CACTI/Family/Cactaceae/11932/Gymnocalycium_friedrichii).
 [^fao]: Food and Agriculture Organization of the United Nations. [Arabica coffee manual for Lao PDR: seed and nursery](https://www.fao.org/4/ae939e/ae939e04.htm).
+[^cactusart]: Cactus-art. [Trichocereus bridgesii](https://www.cactus-art.biz/schede/TRICHOCEREUS/Trichocereus_bridgesii/Trichocereus_bridgesii/Trichocereus_bridgesii.htm). A specialist cactus nursery's encyclopedia, not an academic source.
+[^llifle-bt]: [LLIFLE: Echinopsis lageniformis (Cereus bridgesii var. lageniformis)](https://llifle.eu/Encyclopedia/CACTI/Family/Cactaceae/8213/Cereus_bridgesii_var._lageniformis).
 [^waf]: World Agroforestry (ICRAF). [Suitable Tree database: Adansonia digitata](https://apps.worldagroforestry.org/suitable-tree/node/28292).
 [^ukh]: UK Houseplants. [Stephania pierrei care guide](https://www.ukhouseplants.com/plants/stephania-erecta). A specialist houseplant site.
 [^rhs-draco]: Royal Horticultural Society. [Dracaena draco](https://www.rhs.org.uk/plants/6092/dracaena-draco/details).

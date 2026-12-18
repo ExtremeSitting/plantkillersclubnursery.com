@@ -86,6 +86,7 @@ NAV = [
     ("coffee", "Arabica coffee"),
     ("baobab", "African baobab"),
     ("dragon-tree", "Canary Island dragon tree"),
+    ("bridgesii", "Bolivian torch"),
 ]
 
 # Site-wide reference pages, shown as a second row in the header.
