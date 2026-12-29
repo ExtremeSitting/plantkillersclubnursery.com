@@ -18,7 +18,7 @@ Arabica coffee comes from the upland forests of Ethiopia.[^wcr] In a temperate c
 | Seed | Sow parchment seed (with the papery hull on) within about 3 months of harvest, unless it has been stored cool and humid[^fao] |
 | Germination | Root shows in 3–4 weeks; shoots in 30–50 days[^fao] |
 | Light | Bright light;[^ncsu] RHS lists partial shade[^rhs] |
-| Humidity | Moderate to high; protect from drafts[^rhs] |
+| Humidity | Moderate to high indoors, away from drafts;[^rhs] for comparison, coffee plantations need 70–85% relative humidity[^nrcs] |
 | Cold | Leaves may drop below 55°F[^ncsu] |
 | Flowers | White, fragrant, 3–4 years after planting[^ncsu] |
 | Toxicity | Caffeine is toxic to dogs and cats[^vca] |
@@ -46,7 +46,7 @@ Sizes and timings: seedling stages, seed-leaf size and nursery-bed transplant he
 ## Germination step by step
 
 1. **Check the seed.** Planting seed is actually parchment: the seed with its parchment hull still on.[^fao]
-2. **Store or sow.** Seed loses viability within about three months unless stored cool and moist, such as at the bottom of a refrigerator.[^fao]
+2. **Store or sow.** Fresh seed loses viability within about three months unless stored cool and moist, such as at the bottom of a refrigerator.[^fao] Genebanks first dry the seed to 9–10% moisture (in equilibrium with 50% relative humidity), then keep it at about 50°F (10°C) for up to 5 years; colder storage shortens the life of dried seed.[^ipgri] That's a genebank method, not something to copy with fresh seed at home.
 3. **Mix.** Use a sterile, soilless mix of perlite with peat or vermiculite.[^uh]
 4. **Sow.** Lay each seed flat side down, about 1/2 in (12 mm) deep and 1 in (25 mm) apart.[^fao] Use a container deep enough that the taproot doesn't bend.[^uh]
 5. **Warmth.** Bottom heat speeds germination.[^uh]
@@ -58,7 +58,7 @@ Sizes and timings: seedling stages, seed-leaf size and nursery-bed transplant he
 
 - **Temperature:** Ideal days are 70–80°F and nights 60–65°F. Leaves may drop below 55°F.[^ncsu] RHS says to keep it above 59°F.[^rhs]
 - **Light:** Bright light.[^ncsu] Outdoors, NC State lists partial shade, meaning 2–6 hours of direct sun a day.[^ncsu]
-- **Humidity:** Moderate to high, away from drafts.[^rhs] Lubbock's air is dry, with only about 18 in of rain a year,[^nws] so run a humidifier near the plant indoors.
+- **Humidity:** Moderate to high indoors, away from drafts.[^rhs] For comparison, USDA says coffee plantations need 70–85% relative humidity.[^nrcs] Lubbock's air is dry, with only about 18 in of rain a year,[^nws] so run a humidifier near the plant indoors.
 - **Water:** Water freely during the growing season and moderately in winter.[^rhs] Keep the soil consistently moist but not soggy.[^ncsu]
 - **Water quality:** Lubbock's tap water has high alkalinity, averaging 197 ppm in the city's 2025 report.[^lubbockwater] High-alkalinity water acts like a constant, dilute dose of limestone, so the potting mix's pH tends to rise over time.[^umass-wq] Coffee grows in acid to neutral soil,[^ncsu] so rainwater or distilled water is a good choice when you have it. If you switch to RO-DI or distilled water, feed calcium and magnesium; see [Supplies: water](supplies.html#water-tap-rainwater-and-ro-di).
 
@@ -140,6 +140,8 @@ Each numbered note links to the source for that statement.
 [^ncsu]: North Carolina State Extension. [Plant Toolbox: Coffea arabica](https://plants.ces.ncsu.edu/plants/coffea-arabica/).
 [^rhs]: Royal Horticultural Society. [Coffea arabica](https://www.rhs.org.uk/plants/4159/coffea-arabica/details).
 [^fao]: Food and Agriculture Organization of the United Nations. [Arabica coffee manual for Lao PDR: seed and nursery](https://www.fao.org/4/ae939e/ae939e04.htm).
+[^ipgri]: Hong, T.D., Linington, S. and Ellis, R.H. (1996). [Seed Storage Behaviour: a Compendium](https://cgspace.cgiar.org/server/api/core/bitstreams/7e86d173-da38-406e-bd8f-7c971ce9d4b9/content). Handbooks for Genebanks No. 4. International Plant Genetic Resources Institute, Rome. Page 22: arabica coffee seed dried to 9–10% moisture content (in equilibrium with 50% relative humidity) kept for up to 5 years at 10°C without losing viability; dried seed loses viability faster below about 10°C.
+[^nrcs]: USDA Natural Resources Conservation Service, Caribbean Area (2012). [Managing Shade Coffee](https://www.fs.usda.gov/nac/assets/documents/morepublications/ShadeCoffeeFactsheet.pdf). Fact sheet on coffee plantations in Puerto Rico: coffee shrubs need "a relative humidity of 70 to 85%."
 [^uh]: Kawabata, A., Miyahira, M. and Nakamoto, S. (2022). [Germinating Coffea liberica Rootstock Seedlings (FN-65)](https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/FN-65.pdf). University of Hawaii CTAHR. Written for a related species; used here only for general seed-starting practice.
 [^usda]: USDA-ARS National Plant Germplasm System (2020). [Coffee Crop Vulnerability Statement](https://www.ars-grin.gov/npgs/cgc_reports/2020%20-%20Coffee%20Vulnerability%20Statement.pdf), on arabica's self-fertilization.
 [^nca]: National Coffee Association USA. [History of coffee](https://www.aboutcoffee.org/origins/history-of-coffee/).

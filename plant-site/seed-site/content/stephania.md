@@ -69,6 +69,7 @@ Indoors, all year:
 
 - **Temperature:** Keep it between 61 and 79°F, and never let it drop below 59°F.[^ukh] Pull pots back from cold windows on winter nights.
 - **Light:** A bright spot with little or no direct sun.[^ukh]
+- **Humidity:** UK Houseplants says 60% relative humidity or higher is acceptable.[^ukh]
 
 Once the plant is established:
 
