@@ -2,7 +2,7 @@
 title: Paraguayan chin cactus
 description: How to grow the Paraguayan chin cactus Gymnocalycium friedrichii LB 2178 from seed in Lubbock, Texas, with cited sources.
 ---
-# Gymnocalycium friedrichii LB 2178 (Agua Dulce)
+# Gymnocalycium friedrichii LB 2178 (Paraguayan chin cactus)
 
 This small chin cactus comes from Paraguay's Chaco.[^llifle] You have 20 seeds, in two packets of 10. Llifle describes it as relatively fast-growing and quick to flower, and its seed germinates in 7–14 days at 70–81°F (21–27°C).[^llifle] It prefers filtered sun or afternoon shade to full sun.[^llifle]
 
@@ -13,7 +13,7 @@ This small chin cactus comes from Paraguay's Chaco.[^llifle] You have 20 seeds, 
 | Item | Detail |
 | --- | --- |
 | Family | Cactaceae[^llifle] |
-| Name status | "friedrichii" is an invalid name for the pink-flowered form of *G. stenopleurum*[^llifle] |
+| Name status | "friedrichii" is an invalid name for the pink-flowered form of *G. stenopleurum*;[^llifle] GBIF lists *G. friedrichii* as a synonym of *Gymnocalycium stenopleurum* F.Ritter[^gbif] |
 | Native range | South to northwestern Paraguay (Chaco, Boquerón department), among shrubs in high savanna[^llifle] |
 | Germination | 7–14 days at 70–81°F (21–27°C) under a cover[^llifle] |
 | Light | Filtered sunlight or afternoon shade;[^llifle] bright, indirect light indoors[^ncsu] |
@@ -21,9 +21,11 @@ This small chin cactus comes from Paraguay's Chaco.[^llifle] You have 20 seeds, 
 | Cold | Not frost tolerant; bring indoors before temperatures drop below 50°F[^ncsu] |
 | Offsets | Seldom produced; grown from seed[^llifle] |
 
+The NC State notes on this page come from its entry for the closely related *G. mihanovichii*. No university source covers this plant by name.[^ncsu]
+
 ## History and names
 
-Werdermann introduced the name *Gymnocalycium mihanovichii* var. *friedrichii* in 1936. Pazout suggested *G. friedrichii* in 1964, but that name was never officially accepted.[^llifle] Llifle groups three closely related plants, 'mihanovichii', 'friedrichii' and 'stenopleurum', and notes that many intermediate forms exist.[^llifle]
+Werdermann introduced the name *Gymnocalycium mihanovichii* var. *friedrichii* in 1936. Pazout suggested *G. friedrichii* in 1964, but that name was never officially accepted.[^llifle] Llifle groups three closely related plants, 'mihanovichii', 'friedrichii' and 'stenopleurum', and notes that many intermediate forms exist.[^llifle] GBIF treats *G. friedrichii* as a synonym of *G. stenopleurum* F.Ritter.[^gbif] This guide keeps the packet's name, *G. friedrichii*, and the common name Paraguayan chin cactus.
 
 The red, orange and yellow "moon cacti" sold grafted onto other cacti are color mutants in this group. They have no chlorophyll, so they can survive only when grafted onto a green cactus.[^llifle] Your seeds are the normal green form.
 
@@ -59,7 +61,7 @@ The plant tends to bronze in strong light, which encourages flowering.[^llifle]
 - **Light:** It tolerates very bright light but prefers filtered sun or afternoon shade. Indoors it needs bright light with some direct sun.[^llifle] Strong midday summer sun can scorch it.[^llifle]
 - **Summer water:** Water moderately to heavily in summer, but don't overwater, because it's prone to rot.[^llifle] Let the mix dry out completely between waterings.[^ncsu]
 - **Winter:** Keep it dry.[^llifle] Water even less during its winter rest.[^ncsu]
-- **Cold:** It's not frost tolerant. Bring it indoors before temperatures drop below 50°F.[^ncsu] Lubbock's average first fall frost is around November 5.[^frost]
+- **Cold:** NC State, writing about the closely related *G. mihanovichii*, says it's not frost tolerant and should come indoors before temperatures drop below 50°F.[^ncsu] That's well before Lubbock's first fall frost date of around November 5.[^frost]
 - **Water quality:** It prefers a low-pH mix and stops growing in limestone-rich soil.[^llifle] Lubbock's tap water has high alkalinity, averaging 197 ppm in the city's 2025 report.[^lubbockwater] High-alkalinity water acts like a constant, dilute dose of limestone, so the potting mix's pH tends to rise over time.[^umass-wq] Rainwater or distilled water is the safer choice. If you switch to RO-DI or distilled water, feed calcium and magnesium; see [Supplies: water](supplies.html#water-tap-rainwater-and-ro-di).
 
 ## Seasonal care summary
@@ -94,7 +96,7 @@ Use a high-potassium fertilizer in summer.[^llifle] University of Minnesota Exte
 
 - **Seed** is the main method, because this plant seldom produces offsets.[^llifle]
 - **Grafting** is another way to propagate the group.[^ncsu]
-- **Keep the label meaningful.** If you collect seed, cross only with other plants labelled LB 2178, and record where your parent plants came from.
+- **Keep the label meaningful.** This is the guide's own suggestion, not a sourced rule: a field number names one wild collection, so if you collect seed, cross only with other plants labelled LB 2178, and record where your parent plants came from.
 
 ## Warnings and problems
 
@@ -125,12 +127,13 @@ Each numbered note links to the source for that statement.
 ///SOURCES///
 
 [^llifle]: [LLIFLE Encyclopedia of Living Forms: Gymnocalycium friedrichii](https://www.llifle.net/Encyclopedia/CACTI/Family/Cactaceae/11932/Gymnocalycium_friedrichii).
-[^ncsu]: North Carolina State Extension. [Plant Toolbox: Gymnocalycium mihanovichii](https://plants.ces.ncsu.edu/plants/gymnocalycium-mihanovichii/common-name/moon-cactus/).
+[^ncsu]: North Carolina State Extension. [Plant Toolbox: Gymnocalycium mihanovichii](https://plants.ces.ncsu.edu/plants/gymnocalycium-mihanovichii/common-name/moon-cactus/). Describes *G. mihanovichii*, a close relative; it lists var. *friedrichii* as a green variety that can grow on its own roots.
+[^gbif]: GBIF Backbone Taxonomy. [Gymnocalycium friedrichii (Werderm.) Pazout](https://www.gbif.org/species/7283106), listed as a synonym of *Gymnocalycium stenopleurum* F.Ritter.
 [^kew]: Royal Botanic Gardens, Kew. [Plants of the World Online: Gymnocalycium mihanovichii](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:115434-2).
 [^umn]: University of Minnesota Extension. [Cacti and succulents](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/cacti-and-succulents).
 [^umndamp]: University of Minnesota Extension. [Damping off](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/how-to-prevent-seedling-damping-off).
 [^uaz]: Kelly, J. (2009). [How to Propagate Agaves and Cacti from Cuttings and Seed (AZ1483)](https://www.extension.arizona.edu/publication/how-propagate-agaves-and-cacti-cuttings-and-seed). University of Arizona Cooperative Extension.
 [^isu]: Iowa State University Extension. [How do I set up supplemental lights for my seedlings?](https://yardandgarden.extension.iastate.edu/faq/how-do-i-set-supplemental-lights-my-seedlings)
-[^frost]: The Old Farmer's Almanac, using NOAA 1991–2020 climate normals. [Lubbock frost dates](https://www.almanac.com/gardening/frostdates/TX/Lubbock).
-[^lubbockwater]: City of Lubbock. [Annual Water Quality Report](https://www.mylubbock.us/waterqualityreport), 2024 and 2025 editions. 2025 averages (ranges): hardness 169 ppm (81–244; 192 ppm in 2024), total alkalinity 197 ppm (183–206), sodium 158 ppm (36–260), chloride 179 ppm (19–315), calcium 30 ppm (18–42), magnesium 23 ppm (9–24), conductance 1,145 µmho/cm (557–1,692), and fluoride, which is added, 0.74 ppm (0.64–0.85).
+[^frost]: The Old Farmer's Almanac, using NOAA 1991–2020 climate normals. [Lubbock frost dates](https://www.almanac.com/gardening/frostdates/TX/Lubbock): last spring frost Apr 2, first fall frost Nov 5. The dates use a 30% probability threshold, so there's about a 3-in-10 chance of frost after the spring date or before the fall date.
+[^lubbockwater]: City of Lubbock. [Annual Water Quality Report](https://www.mylubbock.us/waterqualityreport), 2024 and 2025 editions. 2025 averages (ranges): hardness 169 ppm (81–244; 192 ppm in 2024), total alkalinity 197 ppm (183–206), sodium 158 ppm (36–260), chloride 179 ppm (19–315), calcium 30 ppm (18–42), magnesium 23 ppm (9–24), conductance 1,145 µmho/cm (557–1,692), and fluoride, which is added, 0.74 ppm (0.64–0.85). The 2025 report names free chlorine as the primary disinfectant and monochloramine as the secondary disinfectant.
 [^umass-wq]: UMass Extension Greenhouse Crops and Floriculture Program. [Water quality for crop production](https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/greenhouse-best-management-practices-bmp-manual/water-quality-for-crop-production). Greenhouse Best Management Practices manual.

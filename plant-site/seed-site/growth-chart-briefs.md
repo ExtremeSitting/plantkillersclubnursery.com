@@ -361,7 +361,7 @@ The figures allow the plant to be taller than wide, so draw it as a slightly elo
 ### Optional extras
 
 - A label tag in the adult pot reading "LB 2178". The tag must say only what the packet says, with no claim that the seed is wild-collected.
-- A small note: "Not frost tolerant; bring indoors below 50°F" (NC State).
+- A small note: "Not frost tolerant; bring indoors below 50°F" (NC State, writing about the closely related *G. mihanovichii*).
 
 ### Composition
 

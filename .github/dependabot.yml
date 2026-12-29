@@ -1,5 +1,7 @@
-# Opens a pull request when a GitHub Action used in .github/workflows has a
-# new version, so runtime deprecations like Node 20 -> 24 get picked up.
+# Opens a pull request when a dependency has a new version: the GitHub
+# Actions used in .github/workflows (so runtime deprecations like
+# Node 20 -> 24 get picked up) and the pinned Python packages in
+# plant-site/seed-site/requirements.txt.
 version: 2
 updates:
   - package-ecosystem: github-actions
@@ -8,4 +10,11 @@ updates:
       interval: monthly
     groups:
       actions:
+        patterns: ["*"]
+  - package-ecosystem: pip
+    directory: /plant-site/seed-site
+    schedule:
+      interval: monthly
+    groups:
+      python:
         patterns: ["*"]

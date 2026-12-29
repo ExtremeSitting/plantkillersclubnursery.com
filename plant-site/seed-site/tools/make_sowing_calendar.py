@@ -9,9 +9,13 @@ NWS 1991-2020 daily normal low crosses that temperature:
     normal low >= 60°F   May 24 - Sep 16
 
 "Spring" and "winter" are NOAA's meteorological seasons (spring = Mar-May,
-winter = Dec-Feb). Frost dates are the Old Farmer's Almanac averages from
-NOAA 1991-2020 normals (last Apr 2, first Nov 5). The table under the chart
-on content/index.md cites each band.
+winter = Dec-Feb). Frost dates are the Old Farmer's Almanac dates from
+NOAA 1991-2020 normals (last Apr 2, first Nov 5). They are not averages: the
+Almanac uses a 30% probability threshold, so there's about a 3-in-10 chance
+of frost after the spring date or before the fall date. Baobab (RHS H2,
+34-41°F) is charted outdoors only while normal lows are 50°F or higher, to
+leave a margin; Bolivian torch uses the frost dates. The table under the
+chart on content/index.md cites each band.
 
 Run from the seed-site folder:  python3 tools/make_sowing_calendar.py
 """
@@ -37,7 +41,7 @@ def esc(s):
 
 SOW = "#2f6f9f"
 SOW_SOFT = "#a9c8de"
-OUTDOOR = "#7fa65f"
+OUTDOOR = "#5a7a3e"  # 4.9:1 against the white band labels
 REST = "#cfc9b8"
 
 YEAR = 2021  # any non-leap year; only used to place dates on the axis
@@ -65,7 +69,7 @@ PLANTS = [
     ]),
     ("Baobab", "Deciduous: rests leafless indoors in winter", [
         ("sow-any", *ALL_YEAR, "Any time with heat, about 86°F"),
-        ("out", LAST_FROST, FIRST_FROST, "Outdoors, frost-free"),
+        ("out", *LOW50, "Outdoors, nights above 50°F"),
         ("rest", *WINTER, "Rest"),
     ]),
     ("Coffee", "Indoors all year (RHS H1A); no rest", [
@@ -90,7 +94,7 @@ PLANTS = [
     ]),
     ("Bolivian torch", "Cool, bright and dry in winter; no water or feed", [
         ("sow-any", *ALL_YEAR, "Any time, warm and humid"),
-        ("out", LAST_FROST, FIRST_FROST, "Outdoors, frost-free"),
+        ("out", LAST_FROST, FIRST_FROST, "Outdoors, between frost dates"),
         ("rest", *WINTER, "Cool, dry"),
     ]),
 ]
@@ -145,9 +149,10 @@ def main():
         '</pattern></defs>',
         f'<rect width="{W}" height="{height}" fill="{BG}"/>',
         text("Lubbock year at a glance", size=22, weight="700", at=(24, 34)),
-        text("When to sow, when each plant can live outdoors, and when it rests. Dates are 1991–2020 climate averages "
-             "from NWS normal lows,", size=12.5, color=MUTED, at=(24, 56)),
-        text("not a forecast: use the forecast low to decide when to move plants. Sources are under the chart.", size=12.5, color=MUTED, at=(24, 73)),
+        text("When to sow, when each plant can live outdoors, and when it rests. Dates come from 1991–2020 NWS normal lows "
+             "and frost dates", size=12.5, color=MUTED, at=(24, 56)),
+        text("with a 3-in-10 chance of frost beyond them. Not a forecast: use the forecast low to move plants. "
+             "Sources are under the chart.", size=12.5, color=MUTED, at=(24, 73)),
     ]
     # Month grid
     for i, m in enumerate(MONTHS):
@@ -157,7 +162,7 @@ def main():
             parts.append(f'<rect x="{a:.1f}" y="{TOP - 6}" width="{b - a:.1f}" height="{rows_h + 6}" fill="#f2efe6"/>')
         parts.append(text(m, size=12, color=MUTED, anchor="middle", at=((a + b) / 2, TOP - 12)))
     # Frost markers
-    for doy, label in ((LAST_FROST, "Last frost ~Apr 2"), (FIRST_FROST, "First frost ~Nov 5")):
+    for doy, label in ((LAST_FROST, "Last frost date ~Apr 2"), (FIRST_FROST, "First frost date ~Nov 5")):
         xx = x(doy)
         parts.append(f'<line x1="{xx:.1f}" y1="{TOP - 30}" x2="{xx:.1f}" y2="{TOP + rows_h}" stroke="{CLAY}" '
                      'stroke-width="1.5" stroke-dasharray="4 3"/>')
@@ -194,7 +199,7 @@ def main():
         lx += 36 + len(label) * 7 + 30
     parts.append(f'<line x1="{lx}" y1="{legend_y - 12}" x2="{lx}" y2="{legend_y + 3}" stroke="{CLAY}" '
                  'stroke-width="1.5" stroke-dasharray="4 3"/>')
-    parts.append(text("Average frost date", size=12.5, color=INK, at=(lx + 9, legend_y)))
+    parts.append(text("Frost date (3-in-10 chance beyond)", size=12.5, color=INK, at=(lx + 9, legend_y)))
     parts.append(text("Rows with no green band stay indoors all year. Spring = March–May; winter = December–February.", size=11.5, color=MUTED,
                       at=(24, legend_y + 26)))
     parts.append("</svg>\n")

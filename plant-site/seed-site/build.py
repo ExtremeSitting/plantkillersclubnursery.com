@@ -9,7 +9,7 @@ Each Markdown page is wrapped in an HTML template; static/ (CSS and images)
 is copied alongside, and everything is written to public/.
 
 Usage:  python3 build.py
-Needs:  Python 3.8+ and the "markdown" package (pip install markdown)
+Needs:  Python 3.11+ and the "markdown" package (pip install -r requirements.txt)
 """
 import html
 import re
@@ -143,11 +143,16 @@ TEMPLATE = """<!DOCTYPE html>
 """
 
 
-def split_front_matter(text):
+def split_front_matter(text, name):
     text = text.replace("\r\n", "\n")
     meta = {}
     if text.startswith("---\n"):
-        head, _, text = text[4:].partition("\n---\n")
+        head, sep, text = text[4:].partition("\n---\n")
+        if not sep:
+            raise ValueError(
+                f"{name}: front matter opens with '---' but is never closed "
+                "with a '---' line"
+            )
         for line in head.splitlines():
             key, _, value = line.partition(":")
             meta[key.strip()] = value.strip()
@@ -210,6 +215,25 @@ ERROR_TEMPLATE = """<!DOCTYPE html>
 """
 
 
+def _external_link(m):
+    """Open external links in a new tab, unless the tag says otherwise."""
+    tag = m.group(0)
+    if not re.search(r'\shref="https?://', tag):
+        return tag
+    extra = ""
+    if not re.search(r"\starget=", tag):
+        extra += ' target="_blank"'
+    if not re.search(r"\srel=", tag):
+        extra += ' rel="noopener"'
+    return tag[:-1] + extra + ">" if extra else tag
+
+
+def _numbered_footnote_ref(m):
+    """Give a footnote reference link an accessible name ("Footnote 3")."""
+    tag, num = m.group(1), m.group(2)
+    return f'{tag[:-1]} aria-label="Footnote {num}">{num}{m.group(3)}'
+
+
 def markdown_to_html(body_md):
     body = markdown.markdown(
         body_md,
@@ -220,18 +244,35 @@ def markdown_to_html(body_md):
             "footnotes": {"PLACE_MARKER": "///SOURCES///", "BACKLINK_TITLE": "Back to text"}
         },
     )
-    # Let wide tables scroll sideways on phones.
-    body = body.replace("<table>", '<div class="table-wrap"><table>').replace(
-        "</table>", "</table></div>"
+    # Let wide tables scroll sideways on phones. The wrapper is focusable and
+    # a named group (not a landmark, so many tables don't clutter landmark navigation), so keyboard and screen-reader users can reach it.
+    body = body.replace(
+        "<table>",
+        '<div class="table-wrap" tabindex="0" role="group" '
+        'aria-label="Table (scrolls sideways)"><table>',
+    ).replace("</table>", "</table></div>")
+    # Column headers get an explicit scope.
+    body = re.sub(
+        r"<thead>(.*?)</thead>",
+        lambda m: "<thead>" + m.group(1).replace("<th>", '<th scope="col">') + "</thead>",
+        body,
+        flags=re.DOTALL,
+    )
+    # Footnote links announce themselves to screen readers: the backlink says
+    # what it does, and each reference names the note it jumps to.
+    body = body.replace(
+        '<a class="footnote-backref"',
+        '<a class="footnote-backref" aria-label="Back to text"',
+    )
+    body = re.sub(
+        r'(<sup\b[^>]*><a\b[^>]*class="footnote-ref"[^>]*>)(\d+)(</a></sup>)',
+        _numbered_footnote_ref,
+        body,
     )
     # Images: lazy-load, and make them tap-to-open at full size.
     body = re.sub(r"<p>\s*(<img\b[^>]*?)\s*/?>\s*</p>", _figure, body)
     # External links open in a new tab.
-    body = re.sub(
-        r'<a href="(https?://[^"]+)">',
-        r'<a href="\1" target="_blank" rel="noopener">',
-        body,
-    )
+    body = re.sub(r"<a\b[^>]*>", _external_link, body)
     return body
 
 
@@ -240,7 +281,10 @@ CHART_WIDTHS = (1000, 1400)  # smaller copies made alongside each full-size char
 
 def webp_size(path):
     """Width and height of a WebP file, read from its header."""
-    data = path.read_bytes()[:30]
+    with path.open("rb") as fh:
+        data = fh.read(30)
+    if len(data) < 30:
+        raise ValueError(f"WebP file too short to have a header: {path}")
     chunk = data[12:16]
     if chunk == b"VP8X":
         return (int.from_bytes(data[24:27], "little") + 1,
@@ -262,7 +306,10 @@ def _figure(m):
     original, where the text can be read with pinch-zoom.
     """
     img = m.group(1)
-    src = re.search(r'\bsrc="([^"]+)"', img).group(1)
+    src_match = re.search(r'\bsrc="([^"]+)"', img)
+    if src_match is None:
+        return m.group(0)  # an <img> without src: nothing to zoom, leave it
+    src = src_match.group(1)
     extra = ' loading="lazy" decoding="async"'
     full = STATIC / "images" / Path(src).name if src.endswith(".webp") else None
     if full is not None and full.exists():
@@ -271,10 +318,13 @@ def _figure(m):
         sizes = [(f"{stem}-{cw}.webp", cw) for cw in CHART_WIDTHS
                  if (full.parent / f"{full.stem}-{cw}.webp").exists()]
         if sizes:
-            srcset = ", ".join(f"{s} {cw}w" for s, cw in sizes) + f", {src} {w}w"
+            # Only the smaller copies go in the srcset; the full-size file
+            # stays the tap-to-zoom link target (see the <a> below).
+            srcset = ", ".join(f"{s} {cw}w" for s, cw in sizes)
             small = sizes[0][0]
             img = img.replace(f'src="{src}"', f'src="{small}"')
-            extra += (f' srcset="{srcset}" sizes="(min-width: 48rem) 46rem, 100vw"'
+            # The slot is main's 46rem minus 1rem of padding on each side.
+            extra += (f' srcset="{srcset}" sizes="(min-width: 48rem) 44rem, 100vw"'
                       f' width="{w}" height="{h}"')
     hint = ('<figcaption class="zoom-hint">Tap to open full size, '
             "then pinch to zoom.</figcaption>")
@@ -296,6 +346,9 @@ def logo(depth, size, absolute=False):
 
 
 def render_error(body_html):
+    # The source file carries HTML comments for maintainers; they don't
+    # belong in the rendered page.
+    body_html = re.sub(r"<!--.*?-->", "", body_html, flags=re.DOTALL)
     return ERROR_TEMPLATE.format(
         nursery=NURSERY_NAME,
         head_icons=HEAD_ICONS.format(b="/" + BRAND_DIR, root="/", theme=THEME_COLOR),
@@ -305,7 +358,7 @@ def render_error(body_html):
 
 
 def render_home(text):
-    meta, body_md = split_front_matter(text)
+    meta, body_md = split_front_matter(text, "home/index.md")
     title = html.escape(meta.get("title", NURSERY_NAME))
     description = html.escape(meta.get("description", ""))
     return HOME_TEMPLATE.format(
@@ -321,7 +374,7 @@ def render_home(text):
 
 
 def render(slug, text):
-    meta, body_md = split_front_matter(text)
+    meta, body_md = split_front_matter(text, f"content/{slug}.md")
     body = markdown_to_html(body_md)
 
     current = ' aria-current="page"'
@@ -362,6 +415,27 @@ def render(slug, text):
     )
 
 
+def write_seo_files():
+    """robots.txt and sitemap.xml. No lastmod dates: keeps builds deterministic."""
+    (OUT / "robots.txt").write_text(
+        "User-agent: *\n"
+        "Allow: /\n"
+        f"Sitemap: {SITE_URL}/sitemap.xml\n",
+        encoding="utf-8",
+    )
+    # The nursery home page plus every seed adventure page; the 404 page is
+    # noindex and stays out.
+    locs = [f"{SITE_URL}/"]
+    locs += [f"{SITE_URL}/{SEED_DIR}/{slug}.html" for slug, _ in PAGES]
+    entries = "".join(f"  <url>\n    <loc>{loc}</loc>\n  </url>\n" for loc in locs)
+    (OUT / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        f"{entries}</urlset>\n",
+        encoding="utf-8",
+    )
+
+
 def main():
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -378,9 +452,11 @@ def main():
     (OUT / "site.webmanifest").write_text(json.dumps({
         "name": NURSERY_NAME,
         "short_name": "Plant Killers",
+        "description": "Growing guides for plants started from seed in Lubbock, Texas.",
         "start_url": "/index.html",
         "display": "browser",
-        "background_color": "#ffffff",
+        # Matches --bg in static/style.css.
+        "background_color": "#fbfaf6",
         "theme_color": THEME_COLOR,
         "icons": [
             {"src": f"/{BRAND_DIR}/icons/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png"},
@@ -395,6 +471,8 @@ def main():
         src = CONTENT / f"{slug}.md"
         (seed_out / f"{slug}.html").write_text(render(slug, src.read_text(encoding="utf-8")), encoding="utf-8")
         print(f"built {SEED_DIR}/{slug}.html")
+    write_seo_files()
+    print("built robots.txt and sitemap.xml")
     print(f"Site written to {OUT}")
 
 

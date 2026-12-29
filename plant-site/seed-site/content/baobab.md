@@ -24,7 +24,7 @@ Baobab is a sun-loving, drought-tolerant tree.[^nparks] It tolerates temperature
 
 ## History and names
 
-The genus is named after the French naturalist Michel Adanson (1727–1806).[^nparks] Radiocarbon dating of the largest African baobabs puts the oldest at close to 2,000 years.[^patrut] The fruit pulp is rich in vitamin C, and the wood has been used for rafts, canoes and fishing floats.[^fruits][^nparks]
+The genus is named after the French naturalist Michel Adanson (1727–1806).[^nparks] Radiocarbon dating of the largest African baobabs found that the oldest dated tree, Panke in Zimbabwe, was about 2,450 years old when it died in 2010–2011.[^patrut] The fruit pulp is rich in vitamin C, and the wood has been used for rafts, canoes and fishing floats.[^fruits][^nparks]
 
 Baobab's large white flowers open at night and are visited by bats and moths drinking nectar. In West Africa the main pollinator is the straw-colored fruit bat. In East Africa it's the Egyptian fruit bat. In southern Africa, moths predominate. Southern African flowers make only drops of nectar, enough for moths,[^wits] and a citizen-science study in northern South Africa and southern Zimbabwe saw a fruit bat visit only once, while hawk moths and other insects were frequent visitors.[^mdpi]
 
@@ -55,17 +55,17 @@ Lubbock Master Gardeners say a plant must withstand sustained temperatures of 0�
 
 - **Summer:** Give it full sun.[^rhs] The heat suits it: baobab grows where temperatures exceed 104°F.[^osu]
 - **Water:** It needs little water. Use well-drained soil and avoid overwatering.[^nparks][^rhs]
-- **Fall:** Bring it inside before any chance of frost. Lubbock's average first fall frost is around November 5.[^frost]
+- **Fall:** RHS rates it H2, which survives 34–41°F but not freezing.[^rhs] Bring it inside once nights start dropping below 50°F, which Lubbock's normal low does around October 12.[^nwsdaily] That leaves a margin above its limit, well before the first fall frost date of around November 5.[^frost]
 - **Winter:** Baobab is deciduous,[^osu] so expect it to drop its leaves and rest. A resting tree uses little water, so water sparingly to avoid the overwatering RHS warns against.[^rhs]
-- **Spring:** Lubbock's average last spring frost is around April 2.[^frost] Move the tree outdoors once frost risk has passed.
+- **Spring:** Lubbock's last spring frost date is around April 2, but there's still about a 3-in-10 chance of frost after it.[^frost] Wait until nights stay above 50°F, which Lubbock's normal low does from around April 27,[^nwsdaily] before moving the tree outdoors.
 
 ## Seasonal care summary
 
 | When | Where | Water | Notes |
 | --- | --- | --- | --- |
-| After the last frost (around Apr 2 on average)[^frost] | Outdoors, full sun[^rhs] | Little; let the mix drain well[^nparks][^rhs] | Leafs out in peak heat[^osu] |
+| Once nights stay above 50°F (normal lows, around Apr 27)[^nwsdaily] | Outdoors, full sun[^rhs] | Little; let the mix drain well[^nparks][^rhs] | Leafs out in peak heat[^osu] |
 | Summer heat | Full sun[^rhs] | As needed in heat; never waterlogged[^rhs] | Tolerates temperatures above 104°F[^osu] |
-| Before the first frost (around Nov 5 on average)[^frost] | Indoors | Reduce | Not frost tolerant[^rhs] |
+| When nights drop below 50°F (normal lows, around Oct 12)[^nwsdaily] | Indoors | Reduce | Not frost tolerant; RHS H2, 34–41°F[^rhs] |
 | Winter | Indoors | Sparingly while leafless[^rhs] | Deciduous rest[^osu] |
 
 ## Soil, pots and repotting
@@ -75,7 +75,7 @@ Lubbock Master Gardeners say a plant must withstand sustained temperatures of 0�
 
 ## Feeding
 
-None of the cited sources give a feeding schedule for baobab. If you feed it, use a dilute, balanced fertilizer only while it's in leaf, and never feed a leafless, resting tree.
+None of the cited sources give a feeding schedule for baobab. This guide's own suggestion, not a sourced one: if you feed it, use a dilute, balanced fertilizer only while it's in leaf, and don't feed a leafless, resting tree.
 
 ## Indoor winter setup
 
@@ -106,7 +106,7 @@ None of the cited sources give a feeding schedule for baobab. If you feed it, us
 | Seed doesn't sprout after weeks | Normal; treated seed takes 30–50 days[^waf] | Wait; sow extras[^waf] |
 | Seed never swells | Seed coat not opened enough[^waf] | Scarify until the white layer shows[^waf] |
 | Leaves drop in fall | Normal; it's deciduous[^osu] | Water sparingly[^rhs] |
-| Frost-damaged leaves or stems | Cold exposure[^rhs] | Bring indoors before the first frost[^frost] |
+| Frost-damaged leaves or stems | Cold exposure[^rhs] | Bring indoors once nights drop below 50°F, around October 12;[^nwsdaily] its RHS H2 limit of 34–41°F is the floor, not the target[^rhs] |
 | Soft, rotting base | Overwatering[^rhs] | Water less; use well-drained mix[^rhs] |
 
 ## Photo references
@@ -132,5 +132,6 @@ Each numbered note links to the source for that statement.
 [^botstud]: *Botanical Studies* (2020). [study comparing hot-water and acid pre-treatments of baobab seed](https://as-botanicalstudies.springeropen.com/articles/10.1186/s40529-020-00296-0), with seeds incubated at 30 °C in the dark.
 [^icraf]: FAO AGRIS record of an ICRAF nursery trial, Nairobi (2017). [record of a baobab grafting trial](https://agris.fao.org/search/en/records/65dea22e63b8185d9ca8e3b3) (top cleft vs. side veneer).
 [^txmg]: Lubbock Master Gardener Association, Texas Master Gardeners. [Climate information](https://txmg.org/lubbock/resources/climate-information/).
-[^frost]: The Old Farmer's Almanac, using NOAA 1991–2020 climate normals. [Lubbock frost dates](https://www.almanac.com/gardening/frostdates/TX/Lubbock).
+[^frost]: The Old Farmer's Almanac, using NOAA 1991–2020 climate normals. [Lubbock frost dates](https://www.almanac.com/gardening/frostdates/TX/Lubbock): last spring frost Apr 2, first fall frost Nov 5. The dates use a 30% probability threshold, so there's about a 3-in-10 chance of frost after the spring date or before the fall date.
+[^nwsdaily]: National Weather Service Lubbock. [Lubbock normals and records by month](https://www.weather.gov/lub/climate-klbb-normrecs), daily normals for 1991–2020. The normal low first reaches 50°F on April 27 and last reaches it on October 12.
 [^isu]: Iowa State University Extension. [How do I set up supplemental lights for my seedlings?](https://yardandgarden.extension.iastate.edu/faq/how-do-i-set-supplemental-lights-my-seedlings)

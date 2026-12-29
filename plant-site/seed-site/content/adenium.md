@@ -4,7 +4,7 @@ description: How to grow Adenium arabicum 'Black God' and black-skin desert rose
 ---
 # Adenium arabicum (desert rose)
 
-Adenium thrives in heat, and University of Arizona Extension rates it easy to grow in hot, dry climates as long as it gets a dry, frost-free winter under cover.[^uaz] *Adenium arabicum* in particular is known for a massive swollen base, or caudex.[^uaz] This page covers three packets from two seed lots: one packet of 'Black God' (5 seeds) and two packets of the black-skin form (10 seeds). Both names are seller trade names for selections of the same plant.
+Adenium thrives in heat, and University of Arizona Extension rates it easy to grow in hot, dry climates as long as it gets a dry, frost-free winter under cover.[^uaz] *Adenium arabicum* in particular is known for a massive swollen base, or caudex.[^uaz] This page covers three packets from two seed lots: one packet of 'Black God' (5 seeds) and two packets of the black-skin form (10 seeds). Llifle notes that most adeniums in cultivation are hybrids and that only a few cultivar names have a valid description.[^llifle] Treat 'Black God' and "black-skin" as the seller's labels, not botanical names.
 
 > **Safety: poisonous sap.** The ASPCA lists desert rose as toxic to dogs, cats and horses. Its toxic principle is cardiac glycosides, and signs include vomiting, diarrhea, depression, irregular heartbeat and death.[^aspca] Researchers have isolated about 30 cardiac glycosides from the plant.[^cpb] University of Arizona Extension notes that the plant is extremely bitter and that no human deaths from it are known. It still advises washing off any sap and keeping sap away from the eyes.[^uaz] Wear gloves when you handle it.[^llifle] If a person swallows any part, call Poison Help at 1-800-222-1222.[^poison] For pets, call the ASPCA Animal Poison Control Center at (888) 426-4435.[^apcc]
 
@@ -43,7 +43,7 @@ Sizes and timings: seed, leaf, flower, pod, wild plant and caudex sizes, and the
 
 ## Germination step by step
 
-1. **Sow when it's warm.** University of Arizona Extension advises sowing in warm conditions like the peak growing season. Fresh seed should sprout in moist soil within days.[^uaz] Adeniums grow actively above about 80°F,[^uaz] so set a heat mat to about 80–85°F at the soil.
+1. **Sow when it's warm.** University of Arizona Extension advises sowing in warm conditions like the peak growing season. Fresh seed should sprout in moist soil within days.[^uaz] Adeniums grow actively above about 80°F.[^uaz] This guide suggests setting a heat mat to about 80–85°F at the soil; that setting is ours, not the source's.
 2. **Mix.** Use a well-drained, mostly mineral mix such as pumice with some coir.[^uaz]
 3. **Place the seeds.** Lay them on the surface of the mix.[^llifle]
 4. **Moisture.** Keep seedlings moist but not saturated for their first weeks.[^uaz]

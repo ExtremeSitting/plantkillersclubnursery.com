@@ -102,7 +102,7 @@ Plain definitions of the terms used on this site. Each definition links to its s
 
 **Froghopper (spittlebug).** A jumping insect whose young feed on plants inside a mass of froth. The froth protects them from enemies and from drying out. They usually do little damage.[^umn-spittle] RHS lists froghoppers as a pest of Dioscorea.[^rhs-dio]
 
-**Frost date.** The average date of the last killing frost in spring or the first in fall.[^isu-g] Lubbock's average first fall frost is around November 5.[^frost]
+**Frost date.** The date of the last killing frost in spring or the first in fall, often given as an average.[^isu-g] Lubbock's first fall frost date is around November 5. The Old Farmer's Almanac sets Lubbock's dates at a 30% probability, so there's still about a 3-in-10 chance of frost before that date.[^frost]
 
 **Fungus (plural fungi).** An organism that lacks chlorophyll, reproduces by spores and usually grows in threads.[^ncsu-g]
 
@@ -295,7 +295,7 @@ Each numbered note links to the source for that statement.
 [^usgs-hard]: U.S. Geological Survey. [Hardness of water](https://www.usgs.gov/water-science-school/science/hardness-water).
 [^umass-wq]: UMass Extension Greenhouse Crops and Floriculture Program. [Water quality for crop production](https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/greenhouse-best-management-practices-bmp-manual/water-quality-for-crop-production).
 [^tamu-ro]: Texas A&M AgriLife Extension, Aggie Horticulture. [Treating irrigation water](https://aggie-horticulture.tamu.edu/ornamental/greenhouse-management/treating-irrigation-water/).
-[^lubbockwater]: City of Lubbock. [Annual Water Quality Report](https://www.mylubbock.us/waterqualityreport), 2024 and 2025 editions. 2025 averages (ranges): hardness 169 ppm (81–244; 192 ppm in 2024), total alkalinity 197 ppm (183–206), sodium 158 ppm (36–260), chloride 179 ppm (19–315), calcium 30 ppm (18–42), magnesium 23 ppm (9–24), conductance 1,145 µmho/cm (557–1,692), and fluoride, which is added, 0.74 ppm (0.64–0.85).
+[^lubbockwater]: City of Lubbock. [Annual Water Quality Report](https://www.mylubbock.us/waterqualityreport), 2024 and 2025 editions. 2025 averages (ranges): hardness 169 ppm (81–244; 192 ppm in 2024), total alkalinity 197 ppm (183–206), sodium 158 ppm (36–260), chloride 179 ppm (19–315), calcium 30 ppm (18–42), magnesium 23 ppm (9–24), conductance 1,145 µmho/cm (557–1,692), and fluoride, which is added, 0.74 ppm (0.64–0.85). The 2025 report names free chlorine as the primary disinfectant and monochloramine as the secondary disinfectant.
 [^cornell-alk]: Cornell University, Department of Animal Science. [Plants poisonous to livestock: alkaloids](https://poisonousplants.ansci.cornell.edu/toxicagents/alkaloid.html).
 [^cornell-cg]: Cornell University, Department of Animal Science. [Plants poisonous to livestock: cardiac glycosides](https://poisonousplants.ansci.cornell.edu/toxicagents/cardiacglyco.html).
 [^cornell-sap]: Cornell University, Department of Animal Science. [Plants poisonous to livestock: saponins](https://poisonousplants.ansci.cornell.edu/toxicagents/saponin.html).
@@ -326,7 +326,7 @@ Each numbered note links to the source for that statement.
 [^usda]: USDA-ARS National Plant Germplasm System (2020). [Coffee Crop Vulnerability Statement](https://www.ars-grin.gov/npgs/cgc_reports/2020%20-%20Coffee%20Vulnerability%20Statement.pdf).
 [^atk]: America's Test Kitchen. [Roasting coffee in a popcorn popper](https://www.americastestkitchen.com/how-tos/6598-roasting-coffee-in-a-popcorn-popper).
 [^uh]: Kawabata, A., Miyahira, M. and Nakamoto, S. (2022). [Germinating Coffea liberica Rootstock Seedlings (FN-65)](https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/FN-65.pdf). University of Hawaii CTAHR.
-[^ncsu-gymno]: North Carolina State Extension. [Plant Toolbox: Gymnocalycium mihanovichii](https://plants.ces.ncsu.edu/plants/gymnocalycium-mihanovichii/common-name/moon-cactus/).
+[^ncsu-gymno]: North Carolina State Extension. [Plant Toolbox: Gymnocalycium mihanovichii](https://plants.ces.ncsu.edu/plants/gymnocalycium-mihanovichii/common-name/moon-cactus/). Describes *G. mihanovichii*, a close relative of *G. friedrichii*.
 [^llifle]: [LLIFLE Encyclopedia of Living Forms: Gymnocalycium friedrichii](https://www.llifle.net/Encyclopedia/CACTI/Family/Cactaceae/11932/Gymnocalycium_friedrichii).
 [^osu]: Oregon State University. [Landscape Plants: Adansonia digitata](https://landscapeplants.oregonstate.edu/plants/adansonia-digitata).
 [^ukh]: UK Houseplants. [Stephania pierrei care guide](https://www.ukhouseplants.com/plants/stephania-erecta). A specialist houseplant site.
@@ -334,7 +334,7 @@ Each numbered note links to the source for that statement.
 [^kew]: Royal Botanic Gardens, Kew. [Plants of the World Online: Dioscorea elephantipes](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:317936-1/general-information).
 [^prosea]: Plant Resources of South-East Asia (PROSEA). [Stephania](https://prosea.prota4u.org/view.aspx?id=449).
 [^agrilife]: USDA Agricultural Research Service (2023). [Plant Hardiness Zone Map](https://planthardiness.ars.usda.gov/); enter ZIP code 79401 for Lubbock.
-[^frost]: The Old Farmer's Almanac, using NOAA 1991–2020 climate normals. [Lubbock frost dates](https://www.almanac.com/gardening/frostdates/TX/Lubbock).
+[^frost]: The Old Farmer's Almanac, using NOAA 1991–2020 climate normals. [Lubbock frost dates](https://www.almanac.com/gardening/frostdates/TX/Lubbock): last spring frost Apr 2, first fall frost Nov 5. The dates use a 30% probability threshold, so there's about a 3-in-10 chance of frost after the spring date or before the fall date.
 [^okstate]: Olson, J. (2021). [Non-Chemical Methods for Controlling Diseases in the Home Landscape and Garden (EPP-7652)](https://pods.okstate.edu/fact-sheets/EPP-7652-2021.pdf). Oklahoma Cooperative Extension Service. Heat soil to at least 180°F and hold it there for 30 minutes or more.
 [^rhsdrac]: Royal Horticultural Society. [How to grow dracaena](https://www.rhs.org.uk/plants/dracaena/how-to-grow-dracaena).
 [^rhs-coffee]: Royal Horticultural Society. [Coffea arabica](https://www.rhs.org.uk/plants/4159/coffea-arabica/details).

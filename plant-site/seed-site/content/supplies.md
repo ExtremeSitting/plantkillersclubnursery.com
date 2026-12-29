@@ -10,7 +10,7 @@ This list covers everything the plant pages call for, with the reason for each i
 
 | Item | Why | Needed for |
 | --- | --- | --- |
-| Seedling heat mat with a thermostat probe | Bottom heat speeds germination.[^uh] The thermostat matters because target temperatures range from about 68°F to 86°F.[^rhs-draco][^botstud] | All |
+| Seedling heat mat with a thermostat probe | Bottom heat speeds germination.[^uh] The thermostat matters because the plants' minimum and target temperatures range from about 64°F to 86°F.[^rhs-draco][^ukh][^botstud] | All |
 | LED grow light and a plug-in timer | Seedlings need 14–16 hours of light a day. Hang LEDs about 8–12 in above the plants.[^isu] | All |
 | Clear dome or glass cover | Gymnocalycium seed germinates under a cover that you remove gradually.[^llifle] | Gymnocalycium, others |
 | Clean pots with drainage holes | Adeniums need pots with drainage holes.[^uaz] | All |
@@ -63,6 +63,8 @@ Most of the plants here will grow with tap water, but Lubbock's water is high in
 
 Water with high alkalinity acts like a constant, dilute dose of limestone, so the pH of the potting mix tends to rise over time.[^umass-wq] That matters most for Gymnocalycium, which dislikes lime,[^llifle] and for coffee, which grows in acid to neutral soil.[^ncsu-coffee]
 
+The city disinfects its water with chlorine and uses monochloramine as a secondary disinfectant.[^lubbockwater] Letting tap water stand for a few days removes chlorine, but it doesn't remove chloramine.[^cdc-chlor]
+
 ### What RO and DI water remove
 
 Reverse osmosis (RO) removes 95 to 99 percent of the dissolved salts in water, and deionization (DI) removes all of them.[^umass-wq] Both take out calcium, magnesium, the bicarbonate that makes water alkaline, and fluoride.[^umass-wq] Texas A&M notes that RO water is cheaper than distilled or deionized water and that the overall quality is the same.[^tamu-ro] The advice below applies equally to RO, DI, RO-DI and distilled water.
@@ -114,13 +116,14 @@ Each numbered note links to the source for that statement.
 [^waf]: World Agroforestry (ICRAF). [Suitable Tree database: Adansonia digitata](https://apps.worldagroforestry.org/suitable-tree/node/28292).
 [^rhs-dio]: Royal Horticultural Society. [Dioscorea elephantipes](https://www.rhs.org.uk/Plants/5913/Dioscorea-elephantipes/Details).
 [^ukh]: UK Houseplants. [Stephania pierrei care guide](https://www.ukhouseplants.com/plants/stephania-erecta). A specialist houseplant site.
-[^ncsu-gymno]: North Carolina State Extension. [Plant Toolbox: Gymnocalycium mihanovichii](https://plants.ces.ncsu.edu/plants/gymnocalycium-mihanovichii/common-name/moon-cactus/).
+[^ncsu-gymno]: North Carolina State Extension. [Plant Toolbox: Gymnocalycium mihanovichii](https://plants.ces.ncsu.edu/plants/gymnocalycium-mihanovichii/common-name/moon-cactus/). Describes *G. mihanovichii*, a close relative of *G. friedrichii*.
 [^rhs-coffee]: Royal Horticultural Society. [Coffea arabica](https://www.rhs.org.uk/plants/4159/coffea-arabica/details).
-[^lubbockwater]: City of Lubbock. [Annual Water Quality Report](https://www.mylubbock.us/waterqualityreport), 2024 and 2025 editions. 2025 averages (ranges): hardness 169 ppm (81–244; 192 ppm in 2024), total alkalinity 197 ppm (183–206), sodium 158 ppm (36–260), chloride 179 ppm (19–315), calcium 30 ppm (18–42), magnesium 23 ppm (9–24), conductance 1,145 µmho/cm (557–1,692), and fluoride, which is added, 0.74 ppm (0.64–0.85).
+[^lubbockwater]: City of Lubbock. [Annual Water Quality Report](https://www.mylubbock.us/waterqualityreport), 2024 and 2025 editions. 2025 averages (ranges): hardness 169 ppm (81–244; 192 ppm in 2024), total alkalinity 197 ppm (183–206), sodium 158 ppm (36–260), chloride 179 ppm (19–315), calcium 30 ppm (18–42), magnesium 23 ppm (9–24), conductance 1,145 µmho/cm (557–1,692), and fluoride, which is added, 0.74 ppm (0.64–0.85). The 2025 report names free chlorine as the primary disinfectant and monochloramine as the secondary disinfectant.
 [^rhsdrac]: Royal Horticultural Society. [How to grow dracaena](https://www.rhs.org.uk/plants/dracaena/how-to-grow-dracaena).
 [^aspca-ad]: ASPCA Animal Poison Control Center. [Desert Rose](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/desert-rose).
 [^ucipm]: University of California Statewide IPM Program. [Houseplant problems](https://ipm.ucanr.edu/home-and-landscape/houseplant-problems/).
 [^umass-wq]: UMass Extension Greenhouse Crops and Floriculture Program. [Water quality for crop production](https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/greenhouse-best-management-practices-bmp-manual/water-quality-for-crop-production). Greenhouse Best Management Practices manual.
 [^umass-camg]: UMass Extension. [Floriculture water quality project II: pH, alkalinity, calcium, magnesium and other nutrients](https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/umass-extension-floriculture-water-quality-project-ii-ph-alkalinity-calcium-magnesium-other).
+[^cdc-chlor]: Centers for Disease Control and Prevention. [About water disinfection with chlorine and chloramine](https://www.cdc.gov/drinking-water/about/about-water-disinfection-with-chlorine-and-chloramine.html). Chlorine can be removed by letting water sit out for a few days; chloramine can't.
 [^tamu-ro]: Texas A&M AgriLife Extension, Aggie Horticulture. [Treating irrigation water](https://aggie-horticulture.tamu.edu/ornamental/greenhouse-management/treating-irrigation-water/).
 [^ncsu-coffee]: North Carolina State Extension. [Plant Toolbox: Coffea arabica](https://plants.ces.ncsu.edu/plants/coffea-arabica/).

@@ -6,7 +6,7 @@ description: How to grow the Bolivian torch cactus, Trichocereus bridgesii (Echi
 
 The Bolivian torch is a fast-growing columnar cactus from the Andean valleys of Bolivia. It becomes a shrub or small tree 2–5 m (6½–16 ft) tall, branching from the base.[^llifle][^cactusart] Once it's established, it can grow about 30 cm (1 ft) a year,[^cactusart] so a seedling won't stay small for long. Its large white flowers open at night.[^cactusart] In Lubbock it's a container plant that summers outdoors and spends winter under cover.
 
-> **Safety: mescaline and spines.** Like the San Pedro cactus, the Bolivian torch contains mescaline.[^llifle] One study measured 0.18% and 0.48% of the dry weight in two cultivated clones.[^ogun] Mescaline is a Schedule I controlled substance under US federal law.[^cfr] Grow this plant as an ornamental only. Don't eat or prepare any part of it, and keep it out of reach of children and pets. Its spines can reach 10 cm (4 in),[^llifle] so handle it with folded newspaper, foam or kitchen tongs.
+> **Safety: mescaline and spines.** Like the San Pedro cactus, the Bolivian torch contains mescaline.[^llifle] The amount varies widely. One study of 14 columnar *Echinopsis* species and cultivars found 0.053% to 4.7% of the dry weight, a range of about a hundredfold. Its two *E. lageniformis* clones had 0.18% and 0.48%.[^ogun] Mescaline is a Schedule I controlled substance under US federal law.[^cfr] Grow this plant as an ornamental only. Don't eat or prepare any part of it, and keep it out of reach of children and pets. Its spines can reach 10 cm (4 in),[^llifle] so handle it with folded newspaper, foam or kitchen tongs.
 
 ## At a glance
 
@@ -26,7 +26,7 @@ The Bolivian torch is a fast-growing columnar cactus from the Andean valleys of 
 
 The packet calls this plant *Trichocereus bridgesii*, the name most sellers use. Botanists now place it in *Echinopsis*. Llifle gives its accepted name as *Echinopsis lageniformis*, and lists *Trichocereus bridgesii*, *Cereus bridgesii* and *Cereus lageniformis* among its synonyms.[^llifle]
 
-Don't confuse it with *Echinopsis bridgesii*, a different, globe-shaped species under 40 cm (16 in) tall. The two are often mixed up.[^llifle]
+Don't confuse it with *Echinopsis bridgesii*, a different, globe-shaped species under 40 cm (16 in) tall. The two are often mixed up.[^llifle] GBIF now treats *Echinopsis bridgesii* as a synonym of *Lobivia bridgesii*.[^gbif-lob]
 
 In Bolivia it's also called achuma or wachuma,[^llifle] and it has a long tradition of shamanic use there.[^llifle][^cactusart] Bolivians also grow it as a hedge and on top of walls, where the spines keep out thieves and animals.[^cactusart] Growers use it as a rootstock for grafting other cacti.[^cactusart]
 
@@ -65,15 +65,15 @@ The cited sources don't give a germination temperature or time for this species.
 - **Water:** Water well, then let the mix dry before watering again. It does better with a little more water than most cacti.[^cactusart] Overwatering causes root rot.[^ncsu]
 - **Feeding:** A balanced fertilizer once a month in the growing season.[^cactusart]
 - **Winter:** Keep it cool and bright, and stop watering and feeding so it goes dormant. Otherwise it grows pale and stretched.[^cactusart] A plant kept damp through cold weather will suffer.[^cactusart]
-- **Cold:** Sources differ. NC State lists the genus for USDA zones 8b–11b,[^ncsu] and a specialist nursery says this species survives −12°C (10°F) or less.[^cactusart] Lubbock is zone 7b, with an average coldest night of 5–10°F,[^agrilife] so keep it in a pot. The cautious choice is to bring it under cover before the first fall frost, around November 5, and move it back out after the last spring frost, around April 2.[^frost]
+- **Cold:** Sources differ. NC State lists the genus for USDA zones 8b–11b,[^ncsu] and a specialist nursery says this species survives −12°C (10°F) or less.[^cactusart] Lubbock is zone 7b, with an average coldest night of 5–10°F,[^agrilife] so keep it in a pot. The cautious choice is to bring it under cover before the first fall frost date, around November 5, and move it back out after the last spring frost date, around April 2. Neither date is a guarantee: there's about a 3-in-10 chance of frost before the fall date or after the spring date, so check the forecast too.[^frost]
 - **Water quality:** None of the cited sources call for purified water. If you use RO-DI or distilled water anyway, feed calcium and magnesium; see [Supplies: water](supplies.html#water-tap-rainwater-and-ro-di).
 
 ## Seasonal care summary
 
 | When | Where | Water | Feed |
 | --- | --- | --- | --- |
-| After the last frost (about April 2)[^frost] | Outdoors; light shade in hot summers[^cactusart] | Water well, then let it dry[^cactusart] | Balanced fertilizer monthly[^cactusart] |
-| Before the first frost (about November 5)[^frost] | Under cover, cool and bright[^cactusart] | Stop[^cactusart] | Stop[^cactusart] |
+| After the last spring frost date (about April 2; check the forecast)[^frost] | Outdoors; light shade in hot summers[^cactusart] | Water well, then let it dry[^cactusart] | Balanced fertilizer monthly[^cactusart] |
+| Before the first fall frost date (about November 5; check the forecast)[^frost] | Under cover, cool and bright[^cactusart] | Stop[^cactusart] | Stop[^cactusart] |
 | Winter | Cool and bright[^cactusart] | Dry[^cactusart] | None[^cactusart] |
 
 ## Soil, pots and repotting
@@ -119,6 +119,7 @@ Each numbered note links to the source for that statement.
 [^cactusart]: Cactus-art. [Trichocereus bridgesii](https://www.cactus-art.biz/schede/TRICHOCEREUS/Trichocereus_bridgesii/Trichocereus_bridgesii/Trichocereus_bridgesii.htm). A specialist cactus nursery's encyclopedia, not an academic source.
 [^ncsu]: North Carolina State Extension. [Plant Toolbox: Echinopsis](https://plants.ces.ncsu.edu/plants/echinopsis/). Describes *E. lageniformis* as "small tree-like, fast growing, columnar, 6 to 15 feet tall"; hardiness zones, light, soil and pests are given for the genus.
 [^ogun]: Ogunbodede, O., McCombs, D., Trout, K., Daley, P. and Terry, M. (2010). [New mescaline concentrations from 14 taxa/cultivars of Echinopsis spp. (Cactaceae) ("San Pedro") and their relevance to shamanic practice](https://pubmed.ncbi.nlm.nih.gov/20637277/). *Journal of Ethnopharmacology* 131: 356–362. *E. lageniformis* (monstrose) 0.48% and *E. lageniformis* (Gillette) 0.18% mescaline by dry weight; 0.053–4.7% across all 14 taxa.
+[^gbif-lob]: GBIF Backbone Taxonomy. [Echinopsis bridgesii Salm-Dyck](https://www.gbif.org/species/7282137), listed as a synonym of *Lobivia bridgesii*.
 [^cfr]: Code of Federal Regulations, [21 CFR 1308.11, Schedule I](https://www.law.cornell.edu/cfr/text/21/1308.11), paragraph (d)(24): mescaline.
 [^uazcactus]: Kelly, J. (2009). [How to Propagate Agaves and Cacti from Cuttings and Seed (AZ1483)](https://www.extension.arizona.edu/publication/how-propagate-agaves-and-cacti-cuttings-and-seed). University of Arizona Cooperative Extension.
 [^umn]: University of Minnesota Extension. [Cacti and succulents](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/cacti-and-succulents).
@@ -126,4 +127,4 @@ Each numbered note links to the source for that statement.
 [^uh]: Kawabata, A., Miyahira, M. and Nakamoto, S. (2022). [Germinating Coffea liberica Rootstock Seedlings (FN-65)](https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/FN-65.pdf). University of Hawaii CTAHR.
 [^isu]: Iowa State University Extension. [How do I set up supplemental lights for my seedlings?](https://yardandgarden.extension.iastate.edu/faq/how-do-i-set-supplemental-lights-my-seedlings)
 [^agrilife]: USDA Agricultural Research Service (2023). [Plant Hardiness Zone Map](https://planthardiness.ars.usda.gov/); enter ZIP code 79401 for Lubbock. Lubbock: zone 7b, 5–10°F.
-[^frost]: The Old Farmer's Almanac, using NOAA 1991–2020 climate normals. [Lubbock frost dates](https://www.almanac.com/gardening/frostdates/TX/Lubbock).
+[^frost]: The Old Farmer's Almanac, using NOAA 1991–2020 climate normals. [Lubbock frost dates](https://www.almanac.com/gardening/frostdates/TX/Lubbock): last spring frost Apr 2, first fall frost Nov 5. The dates use a 30% probability threshold, so there's about a 3-in-10 chance of frost after the spring date or before the fall date.

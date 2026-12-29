@@ -49,7 +49,7 @@ Sizes and timings: one- and five-year caudex sizes and the 9 cm pot from SANBI;[
 2. **Seeds.** The seeds are winged.[^sanbi]
 3. **Sow.** SANBI advises sowing the winged seeds in flat seed pans of sandy loam with very well-rotted compost, covering them with no more than 4–5 cm (about 2 in) of sowing medium, and moving them to a sunny spot.[^sanbi]
 4. **Mix.** Use a gritty, very well-draining potting mix.[^rhs]
-5. **Heat.** A heat mat set to about 70°F keeps the mix in the RHS range.[^rhs]
+5. **Heat.** RHS gives 66–75°F (19–24°C).[^rhs] This guide suggests setting a heat mat to about 70°F, near the middle of that range.
 6. **First growth.** The seedling starts by swelling its lower stem (hypocotyl), which becomes the caudex.[^sanbi]
 7. **Pot up.** SANBI's seedlings are strong enough for a 9 cm (3½ in) pot about a year after sowing.[^sanbi]
 
@@ -60,7 +60,7 @@ Grown plants don't always follow the wild calendar, so water by what the plant i
 - **While in leaf:** Water moderately and give a balanced liquid fertilizer every 2–3 weeks.[^rhs]
 - **While resting:** In the wild the plant rests without leaves through the hot season.[^sanbi] RHS advises keeping it completely dry during its rest under glass in the UK.[^rhs] When yours is leafless, keep it dry.
 - **Light:** Full light.[^rhs]
-- **Cold:** RHS H1C means it can be grown outside in summer but needs protection when temperatures fall to about 41–50°F.[^rhs] Lubbock's average first fall frost is around November 5,[^frost] so bring it in well before that.
+- **Cold:** RHS H1C means it can be grown outside in summer but needs protection when temperatures fall to about 41–50°F.[^rhs] Nights get that cold well before Lubbock's first fall frost date of around November 5,[^frost] so don't wait for frost to bring it in.
 
 ## Seasonal care summary
 
@@ -126,5 +126,5 @@ Each numbered note links to the source for that statement.
 [^kew]: Royal Botanic Gardens, Kew. [Plants of the World Online: Dioscorea elephantipes](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:317936-1/general-information).
 [^poison]: U.S. Health Resources and Services Administration. [Calling Poison Help](https://poisonhelp.hrsa.gov/faq/calling-poison-help).
 [^apcc]: ASPCA. [Animal Poison Control](https://www.aspca.org/pet-care/aspca-poison-control). A consultation fee may apply.
-[^frost]: The Old Farmer's Almanac, using NOAA 1991–2020 climate normals. [Lubbock frost dates](https://www.almanac.com/gardening/frostdates/TX/Lubbock).
+[^frost]: The Old Farmer's Almanac, using NOAA 1991–2020 climate normals. [Lubbock frost dates](https://www.almanac.com/gardening/frostdates/TX/Lubbock): last spring frost Apr 2, first fall frost Nov 5. The dates use a 30% probability threshold, so there's about a 3-in-10 chance of frost after the spring date or before the fall date.
 [^isu]: Iowa State University Extension. [How do I set up supplemental lights for my seedlings?](https://yardandgarden.extension.iastate.edu/faq/how-do-i-set-supplemental-lights-my-seedlings)

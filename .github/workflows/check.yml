@@ -2,6 +2,7 @@ name: Check
 
 on:
   push:
+    branches: [main]
   pull_request:
   workflow_dispatch:
 
@@ -22,13 +23,22 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v7
+      # Pinned to full commit SHAs; Dependabot (github-actions) keeps them
+      # current. The comment names the release tag the SHA was taken from.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - uses: actions/setup-python@v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
           cache: pip
           cache-dependency-path: plant-site/seed-site/requirements.txt
+
+      - name: s3cfg.example carries no credentials
+        run: |
+          if grep -qE '^(access_key|secret_key|access_token)[[:space:]]*=[[:space:]]*[^[:space:]]' ../../s3cfg.example; then
+            echo "::error::s3cfg.example must not hold real access_key/secret_key/access_token values. Keep keys in the environment (see .envrc.example)."
+            exit 1
+          fi
 
       - name: Install dependencies
         run: pip install -r requirements.txt
@@ -45,7 +55,7 @@ jobs:
           fi
 
       - name: Internal links resolve
-        uses: lycheeverse/lychee-action@v2
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
           args: --offline --no-progress --root-dir "${{ github.workspace }}/plant-site/seed-site/public" plant-site/seed-site/public
           fail: true
@@ -58,7 +68,7 @@ jobs:
         continue-on-error: true
         run: python3 tools/check_redirects.py public
 
-      - uses: actions/upload-artifact@v7
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: site
           path: plant-site/seed-site/public
@@ -69,6 +79,6 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: shellcheck
         run: shellcheck deploy.sh tools/*.sh

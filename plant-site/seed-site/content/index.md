@@ -14,7 +14,7 @@ This collection covers 9 seed lots of 8 species. The first eight lots are 14 pac
 | *Adenium arabicum* 'Black God' | Desert rose | 5 × 1 = 5 | [Adenium arabicum](adenium.html) |
 | *Adenium arabicum*, black-skin form | Desert rose | 5 × 2 = 10 | [Adenium arabicum](adenium.html) |
 | *Dioscorea elephantipes* | Elephant's foot, tortoise plant | 5 × 2 = 10 | [Dioscorea elephantipes](dioscorea.html) |
-| *Gymnocalycium friedrichii* LB 2178 | Agua Dulce chin cactus | 10 × 2 = 20 | [Gymnocalycium friedrichii](gymnocalycium.html) |
+| *Gymnocalycium friedrichii* LB 2178 | Paraguayan chin cactus | 10 × 2 = 20 | [Gymnocalycium friedrichii](gymnocalycium.html) |
 | *Coffea arabica* | Arabica coffee | 15 × 2 = 30 | [Coffea arabica](coffee.html) |
 | *Adansonia digitata* | African baobab | 5 × 2 = 10 | [Adansonia digitata](baobab.html) |
 | *Dracaena draco* | Dragon tree | 10 × 2 = 20 | [Dracaena draco](dragon-tree.html) |
@@ -29,7 +29,7 @@ More help: [Pests and diseases](pests.html) · [Supplies](supplies.html) · [FAQ
 | Factor | Lubbock | What it means for these seeds |
 | --- | --- | --- |
 | Hardiness zone | 7b: average coldest winter night 5 to 10°F[^agrilife] | To be hardy in Lubbock, a plant must survive sustained temperatures of 0°F.[^txmg] None of these can, so grow them all in pots and bring them indoors. |
-| Frost dates | Average last spring frost about Apr 2; first fall frost about Nov 5[^frost] | Each plant page gives its own temperature for moving outdoors and back in. |
+| Frost dates | Last spring frost about Apr 2; first fall frost about Nov 5. There's still about a 3-in-10 chance of frost after the spring date or before the fall date[^frost] | Each plant page gives its own temperature for moving outdoors and back in. |
 | Rainfall | 18.33 in a year (1991–2020 average)[^nws] | Dry air. Coffee and Stephania need extra care indoors (see their pages). |
 | Spring storms | Severe weather typically builds in spring. The airport has recorded gusts over 60 mph, and severe hail has hit the city.[^nwswind][^nwshail] | Use heavy pots and move plants under cover when storms are forecast. |
 | Tap water | City's 2025 report: alkalinity 197 ppm; hardness 169 ppm (192 ppm in 2024); high in sodium and chloride; fluoride is added[^lubbockwater] ([compare with RO-DI](supplies.html#water-tap-rainwater-and-ro-di)) | High alkalinity makes potting-mix pH rise over time.[^umass-wq] Gymnocalycium dislikes lime,[^llifle] and dracaena leaf tips brown from fluoride in tap water.[^rhsdrac] |
@@ -64,7 +64,7 @@ More help: [Pests and diseases](pests.html) · [Supplies](supplies.html) · [FAQ
 | --- | --- | --- | --- | --- | --- |
 | Adenium | Sow fresh seed on the surface[^llifle-ad] | Warm; grows actively above 80°F[^uaz] | Days[^uaz] | Damage below 50°F[^uaz] | Yes: dogs, cats, horses[^aspca-ad] |
 | Baobab | Scarify, then soak overnight[^waf] | One study used 86°F[^botstud] | 30–50 days[^waf] | No frost[^rhs-baobab] | Fruit pulp is eaten[^nparks] |
-| Gymnocalycium | Sow on the surface; cover very lightly with sand[^uazcactus] | 70–81°F[^llifle] | 7–14 days[^llifle] | Indoors below 50°F[^ncsu-gymno] | Not listed as toxic; spines |
+| Gymnocalycium | Sow on the surface; cover very lightly with sand[^uazcactus] | 70–81°F[^llifle] | 7–14 days[^llifle] | Indoors below 50°F (NC State, for *G. mihanovichii*)[^ncsu-gymno] | No toxicity listed; spines. From NC State's entry for its close relative *G. mihanovichii*[^ncsu-gymno] |
 | Coffee | Parchment seed, sown within about 3 months unless stored cool and humid[^fao] | Bottom heat helps[^uh] | Shoots in 30–50 days[^fao] | Leaf drop below 55°F[^ncsu-coffee] | Caffeine; dogs and cats[^vca] |
 | Stephania | Soak for 24 hours[^ukh] | Above 64°F[^ukh] | Up to 5 months[^ukh] | Never below 59°F[^ukh] | Poisonous[^ukh] |
 | Dioscorea | Sow in spring[^rhs-dio] | 66–75°F[^rhs-dio] | — | About 41–50°F (RHS H1C)[^rhs-dio] | Toxic if eaten; skin irritant[^rhs-dio] |
@@ -75,18 +75,18 @@ More help: [Pests and diseases](pests.html) · [Supplies](supplies.html) · [FAQ
 
 ![Lubbock year at a glance: when to sow each plant, when it can be outdoors, and when it rests](images/sowing-calendar.svg)
 
-- **Coffee: now.** Its seed loses viability within about three months unless it's stored at low temperature and high humidity.[^fao]
+- **Coffee: within three months of the seed arriving.** This seed arrived in late December, so the chart runs from late December to late March. Its seed loses viability within about three months unless it's stored at low temperature and high humidity.[^fao]
 - **Dragon tree and Dioscorea: spring,** at the temperatures in the table.[^rhs-draco][^rhs-dio]
 - **Adenium: when it's warm.** Extension advises sowing in conditions like its peak growing season.[^uaz]
 - **Baobab, Gymnocalycium and Stephania:** whenever you can hold the temperatures in the table.[^botstud][^llifle][^ukh]
 - **Bolivian torch:** any time you can keep it warm and humid indoors.[^cactusart] The cited sources give no species temperature.
 
-Where a source gives a temperature instead of a month, the chart uses the dates when Lubbock's normal nighttime low crosses it. Normal lows are 50°F or higher from about April 27 to October 12, and 60°F or higher from about May 24 to September 16.[^nwsdaily] "Spring" means March to May and "winter" means December to February, the meteorological seasons.[^noaa-seasons] All the plotted dates are 1991–2020 climate averages, not predictions for a given year.
+Where a source gives a temperature instead of a month, the chart uses the dates when Lubbock's normal nighttime low crosses it. Normal lows are 50°F or higher from about April 27 to October 12, and 60°F or higher from about May 24 to September 16.[^nwsdaily] "Spring" means March to May and "winter" means December to February, the meteorological seasons.[^noaa-seasons] All the plotted dates come from 1991–2020 climate normals, not predictions for a given year. The frost dates are not averages: there's about a 3-in-10 chance of frost after the spring date or before the fall date.[^frost]
 
 **Use the forecast, not the calendar, to bring plants in.** Move each plant indoors before the forecast low drops below its limit:
 
 - **Adenium, Dioscorea, dragon tree and Gymnocalycium:** 50°F.[^uaz][^rhs-dio][^rhs-draco][^ncsu-gymno] For Dioscorea and dragon tree, that's the safe end of RHS's 41–50°F H1C range.[^rhs-dio][^rhs-draco]
-- **Baobab:** 41°F. RHS rates it H2, which survives 34–41°F but not freezing.[^rhs-baobab]
+- **Baobab:** 41°F at the latest. RHS rates it H2, which survives 34–41°F but not freezing.[^rhs-baobab] The chart moves it in when normal lows drop below 50°F, about October 12,[^nwsdaily] to leave a margin.
 - **Bolivian torch:** before the first frost. Sources differ on how much cold it takes: NC State lists the genus for zones 8b–11b,[^ncsu-echi] and a specialist nursery says it survives 10°F or less if kept dry.[^cactusart] Lubbock is zone 7b.[^agrilife]
 
 **Sowing indoors depends on the mix, not the month.** "Any time" on the chart means any time you can keep the mix at the plant's germination temperature with a heat mat (see the quick-reference table) and give seedlings 14–16 hours a day under an LED grow light 8–12 in above them.[^isu]
@@ -94,12 +94,12 @@ Where a source gives a temperature instead of a month, the chart uses the dates 
 | Plant | Sow | Outdoors | Rest |
 | --- | --- | --- | --- |
 | Adenium | In warm conditions like its peak growing season;[^uaz] charted as nights above 60°F | Once nights stay above 60°F, until they drop below 50°F:[^uaz] about May 24 to October 12[^nwsdaily] | Dry from nights below 50°F until nights stay above 50°F:[^uaz] about October 12 to April 27[^nwsdaily] |
-| Baobab | Any time you can hold the warmth; one study used 86°F[^botstud] | After the last frost and before the first, about April 2 to November 5;[^frost] no frost tolerance[^rhs-baobab] | Deciduous;[^osu] water sparingly while leafless;[^rhs-baobab] charted for winter |
-| Coffee | Within about 3 months, while the seed is still viable without cool, humid storage;[^fao] charted from Christmas, when the seed arrived | Indoors all year (RHS H1A)[^rhs-coffee] | None; water moderately in winter[^rhs-coffee] |
+| Baobab | Any time you can hold the warmth; one study used 86°F[^botstud] | Once nights stay above 50°F, until they drop below it again: about April 27 to October 12.[^nwsdaily] That keeps it well clear of RHS's H2 limit of 34–41°F[^rhs-baobab] | Deciduous;[^osu] water sparingly while leafless;[^rhs-baobab] charted for winter |
+| Coffee | Within about 3 months, while the seed is still viable without cool, humid storage;[^fao] charted from late December, when this seed arrived | Indoors all year (RHS H1A)[^rhs-coffee] | None; water moderately in winter[^rhs-coffee] |
 | Dioscorea | Spring, at 66–75°F;[^rhs-dio] or September to October, the equivalent of SANBI's March–April sowing in South Africa[^sanbi] | Outside in summer, protected below about 41–50°F (RHS H1C);[^rhs-dio] charted at 50°F, about April 27 to October 12[^nwsdaily] | Keep dry whenever it's leafless;[^rhs-dio] sources differ on when that is[^sanbi] |
 | Dragon tree | Spring, at 64–70°F[^rhs-draco] | Same RHS H1C limit as Dioscorea:[^rhs-draco] about April 27 to October 12[^nwsdaily] | None; it's evergreen.[^rhs-draco] Keep just moist in winter[^rhs-draco] |
 | Gymnocalycium | Any time you can hold 70–81°F[^llifle] | Indoors before temperatures drop below 50°F:[^ncsu-gymno] charted as about April 27 to October 12[^nwsdaily] | Kept dry in winter[^llifle] |
-| Bolivian torch | Any time you can keep it warm and humid[^cactusart] | After the last frost and before the first, about April 2 to November 5[^frost] | Winter: cool, bright and dry, with no water or feed[^cactusart] |
+| Bolivian torch | Any time you can keep it warm and humid[^cactusart] | Between the last spring and first fall frost dates, about April 2 to November 5. Check the forecast: there's about a 3-in-10 chance of frost beyond each date[^frost] | Winter: cool, bright and dry, with no water or feed[^cactusart] |
 | Stephania | Any time you can keep it above 64°F[^ukh] | Indoors all year; never below 59°F[^ukh] | Established plants: whenever leaves drop, warm and dry until new growth appears. The source doesn't say whether seedlings rest[^ukh] |
 
 ## Safety warnings
@@ -109,7 +109,7 @@ Several of these plants are poisonous to people or pets. Grow them out of reach 
 - **Adenium:** Its sap contains cardiac glycosides. The ASPCA lists it as toxic to dogs, cats and horses.[^aspca-ad] Wash off any sap and keep it away from your eyes.[^uaz]
 - **Dragon tree:** Toxic to dogs and cats because of saponins.[^aspca-drac]
 - **Coffee:** Caffeine is dangerous to dogs and cats.[^vca]
-- **Stephania:** Classified as poisonous.[^ukh]
+- **Stephania:** UK Houseplants, a specialist houseplant site, says it's classified as poisonous.[^ukh] No poison-control or university source this guide found lists this species, so treat it as poisonous to be safe.
 - **Dioscorea:** Toxic if eaten, a skin irritant, and toxic to dogs.[^rhs-dio]
 - **Bolivian torch:** Contains mescaline,[^llifle-bt] a Schedule I controlled substance under US federal law.[^cfr] Grow it as an ornamental only, and don't eat any part. Its spines can reach 10 cm (4 in).[^llifle-bt]
 - **Baobab seed treatment:** Studies have used concentrated sulfuric acid to break the seed coat.[^jas] That is dangerous at home. Nick the seed instead.[^waf]
@@ -128,7 +128,7 @@ Each numbered note links to the source for that statement. Plant-specific source
 
 [^agrilife]: USDA Agricultural Research Service (2023). [Plant Hardiness Zone Map](https://planthardiness.ars.usda.gov/); enter ZIP code 79401 for Lubbock. Lubbock: zone 7b, 5–10°F.
 [^txmg]: Lubbock Master Gardener Association, Texas Master Gardeners. [Climate information](https://txmg.org/lubbock/resources/climate-information/).
-[^frost]: The Old Farmer's Almanac, using NOAA 1991–2020 climate normals. [Lubbock frost dates](https://www.almanac.com/gardening/frostdates/TX/Lubbock).
+[^frost]: The Old Farmer's Almanac, using NOAA 1991–2020 climate normals. [Lubbock frost dates](https://www.almanac.com/gardening/frostdates/TX/Lubbock): last spring frost Apr 2, first fall frost Nov 5. The dates use a 30% probability threshold, so there's about a 3-in-10 chance of frost after the spring date or before the fall date.
 [^nws]: National Weather Service Lubbock. [Lubbock 1991–2020 climate normals](https://www.weather.gov/lub/climate-klbb-norm-yearly).
 [^nwsdaily]: National Weather Service Lubbock. [Lubbock normals and records by month](https://www.weather.gov/lub/climate-klbb-normrecs), daily normals for 1991–2020. The normal low first reaches 50°F on April 27 and last reaches it on October 12; it is 60°F or higher from May 24 to September 16.
 [^noaa-seasons]: NOAA National Centers for Environmental Information. [Meteorological versus astronomical seasons](https://www.ncei.noaa.gov/news/meteorological-versus-astronomical-seasons).
@@ -136,7 +136,7 @@ Each numbered note links to the source for that statement. Plant-specific source
 [^osu]: Oregon State University. [Landscape Plants: Adansonia digitata](https://landscapeplants.oregonstate.edu/plants/adansonia-digitata).
 [^nwswind]: National Weather Service Lubbock. [April 2025 storm data](https://www.weather.gov/media/lub/stormdata/2025/sd-202504.pdf) (62 mph gust at the airport) and [April 2025 severe-weather season summary](https://www.weather.gov/lub/events-2025-20250422-storms).
 [^nwshail]: National Weather Service Lubbock. [April 2023 storm data](https://weather.gov/media/lub/stormdata/2023/sd-202304.pdf) (severe hail across western and southern Lubbock).
-[^lubbockwater]: City of Lubbock. [Annual Water Quality Report](https://www.mylubbock.us/waterqualityreport), 2024 and 2025 editions. 2025 averages (ranges): hardness 169 ppm (81–244; 192 ppm in 2024), total alkalinity 197 ppm (183–206), sodium 158 ppm (36–260), chloride 179 ppm (19–315), calcium 30 ppm (18–42), magnesium 23 ppm (9–24), conductance 1,145 µmho/cm (557–1,692), and fluoride, which is added, 0.74 ppm (0.64–0.85).
+[^lubbockwater]: City of Lubbock. [Annual Water Quality Report](https://www.mylubbock.us/waterqualityreport), 2024 and 2025 editions. 2025 averages (ranges): hardness 169 ppm (81–244; 192 ppm in 2024), total alkalinity 197 ppm (183–206), sodium 158 ppm (36–260), chloride 179 ppm (19–315), calcium 30 ppm (18–42), magnesium 23 ppm (9–24), conductance 1,145 µmho/cm (557–1,692), and fluoride, which is added, 0.74 ppm (0.64–0.85). The 2025 report names free chlorine as the primary disinfectant and monochloramine as the secondary disinfectant.
 [^umass-wq]: UMass Extension Greenhouse Crops and Floriculture Program. [Water quality for crop production](https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/greenhouse-best-management-practices-bmp-manual/water-quality-for-crop-production). Greenhouse Best Management Practices manual.
 [^rhsdrac]: Royal Horticultural Society. [How to grow dracaena](https://www.rhs.org.uk/plants/dracaena/how-to-grow-dracaena).
 [^llifle]: [LLIFLE: Gymnocalycium friedrichii](https://www.llifle.net/Encyclopedia/CACTI/Family/Cactaceae/11932/Gymnocalycium_friedrichii).
@@ -148,7 +148,7 @@ Each numbered note links to the source for that statement. Plant-specific source
 [^okstate]: Olson, J. (2021). [Non-Chemical Methods for Controlling Diseases in the Home Landscape and Garden (EPP-7652)](https://pods.okstate.edu/fact-sheets/EPP-7652-2021.pdf). Oklahoma Cooperative Extension Service. Heat soil to at least 180°F and hold it there for 30 minutes or more.
 [^uaz]: Chamberland, M. (2021). [Growing Adeniums in Southern Arizona (AZ1953)](https://extension.arizona.edu/sites/default/files/2024-08/az1953-2021.pdf). University of Arizona Cooperative Extension.
 [^uazcactus]: Kelly, J. (2009). [How to Propagate Agaves and Cacti from Cuttings and Seed (AZ1483)](https://www.extension.arizona.edu/publication/how-propagate-agaves-and-cacti-cuttings-and-seed). University of Arizona Cooperative Extension.
-[^ncsu-gymno]: North Carolina State Extension. [Plant Toolbox: Gymnocalycium mihanovichii](https://plants.ces.ncsu.edu/plants/gymnocalycium-mihanovichii/common-name/moon-cactus/).
+[^ncsu-gymno]: North Carolina State Extension. [Plant Toolbox: Gymnocalycium mihanovichii](https://plants.ces.ncsu.edu/plants/gymnocalycium-mihanovichii/common-name/moon-cactus/). Describes *G. mihanovichii*, a close relative of *G. friedrichii*. Lists "Spines/Thorns" under problems and gives no toxicity.
 [^ncsu-coffee]: North Carolina State Extension. [Plant Toolbox: Coffea arabica](https://plants.ces.ncsu.edu/plants/coffea-arabica/).
 [^rhs-dio]: Royal Horticultural Society. [Dioscorea elephantipes](https://www.rhs.org.uk/Plants/5913/Dioscorea-elephantipes/Details).
 [^rhs-baobab]: Royal Horticultural Society. [Adansonia digitata](https://www.rhs.org.uk/plants/424/adansonia-digitata/details).

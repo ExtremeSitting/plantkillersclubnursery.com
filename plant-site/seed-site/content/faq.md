@@ -24,7 +24,7 @@ No. To be hardy in Lubbock, a plant must survive sustained temperatures of 0°F,
 
 ## Can I use Lubbock tap water?
 
-It's hard, averaging 169 ppm in 2025 and 192 ppm in 2024, and its alkalinity is high, averaging 197 ppm in the city's 2025 report.[^lubbockwater] High-alkalinity water acts like a constant, dilute dose of limestone, so the potting mix's pH tends to rise over time.[^umass-wq] Gymnocalycium prefers low-pH conditions and dislikes lime,[^llifle] and fluoride in tap water can brown dragon tree leaf tips.[^rhsdrac] Lubbock adds fluoride to its water.[^lubbockwater] Use rainwater, distilled or RO-DI water for those plants if you can.
+It's hard, averaging 169 ppm in 2025 and 192 ppm in 2024, and its alkalinity is high, averaging 197 ppm in the city's 2025 report.[^lubbockwater] High-alkalinity water acts like a constant, dilute dose of limestone, so the potting mix's pH tends to rise over time.[^umass-wq] Gymnocalycium prefers low-pH conditions and dislikes lime,[^llifle] and fluoride in tap water can brown dragon tree leaf tips.[^rhsdrac] Lubbock adds fluoride to its water.[^lubbockwater] It also uses monochloramine as a secondary disinfectant,[^lubbockwater] and unlike chlorine, chloramine doesn't go away if you let the water stand for a few days.[^cdc-chlor] Use rainwater, distilled or RO-DI water for those plants if you can.
 
 ## Can I use RO-DI water?
 
@@ -76,7 +76,7 @@ Each numbered note links to the source for that statement.
 [^txmg]: Lubbock Master Gardener Association. [Climate information](https://txmg.org/lubbock/resources/climate-information/).
 [^agrilife]: USDA Agricultural Research Service (2023). [Plant Hardiness Zone Map](https://planthardiness.ars.usda.gov/); enter ZIP code 79401 for Lubbock.
 [^rhs-baobab]: Royal Horticultural Society. [Adansonia digitata](https://www.rhs.org.uk/plants/424/adansonia-digitata/details).
-[^lubbockwater]: City of Lubbock. [Annual Water Quality Report](https://www.mylubbock.us/waterqualityreport), 2024 and 2025 editions. 2025 averages (ranges): hardness 169 ppm (81–244; 192 ppm in 2024), total alkalinity 197 ppm (183–206), sodium 158 ppm (36–260), chloride 179 ppm (19–315), calcium 30 ppm (18–42), magnesium 23 ppm (9–24), conductance 1,145 µmho/cm (557–1,692), and fluoride, which is added, 0.74 ppm (0.64–0.85).
+[^lubbockwater]: City of Lubbock. [Annual Water Quality Report](https://www.mylubbock.us/waterqualityreport), 2024 and 2025 editions. 2025 averages (ranges): hardness 169 ppm (81–244; 192 ppm in 2024), total alkalinity 197 ppm (183–206), sodium 158 ppm (36–260), chloride 179 ppm (19–315), calcium 30 ppm (18–42), magnesium 23 ppm (9–24), conductance 1,145 µmho/cm (557–1,692), and fluoride, which is added, 0.74 ppm (0.64–0.85). The 2025 report names free chlorine as the primary disinfectant and monochloramine as the secondary disinfectant.
 [^rhsdrac]: Royal Horticultural Society. [How to grow dracaena](https://www.rhs.org.uk/plants/dracaena/how-to-grow-dracaena).
 [^osu]: Oregon State University. [Landscape Plants: Adansonia digitata](https://landscapeplants.oregonstate.edu/plants/adansonia-digitata).
 [^sanbi]: South African National Biodiversity Institute. [PlantZAfrica: Dioscorea elephantipes](https://pza.sanbi.org/dioscorea-elephantipes).
@@ -93,5 +93,6 @@ Each numbered note links to the source for that statement.
 [^nparks]: National Parks Board Singapore. [Flora & Fauna Web: Adansonia digitata](https://www.nparks.gov.sg/FloraFaunaWeb/Flora/2/6/2696).
 [^isu]: Iowa State University Extension. [How do I set up supplemental lights for my seedlings?](https://yardandgarden.extension.iastate.edu/faq/how-do-i-set-supplemental-lights-my-seedlings)
 [^umass-wq]: UMass Extension Greenhouse Crops and Floriculture Program. [Water quality for crop production](https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/greenhouse-best-management-practices-bmp-manual/water-quality-for-crop-production). Greenhouse Best Management Practices manual.
+[^cdc-chlor]: Centers for Disease Control and Prevention. [About water disinfection with chlorine and chloramine](https://www.cdc.gov/drinking-water/about/about-water-disinfection-with-chlorine-and-chloramine.html). Chlorine can be removed by letting water sit out for a few days; chloramine can't.
 [^tamu-ro]: Texas A&M AgriLife Extension, Aggie Horticulture. [Treating irrigation water](https://aggie-horticulture.tamu.edu/ornamental/greenhouse-management/treating-irrigation-water/).
 [^reforesta]: Kheloufi, A. et al. (2019). [Effect of pre-soaking, substrate and light availability on seed germination and seedling establishment of Dracaena draco](https://doi.org/10.21750/REFOR.9.03.77). *Reforesta* 9: 20–29.

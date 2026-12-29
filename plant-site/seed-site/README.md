@@ -9,18 +9,23 @@ The website for plantkillersclubnursery.com. It has a nursery home page and, und
 | Error page | `/404.html` (garden image from [HTTP Gardens](https://http.garden/) by Fili, credited on the page) |
 
 ```
-home/index.md     Markdown source for the nursery home page
-content/          Markdown source for the seed adventure pages (edit these)
-static/           style.css and images (growth charts, sowing calendar)
-tools/            make_sowing_calendar.py redraws the calendar SVG
-build.py          turns home/ + content/ + static/ into public/
-public/           the finished site; this is what gets uploaded
-deploy.sh         builds, then uploads public/ to Linode Object Storage
+home/index.md           Markdown source for the nursery home page
+content/                Markdown source for the seed adventure pages (edit these)
+static/                 style.css and images (growth charts, sowing calendar)
+growth-chart-briefs.md  art briefs for redrawing the growth charts
+tools/                  make_sowing_calendar.py redraws the calendar SVG;
+                        check_redirects.py reports on external links
+build.py                turns home/ + content/ + static/ into public/
+requirements.txt        pinned Python dependencies (needs Python 3.11+)
+public/                 the finished site; this is what gets uploaded
+deploy.sh               builds, then uploads public/ to Linode Object Storage
 ```
 
 To add a new section to the nursery later, give it its own folder under `public/` the way `seed-adventure/` works, and link to it from `home/index.md`.
 
 ## 1. Build and preview locally
+
+Needs Python 3.11 or newer.
 
 ```bash
 pip install -r requirements.txt   # once

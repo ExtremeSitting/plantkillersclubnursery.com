@@ -31,12 +31,27 @@ ASSET_CACHE="Cache-Control:public, max-age=86400"
 
 cd "$(dirname "$0")"
 
+echo "==> Deploying the site to s3://${BUCKET} (region ${REGION})"
+if ! command -v s3cmd >/dev/null 2>&1; then
+  echo "error: s3cmd is not installed or not on PATH." >&2
+  echo "       Install it with: python3 -m pip install --user s3cmd" >&2
+  exit 1
+fi
+
 echo "==> Building site"
 python3 build.py
 
 if [ "${SKIP_BUCKET_SETUP:-0}" != 1 ]; then
-  echo "==> Creating bucket s3://${BUCKET} (skipped if it exists)"
-  "${S3[@]}" mb "s3://${BUCKET}" 2>/dev/null || true
+  if "${S3[@]}" info "s3://${BUCKET}" >/dev/null 2>&1; then
+    echo "==> Bucket s3://${BUCKET} already exists; leaving it alone"
+  else
+    echo "==> Creating bucket s3://${BUCKET}"
+    if ! "${S3[@]}" mb "s3://${BUCKET}"; then
+      # info can fail for reasons other than a missing bucket (network, ACL read);
+      # carry on only if the bucket turns out to exist after all.
+      "${S3[@]}" info "s3://${BUCKET}" >/dev/null || { echo "Could not create or find s3://${BUCKET}" >&2; exit 1; }
+    fi
+  fi
 
   echo "==> Turning on static website hosting"
   "${S3[@]}" ws-create --ws-index=index.html --ws-error=404.html "s3://${BUCKET}"

@@ -43,7 +43,7 @@ Sizes and timings: height, spread, time to maturity and leaf length from the RHS
 2. **Soak.** A study reported 82.5% germination for seeds soaked 24 hours in warm water, then sown in sand in the dark.[^reforesta]
 3. **Sow covered.** The same study found better germination in the dark for seeds sown 3/4 in (2 cm) deep.[^reforesta]
 4. **Temperature.** RHS recommends sowing in spring at 64–70°F (18–21°C).[^rhs] A review of *Dracaena* germination cites high germination for *D. draco* at a constant 68°F (20°C).[^forests] That's cooler than a typical heat-mat setting, so set the thermostat to about 68°F.
-5. **Pot up** each seedling into its own pot once it's growing well.
+5. **Pot up.** The cited sources don't say when to move seedlings on. This guide suggests giving each seedling its own pot once it's growing well.
 
 ## Growth stages
 
@@ -131,6 +131,6 @@ Each numbered note links to the source for that statement.
 [^reforesta]: Kheloufi, A. et al. (2019). [Effect of pre-soaking, substrate and light availability on seed germination and seedling establishment of Dracaena draco](https://doi.org/10.21750/REFOR.9.03.77). *Reforesta* 9: 20–29.
 [^forests]: Bauerová, P. et al. (2020). [Germination of Dracaena cinnabari seeds under controlled temperature conditions](https://www.mdpi.com/1999-4907/11/5/521). *Forests* 11(5): 521. Its review section cites *D. draco* results.
 [^mu]: University of Missouri Integrated Pest Management (2021). [Dracaenas](https://ipm.missouri.edu/MEG/2021/1/dracaenas-DT).
-[^lubbockwater]: City of Lubbock. [Annual Water Quality Report](https://www.mylubbock.us/waterqualityreport), 2024 and 2025 editions. 2025 averages (ranges): hardness 169 ppm (81–244; 192 ppm in 2024), total alkalinity 197 ppm (183–206), sodium 158 ppm (36–260), chloride 179 ppm (19–315), calcium 30 ppm (18–42), magnesium 23 ppm (9–24), conductance 1,145 µmho/cm (557–1,692), and fluoride, which is added, 0.74 ppm (0.64–0.85).
+[^lubbockwater]: City of Lubbock. [Annual Water Quality Report](https://www.mylubbock.us/waterqualityreport), 2024 and 2025 editions. 2025 averages (ranges): hardness 169 ppm (81–244; 192 ppm in 2024), total alkalinity 197 ppm (183–206), sodium 158 ppm (36–260), chloride 179 ppm (19–315), calcium 30 ppm (18–42), magnesium 23 ppm (9–24), conductance 1,145 µmho/cm (557–1,692), and fluoride, which is added, 0.74 ppm (0.64–0.85). The 2025 report names free chlorine as the primary disinfectant and monochloramine as the secondary disinfectant.
 [^isu]: Iowa State University Extension. [How do I set up supplemental lights for my seedlings?](https://yardandgarden.extension.iastate.edu/faq/how-do-i-set-supplemental-lights-my-seedlings)
 [^umass-wq]: UMass Extension Greenhouse Crops and Floriculture Program. [Water quality for crop production](https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/greenhouse-best-management-practices-bmp-manual/water-quality-for-crop-production). Greenhouse Best Management Practices manual.

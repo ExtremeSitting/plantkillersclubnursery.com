@@ -6,7 +6,7 @@ description: How to grow Stephania erecta (Stephania pierrei) from seed in Lubbo
 
 You're starting Stephania the slow way: from 5 seeds, not from a caudex. Most Stephania sold online is just the caudex, the round "bulb" a mature plant grows from.[^ukh] A seed has to germinate, grow into a seedling and build that caudex over the years. UK Houseplants, a specialist houseplant site, says the seed can take up to five months to sprout and a plant can take over twenty years to reach full maturity.[^ukh] As a houseplant it wants warmth, a bright spot with little or no direct sun, and careful watering.[^ukh]
 
-> **Safety: poisonous.** Stephania is classified as poisonous. Eating it can cause vomiting, nausea and loss of appetite.[^ukh] Its roots contain alkaloids. In one study, researchers isolated eight new alkaloids from the tubers.[^prosea][^rsc] Keep it away from children and pets, and don't use it as a home remedy. If any part is swallowed, call Poison Help at 1-800-222-1222.[^poison] For pets, call the ASPCA Animal Poison Control Center at (888) 426-4435.[^apcc]
+> **Safety: treat it as poisonous.** UK Houseplants, a specialist houseplant site, says Stephania is classified as poisonous and that eating it could cause vomiting, nausea and loss of appetite.[^ukh] This guide found no poison-control or university source that covers this species, so that warning rests on a single non-academic source. Its roots do contain alkaloids.[^prosea] In one study, researchers isolated eight new alkaloids from the tubers.[^rsc] Keep it away from children and pets, and don't use it as a home remedy. If any part is swallowed, call Poison Help at 1-800-222-1222.[^poison] For pets, call the ASPCA Animal Poison Control Center at (888) 426-4435.[^apcc]
 
 > **About the sources on this page.** No university or botanic garden care guide exists for this species. The care advice comes mainly from UK Houseplants, a specialist houseplant site. It covers sowing and mature plants, but says little about the seedling years in between; this page says where it's silent. The botany and chemistry come from PROSEA and peer-reviewed research.
 
@@ -23,7 +23,7 @@ You're starting Stephania the slow way: from 5 seeds, not from a caudex. Most St
 | Light | Bright, with little or no direct sun[^ukh] |
 | Temperature | 61–79°F (16–26°C); never below 59°F (15°C)[^ukh] |
 | Sexes | The genus is dioecious: male and female flowers grow on separate plants[^prosea] |
-| Toxicity | Classified as poisonous[^ukh] |
+| Toxicity | Classified as poisonous, per UK Houseplants[^ukh] |
 
 ## History and names
 

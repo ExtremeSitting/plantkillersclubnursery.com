@@ -29,6 +29,9 @@ from urllib.parse import urlsplit
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"
 RESOLVERS = {"doi.org", "dx.doi.org"}
 TIMEOUT = 25
+# The site's own pages are internal links (checked offline by lychee), not
+# external citations; skip them here.
+OWN_HOST = "plantkillersclubnursery.com"
 
 
 class Links(HTMLParser):
@@ -40,6 +43,17 @@ class Links(HTMLParser):
         for k, v in attrs:
             if k in ("href", "src") and v and v.startswith(("http://", "https://")):
                 self.urls.add(v.split("#")[0])
+            elif k == "srcset" and v:
+                # Each candidate is "url <descriptor>", comma-separated.
+                for candidate in v.split(","):
+                    url = candidate.strip().split()[0] if candidate.strip() else ""
+                    if url.startswith(("http://", "https://")):
+                        self.urls.add(url.split("#")[0])
+
+
+def is_own(url):
+    """True for the site's own pages, with or without www."""
+    return urlsplit(url).netloc.lower().removeprefix("www.") == OWN_HOST
 
 
 def norm(url):
@@ -98,6 +112,7 @@ def main():
         p = Links()
         p.feed(f.read_text(encoding="utf-8"))
         urls |= p.urls
+    urls = {u for u in urls if not is_own(u)}
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
         results = sorted(ex.map(check, sorted(urls)), key=lambda r: (r[1], r[0]))
     groups = {k: [r for r in results if r[1] == k] for k in ("unverified", "redirected", "ok")}
